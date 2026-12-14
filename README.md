@@ -1,0 +1,13 @@
+# Youth Rights Index 2026.2
+
+When can young people work, keep their pay, choose how they learn or sign a lease independently? The Youth Rights Index compares 184 jurisdictions using 24 legal facets and eight core inputs. The dataset includes scores, ranks, coverage, legal observations, core inputs, home education classifications and a formula workbook.
+
+[Explore the rankings](https://mycroftroark.github.io/youth-rights-index/) · [Scoring rules](METHODOLOGY.md) · [Data dictionary](DATA_DICTIONARY.md)
+
+Start with GLI_Youth_Rights_2026.csv. Join the core, legal and homeschooling tables by ISO3. Preserve blanks as unknown. A zero records a scored restriction. Use weighted legal coverage alongside rank, especially for close comparisons. Coverage measures the share of legal weight observed. It does not measure confidence.
+
+The files retain their original GLI names for reproducibility. The rankings and underlying data come unchanged from [Global Liberty Index 2026.2](https://doi.org/10.5281/zenodo.25167710). Youth rights contribute 10% of the GLI at full coverage. This edition packages the same findings separately.
+
+Global Liberty Index (2026). Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions (Version 2026.2) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25167772
+
+See RIGHTS.md for the parent release's source acknowledgements. CC BY 4.0 applies to original material. Verify integrity with sha256sum -c SHA256SUMS.txt.
