@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the Youth Rights Index edition and tables used."
+title: Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions
+type: dataset
+authors:
+  - name: Global Liberty Index
+version: "2026.2"
+url: https://mycroftroark.github.io/youth-rights-index/
+abstract: "When can young people work, keep their pay, choose how they learn or sign a lease independently? The Youth Rights Index compares 184 jurisdictions using 24 legal facets and eight core inputs. The dataset includes scores, ranks, coverage, legal observations, core inputs, home education classifications and a formula workbook."
+doi: "10.5281/zenodo.25167772"
+date-released: "2026-12-13"

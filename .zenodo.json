@@ -1,0 +1,26 @@
+{
+  "title": "Youth Rights Index 2026 \u2014 Legal Autonomy in 184 Jurisdictions",
+  "upload_type": "dataset",
+  "version": "2026.2",
+  "creators": [
+    {
+      "name": "Global Liberty Index"
+    }
+  ],
+  "description": "When can young people work, keep their pay, choose how they learn or sign a lease independently? The Youth Rights Index compares 184 jurisdictions using 24 legal facets and eight core inputs. The dataset includes scores, ranks, coverage, legal observations, core inputs, home education classifications and a formula workbook. Extracted unchanged from Global Liberty Index 2026.2. CC BY 4.0 applies to original material.",
+  "keywords": [
+    "youth rights",
+    "comparative law",
+    "legal autonomy",
+    "education",
+    "civil capacity"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25167710",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}
