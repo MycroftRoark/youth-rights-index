@@ -1,0 +1,50 @@
+name: Check published dataset metadata
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Check JSON-LD and downloadable files
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs'), assert = require('node:assert/strict')
+          function checkDataset(html, root) {
+            const blocks = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)]
+            const datasets = []
+            function visit(item) {
+              if (!item || typeof item !== 'object') return
+              if ([item['@type']].flat().includes('Dataset')) datasets.push(item)
+              Object.values(item).forEach(visit)
+            }
+            blocks.forEach(m => visit(JSON.parse(m[1])))
+            assert.equal(datasets.length, 1, 'Expected one complete Dataset. Reference related archives by DOI URL.')
+            const [d] = datasets
+            for (const key of ['name','description','identifier','version']) {
+              assert.equal(typeof d[key], 'string', 'Missing dataset '+key)
+              assert(d[key].trim(), 'Empty dataset '+key)
+            }
+            assert(d.creator?.name?.trim(), 'Missing creator name')
+            assert.match(d.license, /^https:\/\/\S+$/, 'Missing license URL')
+            assert.match(d.identifier, /^https:\/\/doi\.org\/10\./)
+            assert(d.distribution?.length, 'No downloads declared')
+            for (const {contentUrl, encodingFormat} of d.distribution) {
+              assert(contentUrl.startsWith(d.url) && encodingFormat, 'Invalid distribution '+contentUrl)
+              const file = decodeURIComponent(contentUrl.slice(d.url.length))
+              assert(file && !file.includes('..') && fs.statSync(root+'/'+file).size > 0, 'Missing download '+file)
+            }
+            return d
+          }
+          const data = checkDataset(fs.readFileSync('index.html','utf8'), '.')
+          const citation = fs.readFileSync('CITATION.cff','utf8')
+          assert(citation.includes(data.identifier.slice('https://doi.org/'.length)), 'Citation DOI differs')
+          assert(citation.includes(data.version), 'Citation version differs')
+          NODE
