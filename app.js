@@ -17,7 +17,7 @@ $('atlas').onpointerover=e=>{let r=by[e.target.dataset.id];if(r)$('caption').tex
 $('atlas').onclick=e=>{if(e.target.dataset.id)location.hash=e.target.dataset.id}
 $('metric').onchange=$('query').oninput=display
 function show(){let r=by[location.hash.slice(1)];if(!r)return $('detail').close()
-$('profile').innerHTML='<h2>'+r.country+'</h2><p>Overall rank '+r.youth_rank+' · '+pct(r.weighted_legal_coverage)+' legal coverage</p>'+keys.map(k=>'<div><strong>'+fmt(r[k])+'</strong>'+label(k)+'</div>').join('')
+$('profile').innerHTML='<h2>'+r.country+'</h2><p>Overall rank '+r.youth_rank+' · '+pct(r.weighted_legal_coverage)+' legal coverage</p><p><a href="https://mycroftroark.github.io/global-liberty-index/countries/'+r.iso3.toLowerCase()+'/#youth">Compare with world medians →</a></p>'+keys.map(k=>'<div><strong>'+fmt(r[k])+'</strong>'+label(k)+'</div>').join('')
 $('detail').showModal();$('detail').scrollTop=0}
 $('detail').onclose=()=>{if(by[location.hash.slice(1)])history.replaceState(null,'','#rankings')}
 window.onhashchange=show;display();show()
