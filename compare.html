@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare jurisdictions on shared inputs | Youth Rights Index</title>
+<meta name="description" content="Select two or three jurisdictions and compare youth autonomy scores using only the inputs they share. Inspect every inclusion, exclusion and weight.">
+<link rel="canonical" href="https://mycroftroark.github.io/youth-rights-index/compare.html">
+<link rel="icon" href="mark.svg">
+<style>
+@font-face{font-family:DM;src:url(sans.woff2);font-display:swap}@font-face{font-family:Source;src:url(serif.woff2);font-display:swap}
+*{box-sizing:border-box}body{max-width:1250px;margin:auto;padding:0 5%;color:#122347;font:16px/1.5 DM,Arial,sans-serif;font-variant-numeric:tabular-nums}
+nav,footer,.line,.choices,.examples{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav,footer{border-bottom:1px solid #ced8e3;padding:20px 0}nav a:first-child{display:flex;align-items:center;gap:10px;color:inherit;margin-right:auto}a{color:#1645be;text-decoration:none}a:hover{text-decoration:underline}
+h1,h2{font:500 clamp(42px,5vw,70px)/1.04 Source,Georgia;letter-spacing:-.045em;margin:12px 0}h2{font-size:34px}header{padding:32px 0 17px}p{max-width:79ch;margin:8px 0;color:#425774}
+small,label,button,select{font:inherit;font-size:14px}small,.k{color:#1645be;font-weight:650;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+select,button{background:white;color:#14356c;cursor:pointer;border:1px solid #aabbd2;border-radius:6px;padding:10px 12px}select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ea9829;outline-offset:2px}
+.choices{gap:14px}label{color:#425774;flex:1;min-width:170px}select{width:100%;display:block;margin-top:5px;color:#122347;font-size:16px}
+.examples{gap:9px;margin:13px 0 20px}.examples button{padding:6px 10px;border-color:#dae1ee}button:hover{background:#eaf1ff}
+#summary{padding:23px 26px;background:#112954;color:white;border-radius:9px}#summary small{color:#94c8ff}#summary p{color:#e2edff;max-width:92ch}
+.track{display:grid;grid-template-columns:minmax(100px,1fr) minmax(90px,2fr) 86px 86px;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #3b5074}
+.track b{text-align:right;font-size:19px}.track b:last-child{color:#ffcc77}.track.head b{font:13px DM,Arial}.bar{height:25px;background:repeating-linear-gradient(90deg,#ffffff2d 0 1px,transparent 1px 10%);border-right:1px solid #ffffff2d;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.bar i{display:block;height:7px;background:#cee0ff}.bar i+i{background:#ffbf50}.metrics{display:flex;flex-wrap:wrap;gap:10px 26px;margin:16px 0}.metrics b{color:#ffcc77}
+#pairs{line-height:1.8;margin:18px 0 28px}#pairs p{margin:5px 0}#pairs button{padding:5px 9px;margin-right:6px;margin-bottom:5px}.line h2{margin-right:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:right;padding:8px;border-bottom:1px solid #d9e0ec}th{text-align:left;font-weight:500}thead th{font-size:13px;font-weight:bold;background:white;position:sticky;top:0;text-align:right}thead th:first-child{text-align:left}
+td.in{color:#1645be;font-weight:bold}tr.out{background:#f4f6fa;color:#53647e}tr.group th{font-size:14px;background:#e3ebfa;font-weight:600}tr:hover td,tr:hover th[scope=row]{background:#f6f0e2}td span{font-size:12px;display:block}#breakdown{margin-top:17px}.dim,details p,footer{color:#445875;font-size:14px}summary{cursor:pointer;color:#1645be;margin-top:18px}details{padding-bottom:15px}
+footer{border-top:1px solid #ced8e3;border-bottom:0;margin:18px 0 30px;gap:12px}#error{color:#8d2916}
+@media(max-width:700px){nav{gap:12px;font-size:14px}header{padding-top:22px}.choices{gap:8px}label{min-width:145px}#summary{padding:17px}.track{grid-template-columns:minmax(80px,1fr) 62px 61px;gap:5px;font-size:14px}.bar,.track>span:nth-child(2){display:none}.track b{font-size:16px}.track.head b{font-size:12px}table{font-size:13px;table-layout:fixed}th,td{padding:7px 2px;overflow-wrap:anywhere}thead th:first-child{width:37%}td span{font-size:10px}.line{gap:7px}.line h2{flex-basis:100%}#summary h2{font-size:29px}.metrics{display:block}.metrics span{display:block}.examples{gap:5px}.examples button{font-size:13px}}
+@media print{nav,.examples,button,footer{display:none}#summary{color:#122347;background:white;padding:0}#summary p,#summary .track b,#summary .metrics b{color:inherit}.bar{visibility:hidden}tr{break-inside:avoid}thead th{position:static}}
+</style></head>
+<body>
+<nav><a href="./"><img src="mark.svg" width="34" alt=""><b>Youth Rights Index</b></a><a href="./#rankings">Rankings</a><a href="./#method">Methodology</a><a href="./#data">Data</a></nav>
+<header><small>2026.2 &nbsp; / &nbsp; Sensitivity analysis</small><h1>Compare on common ground</h1>
+<p>Two jurisdictions can score well on different sets of questions. What happens if we keep only the questions we can score for both? Add a third to see all three measured against one shared set.</p></header>
+<p id="loading" role="status">Checking the three release tables…</p><p id="error" role="alert"></p>
+<main hidden>
+<div class="choices"><label>First jurisdiction<select id="a"></select></label><label>Second jurisdiction<select id="b"></select></label><label>Third, optional<select id="c"></select></label></div>
+<div class="examples"><span class="dim">Try</span><button data-set="CAN-USA">Two neighbours</button><button data-set="TLS-GUY">A change of order</button><button data-set="CHE-FSM-TON">A three-way puzzle</button></div>
+<section id="summary" aria-live="polite"></section><section id="pairs"></section>
+<div class="line"><h2>Which inputs count?</h2><button id="copy">Copy link</button><button id="export">Download CSV</button></div>
+<p class="dim">Each cell shows the input score out of ten. A dash means missing. Zero is a score. Grey rows drop out for everyone selected. The final column gives each retained row’s share of the shared total, rounded for display.</p>
+<table id="breakdown"></table>
+<details open><summary>How the calculation works</summary>
+<p>The release uses each jurisdiction’s available data. The comparison keeps a legal row only when the coverage field equals one everywhere selected. It drops partial rows and rescales the remaining nominal weights to 70% of the total. The 24 legal facets occupy 25 rows because supervision is split in two. Full numerical coverage can still represent a narrow legal route.</p>
+<p>The other 30% comes from the core. We retain employment and voting and rescale the available inputs within schooling and civil capacity separately. We round the two subgroups, then the core and final scores to three decimals. The legal mean enters the total before rounding. A change in the selected group can change every shared score.</p>
+<p>This is a sensitivity test. A reversal shows dependence on the questions retained. It cannot establish which laws are better, resolve gaps in the evidence or support a new global ranking. Compare the underlying sources before interpreting small gaps. The CSV includes the original coverage values, input scores and the legal score cells in the release workbook.</p></details>
+</main>
+<footer>Global Liberty Index · Youth Rights Index 2026.2 <a href="https://doi.org/10.5281/zenodo.25167772">Archived dataset</a><a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a><a href="METHODOLOGY.md">Scoring</a><a href="RIGHTS.md">Sources and attribution</a><a href="LICENSE">CC BY 4.0</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),pick=['a','b','c'].map($);
+const release={
+ Rights:'edf4f391fb7075e5f307d690a596acb9bd22bbde3b73e9f958f21972cc094015',
+ Core:'d631e48e2b7ed2c1c2fb475d863a46a530f959ef812db08e58a5943cc6f14080',
+ Legal:'36f12b9952eeb8f7e0d876ed6f47b0c49acffa6c843f8bfc8e773163dac536ae'
+};
+function check(ok){if(!ok)throw Error('Unexpected release data')}
+function parse(s){
+ let data=[],line=[],cell='',quoted=false;
+ for(let j=0;j<s.length;j++){
+  const c=s[j];
+  if(c==='"'){if(quoted&&s[j+1]==='"'){cell+='"';j++}else quoted=!quoted}
+  else if(quoted)cell+=c;
+  else if(c===','){line.push(cell);cell=''}
+  else if(c==='\n'){line.push(cell);data.push(line);line=[];cell=''}
+  else if(c!=='\r')cell+=c
+ }
+ if(line.length||cell)data.push(line.concat(cell));
+ const fields=data.shift();
+ return data.map(row=>{check(row.length===fields.length);return Object.fromEntries(fields.map((k,j)=>[k,row[j]]))})
+}
+async function table(name){
+ const r=await fetch('GLI_Youth_'+name+'_2026.csv');check(r.ok);
+ const bytes=await r.arrayBuffer(),digest=await crypto.subtle.digest('SHA-256',bytes);
+ check(Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('')===release[name]);
+ return parse(new TextDecoder().decode(bytes))
+}
+const coreLabels=['Employment age','Compulsory schooling','Home education','Age of majority','Age of consent','Driving','Purchase age or regime','Voting age'];
+const sum=a=>a.reduce((x,y)=>x+y,0),r=x=>Math.round(x*1000+1e-9)/1000;
+const num=x=>x===''?null:Number(x),fmt=x=>x==null?'—':x.toFixed(3),pct=x=>(100*x).toFixed(2)+'%';
+const dot=(x,w)=>w.reduce((s,v,j)=>s+(v?x[j]*v:0),0);
+const unit=w=>{let total=sum(w);check(total>0);return w.map(x=>x/total)};
+const rows=new Map();let labels,W,downloadRows;
+function assess(group,original=false){
+ const raw=W.map((w,j)=>w*(original?group[0].q[j]:Number(group.every(d=>d.q[j]===1))));
+ const mass=sum(raw),law=unit(raw),keep=coreLabels.map((_,j)=>group.every(d=>d.core[j]!=null));
+ check(keep[0]&&keep[7]&&law.slice(0,23).filter(Boolean).length+Number(law.slice(23).some(Boolean))>=3);
+ const school=unit([.85*keep[1],.15*keep[2]]),civil=unit([.45*keep[3],.35*keep[4],.12*keep[5],.08*keep[6]]);
+ const weights=law.map(x=>x*.7).concat([.15,...school.map(x=>x*.25),...civil.map(x=>x*.58),.02].map(x=>x*.3));
+ const scores=group.map(d=>{
+  const c=d.core,k=r(.15*c[0]+.25*r(dot(c.slice(1,3),school))+.58*r(dot(c.slice(3,7),civil))+.02*c[7]);
+  return r(.7*dot(d.x,law)+.3*k)
+ });
+ return {mass,keep,weights,scores}
+}
+function init([ranking,core,legal]){
+ check(ranking.length===184&&core.length===184&&legal.length===4600);
+ labels=legal.slice(0,25).map(x=>x.activity);W=legal.slice(0,25).map(x=>+x.nominal_weight);
+ for(let v of ranking){
+  let i=v.iso3,b=core.find(x=>x.iso3===i),data=legal.filter(x=>x.iso3===i);
+  check(b&&data.length===25&&data.every((x,j)=>x.activity===labels[j]&&+x.nominal_weight===W[j]));
+  const d={i,name:v.country,y:+v.youth_score,x:data.map(x=>num(x.score)),q:data.map(x=>+x.coverage),cells:data.map(x=>x.score_cell),
+   core:[v.employment_score,b.school_years_score,v.homeschooling_score,b.majority_score,b.consent_score,b.driving_score,b.purchase_score,v.voting_score].map(num)};
+  check(assess([d],true).scores[0]===d.y);rows.set(i,d)
+ }
+ check(rows.size===184);
+ pick[2].add(new Option('None',''));
+ for(let d of [...rows.values()].sort((a,b)=>a.name.localeCompare(b.name,'en')))for(let s of pick)s.add(new Option(d.name+' ('+d.i+')',d.i));
+ pick.forEach(s=>s.onchange=()=>show(pick.map(t=>t.value).filter(Boolean)));
+ document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>show(b.dataset.set.split('-')));
+ window.onhashchange=read;read();$('loading').hidden=true;document.querySelector('main').hidden=false
+}
+function read(){let ids=location.hash.slice(1).split('-');show(ids.length>=2&&ids.length<=3&&new Set(ids).size===ids.length&&ids.every(i=>rows.has(i))?ids:['CAN','USA'])}
+function lead(d,s){
+ const [a,b]=d,gap=Math.abs(s[0]-s[1]);return gap<.0001?'Tie at three decimals':(s[0]>s[1]?a.i:b.i)+' leads by '+fmt(gap)
+}
+function show(ids){
+ let g=ids.map(i=>rows.get(i));
+ pick.forEach((s,j)=>{s.value=ids[j]||'';Array.from(s.options).forEach(o=>o.disabled=ids.includes(o.value)&&o.value!==s.value)});
+ history.replaceState(null,'','#'+ids.join('-'));$('copy').textContent='Copy link';
+ let {mass,keep,weights,scores}=assess(g),releaseScores=g.map(d=>d.y);
+ const dual=g.length===2,changed=dual&&(releaseScores[0]-releaseScores[1])*(scores[0]-scores[1])<0;
+ const headline=dual?(changed?'The order reverses':lead(g,scores)+' on shared inputs'):'One set for all three';
+ $('summary').innerHTML='<small>Scores out of ten</small><h2>'+headline+'</h2><div class="track head"><span>Jurisdiction</span><span>0 &nbsp; → &nbsp; 10</span><b>Published</b><b>Shared</b></div>'+
+ g.map((d,j)=>'<div class="track"><span>'+d.name+'</span><div class="bar" aria-hidden="true"><i style="width:'+d.y*10+'%"></i><i style="width:'+scores[j]*10+'%"></i></div><b>'+fmt(d.y)+'</b><b>'+fmt(scores[j])+'</b></div>').join('')+
+ '<div class="metrics"><span><b>'+pct(mass)+'</b> of legal weight retained</span><span><b>'+weights.slice(0,25).filter(Boolean).length+'/25</b> legal rows</span><span><b>'+keep.filter(Boolean).length+'/8</b> core inputs</span></div>'+
+ '<p>'+(dual?'Published · '+lead(g,releaseScores)+' &nbsp; / &nbsp; Shared · '+lead(g,scores):'All three scores in gold use the same inputs. A comparison of just two can recover questions dropped for the third.')+'</p>';
+ $('pairs').innerHTML=dual?'<p>Add a third jurisdiction to test how much the choice of comparison group matters.</p>':'<b>What if we compare just two at a time?</b><p>Select a pair to see its own shared inputs. The sets can differ enough to produce a circle of winners.</p>'+
+ [[0,1],[1,2],[2,0]].map(ix=>{let p=ix.map(j=>g[j]);return '<button data-pair="'+p.map(d=>d.i).join('-')+'">'+p[0].i+' / '+p[1].i+' &nbsp; · &nbsp; '+lead(p,assess(p).scores)+'</button>'}).join('');
+ $('pairs').querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.pair.split('-')));
+ downloadRows=[['edition','component','input','share_of_total',...ids.flatMap(i=>[i+'_score',i+'_coverage',i+'_cell'])]];
+ let html='<thead><tr><th>Input</th>'+ids.map(i=>'<th>'+i+'</th>').join('')+'<th>Share</th></tr></thead><tbody>';
+ [...labels,...coreLabels].forEach((name,j)=>{
+  let law=j<25,w=weights[j],family=law?'Legal':'Core';
+  if(j===0||j===25)html+='<tr class="group"><th colspan="'+(2+ids.length)+'">'+(law?'Legal autonomy · 70%':'Core · 30%')+'</th></tr>';
+  let entries=g.map(d=>law?[d.x[j],d.q[j],d.cells[j]]:[d.core[j-25],Number(d.core[j-25]!=null),'']);
+  html+='<tr class="'+(w?'in':'out')+'"><th scope="row">'+name+'</th>'+entries.map(([x,q])=>'<td>'+fmt(x)+(q&&q<1?'<span>'+pct(q)+' covered</span>':'')+'</td>').join('')+'<td class="'+(w?'in':'')+'">'+(w?pct(w):'Out')+'</td></tr>';
+  downloadRows.push(['2026.2',family,name,w,...entries.flat()])
+ });
+ $('breakdown').innerHTML=html+'</tbody>';
+ for(let [label,values] of [['Published',releaseScores],['Shared',scores]])downloadRows.push(['2026.2','Total',label,'',...values.flatMap(v=>[v,'',''])])
+}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('copy').textContent='Copied'}catch{$('copy').textContent='Use the address bar'}};
+$('export').onclick=()=>{
+ const content=downloadRows.map(row=>row.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+content],{type:'text/csv;charset=utf-8'}));a.download='YRI-2026.2-'+location.hash.slice(1)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+};
+Promise.all(Object.keys(release).map(table)).then(init).catch(()=>{$('loading').hidden=true;$('error').textContent='The 2026.2 files could not be verified. Reload over HTTPS or use the archived workbook below.'});
+</script></body></html>
