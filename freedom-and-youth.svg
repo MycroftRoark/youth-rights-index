@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 620" width="840" height="620" role="img" aria-labelledby="heading detail">
+<title id="heading">Economic freedom and youth rights by rank</title>
+<desc id="detail">Each dot is one of 184 jurisdictions. First place is at the top for youth rights and at the left for economic freedom. The dots are widely scattered. Costa Rica and Malaysia are one place apart on economic freedom and 101 apart on youth rights.</desc>
+<rect width="840" height="620" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#122347">
+<text x="16" y="35" font-size="26" font-weight="bold">Economic freedom and youth rights</text>
+<text x="16" y="63" font-size="18" fill="#425774">184 jurisdictions · 2026.2 edition · 1 = most freedom</text>
+<text x="16" y="95" font-size="17" font-weight="bold">Youth</text><text x="16" y="115" font-size="17" font-weight="bold">rights rank</text>
+<g stroke="#d5dfe9" stroke-width="1"><path d="M165.00 88V502M165 88.00H810"/><g fill="#425774" stroke="none" font-size="18"><text text-anchor="end" x="148" y="88.00" dy="6">1</text><text text-anchor="middle" x="165.00" y="529">1</text></g><path d="M323.61 88V502M165 189.80H810"/><g fill="#425774" stroke="none" font-size="18"><text text-anchor="end" x="148" y="189.80" dy="6">46</text><text text-anchor="middle" x="323.61" y="529">46</text></g><path d="M485.74 88V502M165 293.87H810"/><g fill="#425774" stroke="none" font-size="18"><text text-anchor="end" x="148" y="293.87" dy="6">92</text><text text-anchor="middle" x="485.74" y="529">92</text></g><path d="M647.87 88V502M165 397.93H810"/><g fill="#425774" stroke="none" font-size="18"><text text-anchor="end" x="148" y="397.93" dy="6">138</text><text text-anchor="middle" x="647.87" y="529">138</text></g><path d="M810.00 88V502M165 502.00H810"/><g fill="#425774" stroke="none" font-size="18"><text text-anchor="end" x="148" y="502.00" dy="6">184</text><text text-anchor="middle" x="810.00" y="529">184</text></g></g><text font-weight="bold" x="488" y="555" text-anchor="middle" font-size="18">Economic freedom rank</text>
+<circle id="AFG" cx="806.48" cy="465.80" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Afghanistan · Economic 183 · Youth 168</title></circle>
+<circle id="AGO" cx="542.13" cy="173.97" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Angola · Economic 108 · Youth 39</title></circle>
+<circle id="ARE" cx="203.77" cy="486.16" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>United Arab Emirates · Economic 12 · Youth 177</title></circle>
+<circle id="ARG" cx="750.08" cy="259.93" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Argentina · Economic 167 · Youth 77</title></circle>
+<circle id="AUS" cx="439.92" cy="416.03" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Australia · Economic 79 · Youth 146</title></circle>
+<circle id="BDI" cx="704.26" cy="472.59" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Burundi · Economic 154 · Youth 171</title></circle>
+<circle id="BEN" cx="478.69" cy="162.66" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Benin · Economic 90 · Youth 34</title></circle>
+<circle id="BFA" cx="499.84" cy="373.05" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Burkina Faso · Economic 96 · Youth 127</title></circle>
+<circle id="BGD" cx="337.70" cy="178.49" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Bangladesh · Economic 50 · Youth 41</title></circle>
+<circle id="BHR" cx="217.87" cy="456.75" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Bahrain · Economic 16 · Youth 164</title></circle>
+<circle id="BIH" cx="506.89" cy="228.26" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Bosnia and Herzegovina · Economic 98 · Youth 63</title></circle>
+<circle id="BLZ" cx="404.67" cy="140.03" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Belize · Economic 69 · Youth 24</title></circle>
+<circle id="BOL" cx="619.67" cy="357.21" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Bolivia · Economic 130 · Youth 120</title></circle>
+<circle id="BRA" cx="711.31" cy="461.28" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Brazil · Economic 156 · Youth 166</title></circle>
+<circle id="BRN" cx="242.54" cy="318.75" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Brunei · Economic 23 · Youth 103</title></circle>
+<circle id="BTN" cx="524.51" cy="189.80" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Bhutan · Economic 103 · Youth 46</title></circle>
+<circle id="BWA" cx="461.07" cy="273.51" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Botswana · Economic 85 · Youth 83</title></circle>
+<circle id="CAF" cx="630.25" cy="309.70" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Central African Republic · Economic 133 · Youth 99</title></circle>
+<circle id="CAN" cx="408.20" cy="112.89" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Canada · Economic 70 · Youth 12</title></circle>
+<circle id="CHE" cx="224.92" cy="106.10" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Switzerland · Economic 18 · Youth 9</title></circle>
+<circle id="CHN" cx="669.02" cy="490.69" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>China · Economic 144 · Youth 179</title></circle>
+<circle id="CIV" cx="443.44" cy="212.43" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Côte d’Ivoire · Economic 80 · Youth 56</title></circle>
+<circle id="CMR" cx="464.59" cy="330.07" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Cameroon · Economic 86 · Youth 108</title></circle>
+<circle id="COD" cx="591.48" cy="357.21" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Democratic Republic of Congo · Economic 122 · Youth 120</title></circle>
+<circle id="COG" cx="690.16" cy="418.30" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Republic of Congo · Economic 150 · Youth 147</title></circle>
+<circle id="COM" cx="450.49" cy="155.87" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Comoros · Economic 82 · Youth 31</title></circle>
+<circle id="CPV" cx="256.64" cy="207.90" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Cabo Verde · Economic 27 · Youth 54</title></circle>
+<circle id="CUB" cx="802.95" cy="203.38" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Cuba · Economic 182 · Youth 52</title></circle>
+<circle id="CYP" cx="365.90" cy="402.46" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Cyprus · Economic 58 · Youth 140</title></circle>
+<circle id="CZE" cx="489.26" cy="110.62" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Czech Republic · Economic 93 · Youth 11</title></circle>
+<circle id="DJI" cx="267.21" cy="345.90" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Djibouti · Economic 30 · Youth 115</title></circle>
+<circle id="DMA" cx="785.33" cy="235.05" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Dominica · Economic 177 · Youth 66</title></circle>
+<circle id="DOM" cx="207.30" cy="339.11" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Dominican Republic · Economic 13 · Youth 112</title></circle>
+<circle id="DZA" cx="757.13" cy="354.95" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Algeria · Economic 169 · Youth 119</title></circle>
+<circle id="ERI" cx="774.75" cy="483.90" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Eritrea · Economic 174 · Youth 176</title></circle>
+<circle id="ETH" cx="475.16" cy="445.44" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Ethiopia · Economic 89 · Youth 159</title></circle>
+<circle id="FJI" cx="496.31" cy="262.20" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Fiji · Economic 95 · Youth 78</title></circle>
+<circle id="FSM" cx="746.56" cy="92.52" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Micronesia · Economic 166 · Youth 3</title></circle>
+<circle id="GEO" cx="196.72" cy="196.59" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Georgia · Economic 10 · Youth 49</title></circle>
+<circle id="GHA" cx="446.97" cy="214.69" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Ghana · Economic 81 · Youth 57</title></circle>
+<circle id="GIN" cx="415.25" cy="171.70" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Guinea · Economic 72 · Youth 38</title></circle>
+<circle id="GMB" cx="249.59" cy="264.46" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>The Gambia · Economic 25 · Youth 79</title></circle>
+<circle id="GNB" cx="545.66" cy="153.61" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Guinea-Bissau · Economic 109 · Youth 30</title></circle>
+<circle id="GNQ" cx="602.05" cy="454.49" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Equatorial Guinea · Economic 125 · Youth 163</title></circle>
+<circle id="GTM" cx="172.05" cy="406.98" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Guatemala · Economic 3 · Youth 142</title></circle>
+<circle id="HTI" cx="210.82" cy="149.08" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Haiti · Economic 14 · Youth 28</title></circle>
+<circle id="IDN" cx="253.11" cy="479.38" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Indonesia · Economic 26 · Youth 174</title></circle>
+<circle id="IND" cx="556.23" cy="452.23" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>India · Economic 112 · Youth 162</title></circle>
+<circle id="IRN" cx="707.79" cy="468.07" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Iran · Economic 155 · Youth 169</title></circle>
+<circle id="IRQ" cx="753.61" cy="300.66" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Iraq · Economic 168 · Youth 95</title></circle>
+<circle id="JOR" cx="235.49" cy="368.52" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Jordan · Economic 21 · Youth 125</title></circle>
+<circle id="KHM" cx="221.39" cy="169.44" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Cambodia · Economic 17 · Youth 37</title></circle>
+<circle id="KIR" cx="788.85" cy="99.31" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Kiribati · Economic 178 · Youth 6</title></circle>
+<circle id="KWT" cx="640.82" cy="427.34" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Kuwait · Economic 136 · Youth 151</title></circle>
+<circle id="LAO" cx="394.10" cy="185.28" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Laos · Economic 66 · Youth 44</title></circle>
+<circle id="LBN" cx="281.31" cy="266.72" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Lebanon · Economic 34 · Youth 80</title></circle>
+<circle id="LBR" cx="503.36" cy="128.72" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Liberia · Economic 97 · Youth 19</title></circle>
+<circle id="LBY" cx="781.80" cy="361.74" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Libya · Economic 176 · Youth 122</title></circle>
+<circle id="LCA" cx="372.95" cy="176.23" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Saint Lucia · Economic 60 · Youth 40</title></circle>
+<circle id="LIE" cx="168.52" cy="103.84" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Liechtenstein · Economic 2 · Youth 8</title></circle>
+<circle id="LKA" cx="432.87" cy="250.89" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Sri Lanka · Economic 77 · Youth 73</title></circle>
+<circle id="LSO" cx="771.23" cy="146.82" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Lesotho · Economic 173 · Youth 27</title></circle>
+<circle id="LUX" cx="566.80" cy="183.02" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Luxembourg · Economic 115 · Youth 43</title></circle>
+<circle id="MDG" cx="358.85" cy="142.30" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Madagascar · Economic 56 · Youth 25</title></circle>
+<circle id="MDV" cx="764.18" cy="420.56" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Maldives · Economic 171 · Youth 148</title></circle>
+<circle id="MEX" cx="383.52" cy="404.72" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Mexico · Economic 63 · Youth 141</title></circle>
+<circle id="MKD" cx="362.38" cy="327.80" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>North Macedonia · Economic 57 · Youth 107</title></circle>
+<circle id="MLI" cx="612.62" cy="282.56" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Mali · Economic 128 · Youth 87</title></circle>
+<circle id="MMR" cx="743.03" cy="325.54" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Burma · Economic 165 · Youth 106</title></circle>
+<circle id="MOZ" cx="661.97" cy="341.38" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Mozambique · Economic 142 · Youth 113</title></circle>
+<circle id="MRT" cx="313.03" cy="248.62" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Mauritania · Economic 43 · Youth 72</title></circle>
+<circle id="MWI" cx="697.21" cy="226.00" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Malawi · Economic 152 · Youth 62</title></circle>
+<circle id="NAM" cx="693.69" cy="133.25" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Namibia · Economic 151 · Youth 21</title></circle>
+<circle id="NER" cx="595.00" cy="364.00" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Niger · Economic 123 · Youth 123</title></circle>
+<circle id="NGA" cx="397.62" cy="298.39" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Nigeria · Economic 67 · Youth 94</title></circle>
+<circle id="NPL" cx="263.69" cy="151.34" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Nepal · Economic 29 · Youth 29</title></circle>
+<circle id="OMN" cx="270.74" cy="343.64" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Oman · Economic 31 · Youth 114</title></circle>
+<circle id="PAK" cx="633.77" cy="237.31" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Pakistan · Economic 134 · Youth 67</title></circle>
+<circle id="PNG" cx="454.02" cy="90.26" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Papua New Guinea · Economic 83 · Youth 2</title></circle>
+<circle id="PRK" cx="810.00" cy="502.00" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>North Korea · Economic 184 · Youth 184</title></circle>
+<circle id="PRT" cx="531.56" cy="278.03" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Portugal · Economic 105 · Youth 85</title></circle>
+<circle id="PRY" cx="210.82" cy="366.26" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Paraguay · Economic 14 · Youth 124</title></circle>
+<circle id="QAT" cx="179.10" cy="352.69" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Qatar · Economic 5 · Youth 118</title></circle>
+<circle id="SAU" cx="390.57" cy="314.23" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Saudi Arabia · Economic 65 · Youth 101</title></circle>
+<circle id="SDN" cx="683.11" cy="481.64" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Sudan · Economic 148 · Youth 175</title></circle>
+<circle id="SEN" cx="520.98" cy="271.25" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Senegal · Economic 102 · Youth 82</title></circle>
+<circle id="SLB" cx="658.44" cy="97.05" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Solomon Islands · Economic 141 · Youth 5</title></circle>
+<circle id="SLE" cx="485.74" cy="232.79" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Sierra Leone · Economic 92 · Youth 65</title></circle>
+<circle id="SOM" cx="626.72" cy="223.74" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Somalia · Economic 132 · Youth 61</title></circle>
+<circle id="STP" cx="471.64" cy="126.46" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>São Tomé and Príncipe · Economic 88 · Youth 18</title></circle>
+<circle id="SUR" cx="644.34" cy="144.56" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Suriname · Economic 137 · Youth 26</title></circle>
+<circle id="SWZ" cx="549.18" cy="474.85" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Swaziland · Economic 110 · Youth 172</title></circle>
+<circle id="SYC" cx="341.23" cy="289.34" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Seychelles · Economic 51 · Youth 90</title></circle>
+<circle id="SYR" cx="799.43" cy="158.13" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Syria · Economic 181 · Youth 32</title></circle>
+<circle id="TCD" cx="570.33" cy="499.74" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Chad · Economic 116 · Youth 183</title></circle>
+<circle id="TJK" cx="302.46" cy="257.67" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Tajikistan · Economic 40 · Youth 76</title></circle>
+<circle id="TKM" cx="573.85" cy="497.48" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Turkmenistan · Economic 117 · Youth 182</title></circle>
+<circle id="TLS" cx="767.70" cy="121.93" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Timor-Leste · Economic 172 · Youth 16</title></circle>
+<circle id="TON" cx="725.41" cy="94.79" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Tonga · Economic 160 · Youth 4</title></circle>
+<circle id="TTO" cx="284.84" cy="216.95" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Trinidad and Tobago · Economic 35 · Youth 58</title></circle>
+<circle id="TUN" cx="587.95" cy="302.92" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Tunisia · Economic 121 · Youth 96</title></circle>
+<circle id="TZA" cx="298.93" cy="397.93" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Tanzania · Economic 39 · Youth 138</title></circle>
+<circle id="UKR" cx="792.38" cy="409.25" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Ukraine · Economic 179 · Youth 143</title></circle>
+<circle id="URY" cx="305.98" cy="187.54" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Uruguay · Economic 41 · Youth 45</title></circle>
+<circle id="USA" cx="291.89" cy="284.82" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>United States · Economic 37 · Youth 88</title></circle>
+<circle id="VCT" cx="679.59" cy="101.57" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Saint Vincent and The Grenadines · Economic 147 · Youth 7</title></circle>
+<circle id="VEN" cx="778.28" cy="384.36" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Venezuela · Economic 175 · Youth 132</title></circle>
+<circle id="VUT" cx="598.52" cy="119.67" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Vanuatu · Economic 124 · Youth 15</title></circle>
+<circle id="XKX" cx="401.15" cy="280.30" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Kosovo · Economic 68 · Youth 86</title></circle>
+<circle id="YEM" cx="795.90" cy="488.43" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Yemen · Economic 180 · Youth 178</title></circle>
+<circle id="ZAF" cx="559.75" cy="117.41" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>South Africa · Economic 113 · Youth 14</title></circle>
+<circle id="ZWE" cx="665.49" cy="160.39" r="5" fill="#6686a6" fill-opacity="0.64" stroke="#fff" stroke-width="1"><title>Zimbabwe · Economic 143 · Youth 33</title></circle>
+<circle id="ALB" cx="239.02" cy="164.92" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Albania · Economic 22 · Youth 35</title></circle>
+<circle id="ARM" cx="246.07" cy="350.43" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Armenia · Economic 24 · Youth 117</title></circle>
+<circle id="AUT" cx="739.51" cy="192.07" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Austria · Economic 164 · Youth 47</title></circle>
+<circle id="AZE" cx="513.93" cy="239.57" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Azerbaijan · Economic 100 · Youth 68</title></circle>
+<circle id="BEL" cx="732.46" cy="293.87" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Belgium · Economic 162 · Youth 92</title></circle>
+<circle id="BGR" cx="387.05" cy="447.70" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Bulgaria · Economic 64 · Youth 160</title></circle>
+<circle id="BHS" cx="316.56" cy="244.10" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>The Bahamas · Economic 44 · Youth 70</title></circle>
+<circle id="BLR" cx="728.93" cy="436.39" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Belarus · Economic 161 · Youth 155</title></circle>
+<circle id="BRB" cx="351.80" cy="382.10" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Barbados · Economic 54 · Youth 131</title></circle>
+<circle id="CHL" cx="260.16" cy="194.33" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Chile · Economic 28 · Youth 48</title></circle>
+<circle id="COL" cx="538.61" cy="108.36" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Colombia · Economic 107 · Youth 10</title></circle>
+<circle id="DEU" cx="654.92" cy="178.49" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Germany · Economic 140 · Youth 41</title></circle>
+<circle id="DNK" cx="605.57" cy="246.36" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Denmark · Economic 126 · Youth 71</title></circle>
+<circle id="ECU" cx="580.90" cy="321.02" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Ecuador · Economic 119 · Youth 104</title></circle>
+<circle id="EGY" cx="425.82" cy="463.54" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Egypt · Economic 75 · Youth 167</title></circle>
+<circle id="ESP" cx="584.43" cy="275.77" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Spain · Economic 120 · Youth 84</title></circle>
+<circle id="EST" cx="380.00" cy="291.61" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Estonia · Economic 62 · Youth 91</title></circle>
+<circle id="FIN" cx="700.74" cy="205.64" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Finland · Economic 153 · Youth 53</title></circle>
+<circle id="FRA" cx="760.66" cy="334.59" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>France · Economic 170 · Youth 110</title></circle>
+<circle id="GAB" cx="676.07" cy="495.21" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Gabon · Economic 146 · Youth 181</title></circle>
+<circle id="GBR" cx="517.46" cy="124.20" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>United Kingdom · Economic 101 · Youth 17</title></circle>
+<circle id="GRC" cx="718.36" cy="388.89" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Greece · Economic 158 · Youth 134</title></circle>
+<circle id="GUY" cx="492.79" cy="130.98" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Guyana · Economic 94 · Youth 20</title></circle>
+<circle id="HND" cx="327.13" cy="425.08" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Honduras · Economic 47 · Youth 150</title></circle>
+<circle id="HRV" cx="672.54" cy="422.82" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Croatia · Economic 145 · Youth 149</title></circle>
+<circle id="HUN" cx="623.20" cy="384.36" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Hungary · Economic 131 · Youth 132</title></circle>
+<circle id="IRL" cx="182.62" cy="305.18" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Ireland · Economic 6 · Youth 97</title></circle>
+<circle id="ISL" cx="651.39" cy="379.84" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Iceland · Economic 139 · Youth 130</title></circle>
+<circle id="ISR" cx="482.21" cy="323.28" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Israel · Economic 91 · Youth 105</title></circle>
+<circle id="ITA" cx="721.89" cy="345.90" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Italy · Economic 159 · Youth 115</title></circle>
+<circle id="JAM" cx="274.26" cy="167.18" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Jamaica · Economic 32 · Youth 36</title></circle>
+<circle id="JPN" cx="429.34" cy="311.97" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Japan · Economic 76 · Youth 100</title></circle>
+<circle id="KAZ" cx="291.89" cy="411.51" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Kazakhstan · Economic 37 · Youth 144</title></circle>
+<circle id="KEN" cx="320.08" cy="436.39" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Kenya · Economic 45 · Youth 155</title></circle>
+<circle id="KGZ" cx="422.30" cy="434.13" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Kyrgyz Republic · Economic 74 · Youth 154</title></circle>
+<circle id="KOR" cx="288.36" cy="296.13" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>South Korea · Economic 36 · Youth 93</title></circle>
+<circle id="LTU" cx="376.48" cy="307.44" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Lithuania · Economic 61 · Youth 98</title></circle>
+<circle id="LVA" cx="436.39" cy="449.97" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Latvia · Economic 78 · Youth 161</title></circle>
+<circle id="MAR" cx="577.38" cy="400.20" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Morocco · Economic 118 · Youth 139</title></circle>
+<circle id="MDA" cx="528.03" cy="377.57" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Moldova · Economic 104 · Youth 129</title></circle>
+<circle id="MLT" cx="334.18" cy="413.77" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Malta · Economic 49 · Youth 145</title></circle>
+<circle id="MNE" cx="418.77" cy="135.51" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Montenegro · Economic 73 · Youth 22</title></circle>
+<circle id="MNG" cx="411.72" cy="393.41" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Mongolia · Economic 71 · Youth 136</title></circle>
+<circle id="MUS" cx="200.25" cy="391.15" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Mauritius · Economic 11 · Youth 135</title></circle>
+<circle id="NIC" cx="344.75" cy="137.77" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Nicaragua · Economic 52 · Youth 23</title></circle>
+<circle id="NLD" cx="563.28" cy="431.87" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Netherlands · Economic 114 · Youth 153</title></circle>
+<circle id="NOR" cx="609.10" cy="316.49" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Norway · Economic 127 · Youth 102</title></circle>
+<circle id="NZL" cx="355.33" cy="88.00" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>New Zealand · Economic 55 · Youth 1</title></circle>
+<circle id="PAN" cx="186.15" cy="253.15" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Panama · Economic 7 · Youth 74</title></circle>
+<circle id="PER" cx="231.97" cy="268.98" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Peru · Economic 20 · Youth 81</title></circle>
+<circle id="PHL" cx="277.79" cy="429.61" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Philippines · Economic 33 · Youth 152</title></circle>
+<circle id="POL" cx="647.87" cy="287.08" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Poland · Economic 138 · Youth 89</title></circle>
+<circle id="ROU" cx="348.28" cy="440.92" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Romania · Economic 53 · Youth 157</title></circle>
+<circle id="RUS" cx="735.98" cy="492.95" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Russia · Economic 163 · Youth 180</title></circle>
+<circle id="RWA" cx="330.66" cy="332.33" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Rwanda · Economic 48 · Youth 109</title></circle>
+<circle id="SGP" cx="165.00" cy="219.21" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Singapore · Economic 1 · Youth 59</title></circle>
+<circle id="SLV" cx="369.43" cy="255.41" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>El Salvador · Economic 59 · Youth 75</title></circle>
+<circle id="SRB" cx="616.15" cy="115.15" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Serbia · Economic 129 · Youth 13</title></circle>
+<circle id="SVK" cx="552.70" cy="395.67" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Slovakia · Economic 111 · Youth 137</title></circle>
+<circle id="SVN" cx="714.84" cy="198.85" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Slovenia · Economic 157 · Youth 50</title></circle>
+<circle id="SWE" cx="686.64" cy="221.48" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Sweden · Economic 149 · Youth 60</title></circle>
+<circle id="TGO" cx="535.08" cy="210.16" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Togo · Economic 106 · Youth 55</title></circle>
+<circle id="THA" cx="323.61" cy="368.52" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Thailand · Economic 46 · Youth 125</title></circle>
+<circle id="TUR" cx="637.30" cy="477.11" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Turkey · Economic 135 · Youth 173</title></circle>
+<circle id="TWN" cx="175.57" cy="201.11" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Taiwan · Economic 4 · Youth 51</title></circle>
+<circle id="UGA" cx="228.44" cy="443.18" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Uganda · Economic 19 · Youth 158</title></circle>
+<circle id="UZB" cx="457.54" cy="373.05" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Uzbekistan · Economic 84 · Youth 127</title></circle>
+<circle id="VNM" cx="309.51" cy="459.02" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Vietnam · Economic 42 · Youth 165</title></circle>
+<circle id="WSM" cx="468.11" cy="336.85" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Samoa · Economic 87 · Youth 111</title></circle>
+<circle id="ZMB" cx="510.41" cy="230.52" r="5" fill="#174bb6" fill-opacity="0.83" stroke="#fff" stroke-width="1"><title>Zambia · Economic 99 · Youth 64</title></circle>
+<circle id="CRI" cx="189.67" cy="241.84" r="7" fill="#ae3b13" fill-opacity="1" stroke="#fff" stroke-width="1"><title>Costa Rica · Economic 8 · Youth 69</title></circle>
+<circle id="MYS" cx="193.20" cy="470.33" r="7" fill="#ae3b13" fill-opacity="1" stroke="#fff" stroke-width="1"><title>Malaysia · Economic 9 · Youth 170</title></circle><g fill="#9b3816"><path stroke="#ae3b13" stroke-width="2" d="M123 241.84H189.67"/><text x="16" y="241.84" dy="-5" font-weight="bold" font-size="19">Costa Rica</text><text x="16" y="241.84" dy="17" font-size="16">Youth #69</text></g><g fill="#9b3816"><path stroke="#ae3b13" stroke-width="2" d="M123 470.33H193.20"/><text x="16" y="470.33" dy="-5" font-weight="bold" font-size="19">Malaysia</text><text x="16" y="470.33" dy="17" font-size="16">Youth #170</text></g><g font-size="17" fill="#425774">
+<rect x="16" y="571" width="13" height="13" rx="6.5" fill="#174bb6"/><text x="37" y="583">Full coverage</text>
+<rect x="161" y="571" width="13" height="13" rx="6.5" fill="#6686a6" fill-opacity=".68"/><text x="182" y="583">Partial</text>
+<rect x="259" y="571" width="13" height="13" rx="6.5" fill="#ae3b13"/><text x="280" y="583">Two examples with full coverage</text>
+<text x="16" y="608" fill="#425774">Source: Global Liberty Index and Youth Rights Index · mycroftroark.github.io/youth-rights-index/</text></g></g></svg>
