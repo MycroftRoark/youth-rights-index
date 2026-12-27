@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mycroftroark.github.io/youth-rights-index/</loc></url>
   <url><loc>https://mycroftroark.github.io/youth-rights-index/compare.html</loc></url>
   <url><loc>https://mycroftroark.github.io/youth-rights-index/topics.html</loc></url>
@@ -7,4 +7,33 @@
   <url><loc>https://mycroftroark.github.io/youth-rights-index/rank-sensitivity.html</loc></url>
   <url><loc>https://mycroftroark.github.io/youth-rights-index/homeschooling-canada.html</loc></url>
   <url><loc>https://mycroftroark.github.io/youth-rights-index/who-stays-ahead.html</loc></url>
+  <url><loc>https://mycroftroark.github.io/youth-rights-index/maps.html</loc>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/youth.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/work-entry.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/employment-service-contract.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/earnings-control.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/light-work.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/apprenticeship.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/working-hours.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/restricted-work.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/bank-payments.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/general-contract.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/borrowing-credit.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/property-disposal.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/business-formation.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/residential-lease.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/independent-residence.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/home-alone.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/daytime-movement.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/curfew-freedom.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/passport-travel.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/self-directed-schooling.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/truancy.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/digital-autonomy.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/medical-consent-refusal.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/medical-confidentiality.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/contest-guardianship.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/civil-litigation.png</image:loc></image:image>
+    <image:image><image:loc>https://mycroftroark.github.io/youth-rights-index/maps/homeschooling.png</image:loc></image:image>
+  </url>
 </urlset>
