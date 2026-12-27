@@ -33,7 +33,7 @@ details{margin:20px 0 35px;padding:16px 0;border-top:1px solid var(--line);borde
 @media print{body{background:white}nav,.controls,.examples,.tabs,.actions,#paging,#further{display:none}main,footer{width:100%}figure{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}tbody tr{break-inside:avoid}thead th{position:static}h1{font-size:35px}h2{font-size:28px}table{font-size:13px}}
 </style>
 </head><body>
-<nav class="between"><div class="brand"><svg width="33" height="30" viewBox="0 0 33 30" aria-hidden="true"><path d="M2 25L31 5M2 8L31 12M2 15L31 25" fill="none" stroke="#006764" stroke-width="3"/><circle cx="31" cy="5" r="2" fill="#c46c1a"/></svg>GLI &amp; YRI <span class="small">/ 2026.2</span></div><div class="flex"><a class="small" href="./">Youth rankings</a><a class="small" href="economic-freedom.html">Economic freedom study</a><a class="small" href="#methods">How the test works ↓</a><a class="small" href="#files">Data ↓</a></div></nav>
+<nav class="between"><div class="brand"><svg width="33" height="30" viewBox="0 0 33 30" aria-hidden="true"><path d="M2 25L31 5M2 8L31 12M2 15L31 25" fill="none" stroke="#006764" stroke-width="3"/><circle cx="31" cy="5" r="2" fill="#c46c1a"/></svg>GLI &amp; YRI <span class="small">/ 2026.2</span></div><div class="flex"><a class="small" href="./">Youth rankings</a><a class="small" href="economic-freedom.html">Economic freedom study</a><a class="small" href="who-stays-ahead.html">Change several weights</a><a class="small" href="#methods">How the test works ↓</a><a class="small" href="#files">Data ↓</a></div></nav>
 <main>
 <header><h1>How much can one indicator change a ranking?</h1>
 <p>Leave out one measure for all 184 jurisdictions. See who moves, who stays near the top and why a small score change can move a country more than a hundred places.</p></header>
@@ -209,7 +209,7 @@ document.addEventListener('click',e=>{
   if(example){i=idx(example);test=indicator;draw();return}
   if(code||omit){if(code)i=idx(code);else test=omit;draw();scrollToId('focus');$(code?'place':'omit').focus({preventScroll:true})}
 })
-document.querySelector('nav a').onclick=event=>{event.preventDefault();$('methods').open=true;scrollToId('methods');document.querySelector('summary').focus({preventScroll:true})}
+document.querySelector('nav a[href="#methods"]').onclick=event=>{event.preventDefault();$('methods').open=true;scrollToId('methods');document.querySelector('summary').focus({preventScroll:true})}
 if(location.hash==='#methods')$('methods').open=true
 window.addEventListener('resize',()=>{$('chart').innerHTML=chart()})
 pickTab(tab);draw()
