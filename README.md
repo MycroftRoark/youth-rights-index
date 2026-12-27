@@ -12,7 +12,7 @@ When can young people work, keep their pay, choose how they learn or sign a leas
 
 Start with GLI_Youth_Rights_2026.csv. Join the core, legal and homeschooling tables by ISO3. Preserve blanks as unknown. A zero records a scored restriction. Use weighted legal coverage alongside rank, especially for close comparisons. Coverage measures the share of legal weight observed. It does not measure confidence.
 
-The files retain their original GLI names for reproducibility. The rankings and underlying data come unchanged from [Global Liberty Index 2026.2](https://doi.org/10.5281/zenodo.25167710). Youth rights contribute 10% of the GLI at full coverage. This edition packages the same findings separately.
+The files retain their original GLI names for reproducibility. The rankings and underlying data match the [Global Liberty Index tables](https://mycroftroark.github.io/global-liberty-index/youth.html). Youth rights contribute 10% of the GLI at full coverage.
 
 Global Liberty Index (2026). Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions (Version 2026.2) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25167772
 

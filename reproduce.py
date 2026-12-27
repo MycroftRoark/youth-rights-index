@@ -10,8 +10,8 @@ import urllib.request
 from pathlib import Path
 
 ROOT = "https://mycroftroark.github.io/"
-GLI = "global-liberty-index/data/GLI_Global_Liberty_2026.csv"
-YRI = "youth-rights-index/GLI_Youth_Rights_2026.csv"
+GLI = "youth-rights-index/study-inputs/data/GLI_Global_Liberty_2026.csv"
+YRI = "youth-rights-index/study-inputs/data/GLI_Youth_Rights_2026.csv"
 ECON = ["iso3", "country", "economic_rank", "economic_score", "economic_weight_covered"]
 YOUTH = ["youth_rank", "youth_score", "weighted_legal_coverage", "core_inputs_scored"]
 

@@ -1,0 +1,185 @@
+﻿iso3,country,employment_age,school_years,school_years_score,home_category,majority_age,majority_score,consent_age,consent_score,driving_age,driving_score,purchase_age,purchase_regime,mixed_purchase_score,purchase_score,voting_age,core_rank
+AFG,Afghanistan,16,9,4,Unknown,18,5,,,18,1.683,,RETAIL_BAN,0,0,18,159
+AGO,Angola,16,10,3.333,Unknown,18,5,14,7.5,18,3.333,18,,,7.143,18,35
+ALB,Albania,16,9,4,Prohibited,18,5,14,7.5,18,3.333,18,,,7.143,18,33
+ARE,United Arab Emirates,15,12,2,Prohibited,18,5,18,2.5,17,5,,MIXED,2.63,2.63,25,178
+ARG,Argentina,16,14,0.667,Prohibited,18,5,13,8.75,18,3.333,18,,,7.143,16,75
+ARM,Armenia,16,12,2,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,140
+AUS,Australia,15,11,2.667,Regulated,18,5,16.072,4.91,17.22,4.633,18,,,7.143,18,83
+AUT,Austria,15,13,1.333,Regulated,18,5,14,7.5,18,3.333,16,,,10,16,41
+AZE,Azerbaijan,15,9,4,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,76
+BDI,Burundi,16,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,18,155
+BEL,Belgium,15,13,1.333,Regulated,18,5,16,5,18,3.333,16,,,10,18,112
+BEN,Benin,14,6,6,Unknown,18,5,16,5,18,3.333,20,,,4.286,18,14
+BFA,Burkina Faso,16,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,18,155
+BGD,Bangladesh,14,5,6.667,Unknown,18,5,16,5,18,3.333,21,MIXED,0.256,0.256,18,16
+BGR,Bulgaria,16,12,2,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,18,55
+BHR,Bahrain,15,9,4,Prohibited,21,1.25,21,0,18,3.333,,MIXED_UNRESOLVED,,,21,184
+BHS,The Bahamas,16,12,2,Regulated,18,5,16,5,17,5,18,,,7.143,18,108
+BIH,Bosnia and Herzegovina,15,9,4,Prohibited,18,5,14,7.5,18,3.333,18,,,7.143,18,24
+BLR,Belarus,16,11,2.667,Exceptional,18,5,16,5,18,3.333,18,,,7.143,18,123
+BLZ,Belize,14,8,4.667,Exceptional,18,5,16,5,18,3.333,18,,,7.143,18,40
+BOL,Bolivia,14,14,0.667,Regulated,18,5,18,2.5,18,3.333,18,,,7.143,18,169
+BRA,Brazil,16,14,0.667,Prohibited,18,5,14,7.5,18,3.333,18,,,7.143,16,113
+BRB,Barbados,16,11,2.667,Regulated,18,5,16,5,16,6.667,18,,,7.143,18,71
+BRN,Brunei,16,9,4,Prohibited,18,5,16,5,18,3.333,,RETAIL_BAN,0,0,19,134
+BTN,Bhutan,13,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,18,121
+BWA,Botswana,15,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,18,138
+CAF,Central African Republic,14,10,3.333,Unknown,18,5,18,2.5,18,3.333,,NO_AGE_MINIMUM,,10,18,118
+CAN,Canada,16,10,3.333,Regulated,18.193,4.759,16,5,16.639,5.602,18.618,,,6.26,18,79
+CHE,Switzerland,15,11,2.667,Exceptional,18,5,16,5,18,3.333,16.091,,,9.87,18,87
+CHL,Chile,15,12,2,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,18,44
+CHN,China,16,9,4,Prohibited,18,5,14,7.5,18,3.333,18,,,7.143,18,33
+CIV,Côte d’Ivoire,16,10,3.333,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,77
+CMR,Cameroon,14,6,6,Unknown,21,1.25,16,5,18,3.333,18,,,7.143,20,120
+COD,Democratic Republic of Congo,16,6,6,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,98
+COG,Republic of Congo,16,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,18,155
+COL,Colombia,15,12,2,Regulated,18,5,14,7.5,16,6.667,18,,,7.143,18,25
+COM,Comoros,15,6,6,Unknown,18,5,15,6.25,18,3.333,,MIXED,0.143,0.143,18,19
+CPV,Cabo Verde,15,10,3.333,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,80
+CRI,Costa Rica,15,13,1.333,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,122
+CUB,Cuba,16,9,4,Prohibited,18,5,16,5,18,3.333,16,,,10,16,63
+CYP,Cyprus,15,10,3.333,Prohibited,18,5,17,3.75,17,5,18,,,7.143,18,118
+CZE,Czech Republic,15,10,3.333,Regulated,18,5,15,6.25,18,3.333,18,,,7.143,18,43
+DEU,Germany,15,13,1.333,Prohibited,18,5,14,7.5,18,3.333,16,,,10,18,64
+DJI,Djibouti,16,10,3.333,Regulated,18,5,18,2.5,18,3.333,18,,,7.143,18,150
+DMA,Dominica,16,12,2,Regulated,18,5,16,5,18,3.333,16,,,10,18,103
+DNK,Denmark,15,10,3.333,Regulated,18,5,15,6.25,18,3.333,16,,,10,18,29
+DOM,Dominican Republic,14,15,0,Unknown,18,5,18,2.5,16,6.667,18,,,7.143,18,172
+DZA,Algeria,16,10,3.333,Prohibited,19,3.75,16,5,18,3.333,18,,,7.143,18,151
+ECU,Ecuador,15,15,0,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,16,88
+EGY,Egypt,15,12,2,Prohibited,21,1.25,18,2.5,18,3.333,21,,,2.857,18,183
+ERI,Eritrea,14,8,4.667,Unknown,18,5,18,2.5,,,18,,,7.143,18,81
+ESP,Spain,16,10,3.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,115
+EST,Estonia,15,9,4,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,49
+ETH,Ethiopia,15,8,4.667,Prohibited,18,5,18,2.5,18,3.333,21,,,2.857,18,145
+FIN,Finland,15,12,2,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,108
+FJI,Fiji,15,10,3.333,Exceptional,18,5,16,5,17,5,18,,,7.143,18,67
+FRA,France,16,13,1.333,Exceptional,18,5,15,6.25,17,5,18,,,7.143,18,108
+FSM,Micronesia,0,8,4.667,Regulated,18,5,,,16.086,6.523,21,,,2.857,18,2
+GAB,Gabon,16,10,3.333,Prohibited,21,1.25,18,2.5,18,3.333,18,,,7.143,18,182
+GBR,United Kingdom,15,11,2.667,Regulated,18,5,16,5,17,5,18,,,7.143,18,71
+GEO,Georgia,16,9,4,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,92
+GHA,Ghana,15,11,2.667,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,97
+GIN,Guinea,16,6,6,Prohibited,18,5,15,6.25,18,3.333,,NO_AGE_MINIMUM,,10,18,11
+GMB,The Gambia,18,9,4,Unknown,18,5,18,2.5,18,3.333,16,,,10,18,151
+GNB,Guinea-Bissau,16,9,4,Unknown,18,5,16,5,18,3.333,,NO_AGE_MINIMUM,10,10,18,52
+GNQ,Equatorial Guinea,16,6,6,Unknown,18,5,18,2.5,18,3.333,16,,,10,18,53
+GRC,Greece,15,10,3.333,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,59
+GTM,Guatemala,15,16,0,Prohibited,18,5,18,2.5,16,6.667,18,,,7.143,18,177
+GUY,Guyana,15,6,6,Prohibited,18,5,16,5,17,5,18,,,7.143,18,20
+HND,Honduras,14,12,2,Regulated,21,1.25,18,2.5,18,3.333,18,,,7.143,18,181
+HRV,Croatia,15,8,4.667,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,32
+HTI,Haiti,15,6,6,Unknown,18,5,15,6.25,18,3.333,,NO_AGE_MINIMUM,,10,18,5
+HUN,Hungary,16,13,1.333,Exceptional,18,5,14,7.5,17,5,18,,,7.143,18,73
+IDN,Indonesia,15,9,4,Regulated,21,1.25,15,6.25,17,5,,MIXED_UNRESOLVED,,,18,151
+IND,India,14,8,4.667,Unknown,18,5,18,2.5,18,3.333,,MIXED_UNRESOLVED,,,18,106
+IRL,Ireland,16,10,3.333,Regulated,18,5,17,3.75,17,5,18,,,7.143,18,100
+IRN,Iran,15,9,4,Prohibited,18,5,15,6.25,18,3.333,,RETAIL_BAN,0,0,18,86
+IRQ,Iraq,15,6,6,Prohibited,18,5,18,2.5,16,6.667,,RETAIL_BAN,0,0,18,96
+ISL,Iceland,15,10,3.333,Exceptional,18,5,15,6.25,18,3.333,20,,,4.286,18,66
+ISR,Israel,15,15,0,Regulated,18,5,16,5,17,5,18,,,7.143,18,142
+ITA,Italy,15,12,2,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,18,44
+JAM,Jamaica,15,6,6,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,15
+JOR,Jordan,16,10,3.333,Exceptional,18,5,18,2.5,18,3.333,18,,,7.143,18,162
+JPN,Japan,15,9,4,Exceptional,18,5,16,5,18,3.333,20,,,4.286,18,85
+KAZ,Kazakhstan,16,9,4,Exceptional,18,5,16,5,18,3.333,21,,,2.857,18,111
+KEN,Kenya,16,12,2,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,174
+KGZ,Kyrgyz Republic,16,10,3.333,Regulated,18,5,16,5,17,5,18,,,7.143,18,68
+KHM,Cambodia,15,10,3.333,Unknown,18,5,15,6.25,18,3.333,,NO_AGE_MINIMUM,10,10,18,36
+KIR,Kiribati,15,9,4,Unknown,,,15,6.25,18,3.333,21,,,2.857,18,48
+KOR,South Korea,15,9,4,Prohibited,19,3.75,16,5,18,3.333,19,,,5.714,18,128
+KWT,Kuwait,15,9,4,Unknown,21,1.25,15,6.25,18,3.333,,RETAIL_BAN,0,0,21,171
+LAO,Laos,14,9,4,Unknown,18,5,15,6.25,18,3.333,18,,,7.143,18,22
+LBN,Lebanon,14,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,21,136
+LBR,Liberia,15,6,6,Unknown,,,18,2.5,16,6.667,18,,,7.143,18,58
+LBY,Libya,18,9,4,Exceptional,18,5,16,5,18,3.333,,RETAIL_BAN,0,0,18,154
+LCA,Saint Lucia,15,10,3.333,Regulated,18,5,16,5,18,3.333,16,,,10,18,51
+LIE,Liechtenstein,15,9,4,Regulated,18,5,14,7.5,18,3.333,16,,,10,18,7
+LKA,Sri Lanka,16,11,2.667,Regulated,18,5,16,5,18,3.333,21,,,2.857,18,131
+LSO,Lesotho,15,7,5.333,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,104
+LTU,Lithuania,16,11,2.667,Regulated,18,5,16,5,18,3.333,20,,,4.286,18,125
+LUX,Luxembourg,15,12,2,Regulated,18,5,16,5,17,5,16,,,10,18,74
+LVA,Latvia,15,11,2.667,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,89
+MAR,Morocco,15,9,4,Prohibited,18,5,18,2.5,18,3.333,,MIXED,0.1,0.1,18,167
+MDA,Moldova,16,10,3.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,115
+MDG,Madagascar,15,5,6.667,Unknown,21,1.25,14,7.5,18,3.333,18,,,7.143,18,38
+MDV,Maldives,16,12,2,Prohibited,18,5,18,2.5,18,3.333,,RETAIL_BAN,0,0,18,180
+MEX,Mexico,15,14,0.667,Unknown,18,5,,,18,3.333,18,,,7.143,18,163
+MKD,North Macedonia,15,13,1.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,146
+MLI,Mali,15,9,4,Unknown,18,5,15,6.25,18,3.333,18,,,7.143,18,31
+MLT,Malta,16,11,2.667,Regulated,18,5,16,5,18,3.333,17,,,8.571,18,95
+MMR,Burma,14,5,6.667,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,6
+MNE,Montenegro,15,9,4,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,18,12
+MNG,Mongolia,16,12,2,Regulated,18,5,16,5,18,3.333,21,,,2.857,18,144
+MOZ,Mozambique,15,10,3.333,Unknown,18,5,18,2.5,18,3.333,18,,,7.143,18,138
+MRT,Mauritania,14,9,4,Unknown,18,5,18,2.5,18,3.333,,RETAIL_BAN,0,0,18,149
+MUS,Mauritius,16,12,2,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,140
+MWI,Malawi,14,8,4.667,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,30
+MYS,Malaysia,15,6,6,Regulated,18,5,16,5,17,5,,MIXED,1.043,1.043,21,38
+NAM,Namibia,14,7,5.333,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,18
+NER,Niger,14,10,3.333,Unknown,21,1.25,13,8.75,16,6.667,18,,,7.143,18,61
+NGA,Nigeria,14,9,4,Prohibited,18,5,18,2.5,18,3.333,,MIXED_UNRESOLVED,,,18,143
+NIC,Nicaragua,14,7,5.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,16,26
+NLD,Netherlands,16,13,1.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,161
+NOR,Norway,15,10,3.333,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,68
+NPL,Nepal,14,9,4,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,129
+NZL,New Zealand,0,10,3.333,Regulated,20,2.5,16,5,16,6.667,18,,,7.143,18,8
+OMN,Oman,15,10,3.333,Exceptional,18,5,18,2.5,18,3.333,18,,,7.143,21,160
+PAK,Pakistan,14,12,2,Unknown,18,5,18,2.5,18,3.333,,MIXED,0.104,0.104,18,176
+PAN,Panama,14,11,2.667,Regulated,18,5,14,7.5,16,6.667,18,,,7.143,18,9
+PER,Peru,14,14,0.667,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,18,62
+PHL,Philippines,15,13,1.333,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,127
+PNG,Papua New Guinea,16,0,10,Freely permitted,18,5,16,5,18,3.333,,MIXED,10,10,18,1
+POL,Poland,15,9,4,Regulated,18,5,15,6.25,18,3.333,18,,,7.143,18,27
+PRK,North Korea,16,12,2,Prohibited,18,5,15,6.25,18,2.5,18,,,7.143,18,126
+PRT,Portugal,16,12,2,Regulated,18,5,14,7.5,18,3.333,18,,,7.143,18,55
+PRY,Paraguay,15,13,1.333,Unknown,18,5,14,7.5,18,3.333,20,,,4.286,18,93
+QAT,Qatar,16,12,2,Prohibited,18,5,16,5,18,3.333,,MIXED_UNRESOLVED,,,18,158
+ROU,Romania,16,10,3.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,115
+RUS,Russia,16,11,2.667,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,101
+RWA,Rwanda,16,6,6,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,98
+SAU,Saudi Arabia,15,9,4,Unknown,18,5,18,2.5,18,3.333,,RETAIL_BAN,0,0,20,165
+SDN,Sudan,14,8,4.667,Unknown,18,5,18,2.5,18,3.333,,MIXED_UNRESOLVED,,,18,106
+SEN,Senegal,16,11,2.667,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,130
+SGP,Singapore,15,6,6,Regulated,21,1.25,16,5,18,3.333,18,,,7.143,21,133
+SLB,Solomon Islands,12,10,3.333,Prohibited,18,5,15,6.25,17,5,21,,,2.857,18,37
+SLE,Sierra Leone,15,9,4,Unknown,18,5,18,2.5,18,3.333,,NO_AGE_MINIMUM,10,10,18,104
+SLV,El Salvador,14,15,0,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,135
+SOM,Somalia,15,8,4.667,Unknown,18,5,18,2.5,,,,RETAIL_BAN,0,0,20,147
+SRB,Serbia,15,8,4.667,Exceptional,18,5,14,7.5,18,3.333,18,,,7.143,18,10
+STP,São Tomé and Príncipe,15,6,6,Unknown,18,5,14,7.5,18,3.333,,UNVERIFIED,,,18,4
+SUR,Suriname,16,6,6,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,21
+SVK,Slovakia,15,11,2.667,Regulated,18,5,15,6.25,18,3.333,18,,,7.143,18,54
+SVN,Slovenia,15,9,4,Regulated,18,5,15,6.25,18,3.333,18,,,7.143,18,27
+SWE,Sweden,16,10,3.333,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,77
+SWZ,Swaziland,15,7,5.333,Prohibited,21,1.25,18,2.5,18,3.333,18,,,7.143,18,179
+SYC,Seychelles,15,11,2.667,Unknown,18,5,15,6.25,18,3.333,18,,,7.143,18,65
+SYR,Syria,15,9,4,Unknown,18,5,15,6.25,18,3.333,,UNVERIFIED,,,18,42
+TCD,Chad,14,10,3.333,Unknown,21,1.25,16,5,18,3.333,18,,,7.143,18,168
+TGO,Togo,15,10,3.333,Prohibited,18,5,15,6.25,18,3.333,18,,,7.143,18,59
+THA,Thailand,15,9,4,Regulated,20,2.5,15,6.25,18,3.333,20,,,4.286,18,124
+TJK,Tajikistan,15,9,4,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,57
+TKM,Turkmenistan,18,12,2,Unknown,18,5,16,5,18,1.665,21,,,2.857,18,173
+TLS,Timor-Leste,15,9,4,Unknown,17,6.25,14,7.5,18,3.333,,NO_AGE_MINIMUM,10,10,17,3
+TON,Tonga,0,15,0,Regulated,18,5,15,6.25,18,3.333,18,,,7.143,21,13
+TTO,Trinidad and Tobago,16,7,5.333,Regulated,18,5,18,2.5,17,5,18,,,7.143,18,84
+TUN,Tunisia,16,9,4,Prohibited,18,5,18,2.5,18,3.333,,UNVERIFIED,,,18,166
+TUR,Turkey,15,12,2,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,170
+TWN,Taiwan,15,10,3.333,Regulated,18,5,16,5,18,3.333,18,,,7.143,20,82
+TZA,Tanzania,14,7,5.333,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,90
+UGA,Uganda,14,7,5.333,Prohibited,18,5,18,2.5,18,3.333,18,,,7.143,18,90
+UKR,Ukraine,16,11,2.667,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,101
+URY,Uruguay,15,14,0.667,Unknown,18,5,15,6.25,18,3.333,18,,,7.143,18,132
+USA,United States,16,12,2,Regulated,18.034,4.958,16.887,3.891,16.147,6.422,21,,,2.857,18,147
+UZB,Uzbekistan,16,11,2.667,Exceptional,18,5,16,5,18,3.333,21,,,2.857,18,137
+VCT,Saint Vincent and The Grenadines,14,12,2,Regulated,18,5,,,17,5,16,,,10,18,46
+VEN,Venezuela,14,17,0,Unknown,18,5,16,5,18,3.333,18,,,7.143,18,164
+VNM,Vietnam,15,10,3.333,Prohibited,18,5,16,5,18,3.333,18,,,7.143,18,93
+VUT,Vanuatu,15,10,3.333,Unknown,18,5,15,6.25,18,3.333,18,,,7.143,18,47
+WSM,Samoa,15,8,4.667,Exceptional,21,1.25,16,5,18,3.333,21,,,2.857,21,175
+XKX,Kosovo,15,10,3.333,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,68
+YEM,Yemen,14,9,4,Unknown,18,5,,,18,3.333,,RETAIL_BAN,0,0,18,114
+ZAF,South Africa,15,9,4,Regulated,18,5,16,5,18,3.333,18,,,7.143,18,49
+ZMB,Zambia,15,7,5.333,Prohibited,18,5,16,5,16,6.667,18,,,7.143,18,23
+ZWE,Zimbabwe,16,7,5.333,Unknown,18,5,16,5,16,6.667,18,,,7.143,18,17

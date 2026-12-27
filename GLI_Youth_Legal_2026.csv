@@ -80,7 +80,7 @@ ARE,HAZARD,Restricted-work minimum,0.556,0.007382579934,1,0.007810321001,0.00303
 ARE,CONTRACT,General contract capacity,2,0.059060639471,1,0.062482568007,0.08747559521,F186,Youth Sources,4034,
 ARE,SERVICE,Employment/service contracts,1,0.036912899669,1,0.039051605005,0.027336123503,G186,Youth Sources,4035,https://u.ae/en/information-and-services/jobs/employment-and-training-of-minors
 ARE,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.010413761335,0.012151818101,H186,Youth Sources,4036,
-ARE,HOURS,Ordinary daily hours,9,0.009843439912,1,0.010413761335,0.065606696408,I186,Youth Sources,4037,
+ARE,HOURS,Ordinary daily hours,6,0.009843439912,1,0.010413761335,0.043737797605,I186,Youth Sources,4037,https://uaelegislation.gov.ae/en/legislations/1541/download#page=7 | https://u.ae/-/media/Documents-2023/Federal-DecreeLaw-No-33-of-2021-Regarding-the-Regulation-of-Employment-Relationship-and-its-amendmen.pdf#page=14
 ARE,BUSINESS,Business formation and trade,1.111,0.051678059537,1,0.054672247006,0.042518606497,J186,Youth Sources,4038,https://www.moet.gov.ae/documents/20121/0/DecreeLaw_50_2022_pdf.pdf/d34d9209-b407-6e73-9acb-3b01522e94e6
 ARE,EARNINGS,Control of earnings,,0.051678059537,0,0,,K186,Youth Sources,4039,
 ARE,BANK,Bank accounts and payments,2,0.029530319735,1,0.031241284004,0.043737797605,L186,Youth Sources,4040,https://www.emiratesnbd.com/en/help-and-support/open-a-minor-account
@@ -299,38 +299,38 @@ BEN,DIGITAL,Digital autonomy and online expression,9.289,0.2,1,0.206085778945,1.
 BEN,TRUANCY,Enrolled attendance,8.833333,0.026460859978,1,0.027266034701,0.16859497487,AA8,Attendance and Care,25,https://www.africa-laws.org/Benin/Family%20law/Portant%20Code%20des%20personnes%20et%20de%20la%20famille.pdf
 BEN,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.018177356467,0.095431121452,AB8,Attendance and Care,24,https://www.africa-laws.org/Benin/Family%20law/Portant%20Code%20des%20personnes%20et%20de%20la%20famille.pdf
 BEN,SUPERVISION,Independent daytime movement,10,0.017640573319,1,0.018177356467,0.127241495269,AC8,Attendance and Care,24,https://www.africa-laws.org/Benin/Family%20law/Portant%20Code%20des%20personnes%20et%20de%20la%20famille.pdf
-BFA,LIGHT,Light-work minimum age,2.778,0.009843439912,1,0.010379850441,0.020184657167,C127,Youth Sources,2733,
-BFA,APPRENTICE,Apprenticeship entry age,1.111,0.009843439912,1,0.010379850441,0.008072409688,D127,Youth Sources,2734,
-BFA,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007784887831,0,E127,Youth Sources,2735,
-BFA,CONTRACT,General contract capacity,1,0.059060639471,1,0.062279102645,0.043595371852,F127,Youth Sources,2736,
-BFA,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.038924439153,0.030271536329,G127,Youth Sources,2737,https://droitspourelles.com/ressources-juridiques/code-du-travail-2026/
-BFA,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.010379850441,0.008072409688,H127,Youth Sources,2738,
-BFA,HOURS,Ordinary daily hours,9,0.009843439912,1,0.010379850441,0.065393057777,I127,Youth Sources,2739,
-BFA,BUSINESS,Business formation and trade,0,0.051678059537,1,0.054494214815,0,J127,Youth Sources,2740,
-BFA,EARNINGS,Control of earnings,,0.051678059537,0,0,,K127,Youth Sources,2741,https://citizenshiprightsafrica.org/wp-content/uploads/Burkina-Faso-Loi-no.012-2025-ALT-portant-Code-des-personnes-et-de-la-famille.pdf | https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/ | https://www.justice.gov.bf/storage/documents/RBD4EAsmOmtCP2s8JO2luj5N9E59O3IoUtdkElLE.pdf | https://www.justice.gov.bf/documents?page=2
-BFA,BANK,Bank accounts and payments,2,0.029530319735,1,0.031139551323,0.043595371852,L127,Youth Sources,2742,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
-BFA,PROPERTY,Transfer/dispose of property,2,0.051678059537,1,0.054494214815,0.07629190074,M127,Youth Sources,2743,
-BFA,CREDIT,Borrowing and credit,1,0.029530319735,1,0.031139551323,0.021797685926,N127,Youth Sources,2744,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
-BFA,LEASE,Residential leases,1.074,0.029530319735,1,0.031139551323,0.023410714684,O127,Youth Sources,2745,https://leap.unep.org/en/countries/bf/national-legislation/decret-ndeg2025-1232pf-promulguant-la-loi-ndeg012-2025alt-du-1er | https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
-BFA,RESIDENCE,Independent residence,0,0.059060639471,1,0.062279102645,0,P127,Youth Sources,2746,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
-BFA,CURFEW,Freedom from curfews (all ages included),8,0.049217199559,1,0.051899252204,0.290635812344,Q127,Youth Sources,2747,https://www.smartraveller.gov.au/destinations/africa/burkina-faso
-BFA,PASSPORT,Passport and travel consent,0.75,0.036912899669,1,0.038924439153,0.020435330555,R127,Youth Sources,2748,
-BFA,GUARDIAN,Contest guardianship,1.333,0.051678059537,1,0.054494214815,0.050848551843,S127,Youth Sources,2749,
-BFA,SCHOOL,Self-directed schooling / exit,4,0.036912899669,1,0.038924439153,0.108988429629,T127,Youth Sources,2750,
-BFA,MEDICAL,Medical consent and refusal,0.833,0.036912899669,1,0.038924439153,0.02269684047,U127,Youth Sources,2751,https://de.scribd.com/document/595772589/NORMES-Mars2022-PROTOCOLES-de-PEC-Du-VIH-Au-Burkina-version-Finale-complete-30-06-2022
-BFA,CONFIDENTIAL,Medical data confidentiality,0,0.029530319735,1,0.031139551323,0,V127,Youth Sources,2752,https://clr.africanchildforum.org/Legislation%20Per%20Country/burkina%20faso/bfaso_hivaids_2008_fr.pdf | https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/113778/BFA-113778.pdf | https://www.an.bf/index.php/loip/143
-BFA,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.054494214815,0,W127,Youth Sources,2753,https://archive.crin.org/en/library/publications/burkina-faso-access-justice-children.html
-BFA,DIGITAL,Digital autonomy and online expression,9.813,0.2,1,0.210898842963,1.448685242197,X127,Youth Digital Model,128,https://www.securite.gov.bf/default-title?cHash=08c88c9d9c88feb8b858cb7bf08edaea&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=729 | https://www.actualite.bf/csc/
-BFA,TRUANCY,Enrolled attendance,8.055556,0.026460859978,1,0.027902823766,0.157340931582,AA127,Attendance and Care,27,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
-BFA,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.018601882511,0.09765988318,AB127,Attendance and Care,26,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
-BFA,SUPERVISION,Independent daytime movement,9.8,0.017640573319,1,0.018601882511,0.127608914022,AC127,Attendance and Care,26,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,LIGHT,Light-work minimum age,2.778,0.009843439912,1,0.009843439912,0.019141553252,C127,Youth Sources,2733,
+BFA,APPRENTICE,Apprenticeship entry age,1.111,0.009843439912,1,0.009843439912,0.007655243219,D127,Youth Sources,2734,
+BFA,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E127,Youth Sources,2735,
+BFA,CONTRACT,General contract capacity,1,0.059060639471,1,0.059060639471,0.04134244763,F127,Youth Sources,2736,
+BFA,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.036912899669,0.028707162073,G127,Youth Sources,2737,https://droitspourelles.com/ressources-juridiques/code-du-travail-2026/
+BFA,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H127,Youth Sources,2738,
+BFA,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I127,Youth Sources,2739,
+BFA,BUSINESS,Business formation and trade,0,0.051678059537,1,0.051678059537,0,J127,Youth Sources,2740,
+BFA,EARNINGS,Control of earnings,0.5,0.051678059537,1,0.051678059537,0.018087320838,K127,Youth Sources,2741,https://cgd-burkina.org/wp-content/uploads/2026/01/Burkina-Faso-Loi-no.012-2025-ALT-portant-Code-des-personnes-et-de-la-famille.pdf#page=142 | https://www.justice.gov.bf/storage/documents/RBD4EAsmOmtCP2s8JO2luj5N9E59O3IoUtdkElLE.pdf
+BFA,BANK,Bank accounts and payments,2,0.029530319735,1,0.029530319735,0.04134244763,L127,Youth Sources,2742,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,PROPERTY,Transfer/dispose of property,2,0.051678059537,1,0.051678059537,0.072349283352,M127,Youth Sources,2743,
+BFA,CREDIT,Borrowing and credit,1,0.029530319735,1,0.029530319735,0.020671223815,N127,Youth Sources,2744,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,LEASE,Residential leases,1.074,0.029530319735,1,0.029530319735,0.022200894377,O127,Youth Sources,2745,https://leap.unep.org/en/countries/bf/national-legislation/decret-ndeg2025-1232pf-promulguant-la-loi-ndeg012-2025alt-du-1er | https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,RESIDENCE,Independent residence,0,0.059060639471,1,0.059060639471,0,P127,Youth Sources,2746,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,CURFEW,Freedom from curfews (all ages included),8,0.049217199559,1,0.049217199559,0.27561631753,Q127,Youth Sources,2747,https://www.smartraveller.gov.au/destinations/africa/burkina-faso
+BFA,PASSPORT,Passport and travel consent,0.75,0.036912899669,1,0.036912899669,0.019379272326,R127,Youth Sources,2748,
+BFA,GUARDIAN,Contest guardianship,1.333,0.051678059537,1,0.051678059537,0.048220797354,S127,Youth Sources,2749,
+BFA,SCHOOL,Self-directed schooling / exit,4,0.036912899669,1,0.036912899669,0.103356119074,T127,Youth Sources,2750,
+BFA,MEDICAL,Medical consent and refusal,0.833,0.036912899669,1,0.036912899669,0.021523911797,U127,Youth Sources,2751,https://de.scribd.com/document/595772589/NORMES-Mars2022-PROTOCOLES-de-PEC-Du-VIH-Au-Burkina-version-Finale-complete-30-06-2022
+BFA,CONFIDENTIAL,Medical data confidentiality,0,0.029530319735,1,0.029530319735,0,V127,Youth Sources,2752,https://clr.africanchildforum.org/Legislation%20Per%20Country/burkina%20faso/bfaso_hivaids_2008_fr.pdf | https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/113778/BFA-113778.pdf | https://www.an.bf/index.php/loip/143
+BFA,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.051678059537,0,W127,Youth Sources,2753,https://archive.crin.org/en/library/publications/burkina-faso-access-justice-children.html
+BFA,DIGITAL,Digital autonomy and online expression,9.813,0.2,1,0.2,1.37382,X127,Youth Digital Model,128,https://www.securite.gov.bf/default-title?cHash=08c88c9d9c88feb8b858cb7bf08edaea&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=729 | https://www.actualite.bf/csc/
+BFA,TRUANCY,Enrolled attendance,8.055556,0.026460859978,1,0.026460859978,0.149209857552,AA127,Attendance and Care,27,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.017640573319,0.092613009923,AB127,Attendance and Care,26,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
+BFA,SUPERVISION,Independent daytime movement,9.8,0.017640573319,1,0.017640573319,0.121014332966,AC127,Attendance and Care,26,https://droitspourelles.com/ressources-juridiques/code-des-personnes-et-de-la-famille-2025/
 BGD,LIGHT,Light-work minimum age,3.333,0.009843439912,1,0.010800243876,0.025198048988,C7,Youth Sources,93,
 BGD,APPRENTICE,Apprenticeship entry age,0.556,0.009843439912,1,0.010800243876,0.004203454917,D7,Youth Sources,94,https://bef.org.bd/wp-content/uploads/2021/08/Bangladesh-Labour-Rules-2015-English_Unofficial.pdf | https://www.dpp.gov.bd/upload_file/gazettes/60704_22970.pdf
 BGD,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.008100182907,0,E7,Youth Sources,95,
 BGD,CONTRACT,General contract capacity,1,0.059060639471,1,0.064801463259,0.045361024281,F7,Youth Sources,96,
 BGD,SERVICE,Employment/service contracts,1.667,0.036912899669,1,0.040500914537,0.047260517173,G7,Youth Sources,97,https://bdlaws.minlaw.gov.bd/act-details-952.html?lang=en | https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/76402/BGD76402%20Eng.pdf
 BGD,WORKPERMIT,"Work entry, including approval routes",2.222,0.009843439912,1,0.010800243876,0.016798699325,H7,Youth Sources,98,
-BGD,HOURS,Ordinary daily hours,3,0.009843439912,1,0.010800243876,0.022680512141,I7,Youth Sources,99,
+BGD,HOURS,Ordinary daily hours,6,0.009843439912,1,0.010800243876,0.045361024281,I7,Youth Sources,99,https://bdlaws.minlaw.gov.bd/act-print-952/section-print-26442.html | https://bdlaws.minlaw.gov.bd/act-print-952.html?lang=bn
 BGD,BUSINESS,Business formation and trade,1,0.051678059537,1,0.056701280351,0.039690896246,J7,Youth Sources,100,https://bdlaws.minlaw.gov.bd/act-print-157.html
 BGD,EARNINGS,Control of earnings,,0.051678059537,0,0,,K7,Youth Sources,101,https://bdlaws.minlaw.gov.bd/act-details-1119.html?lang=en | https://bdlaws.minlaw.gov.bd/act-details-33.html?lang=en
 BGD,BANK,Bank accounts and payments,0.5,0.029530319735,1,0.032400731629,0.01134025607,L7,Youth Sources,102,
@@ -830,7 +830,7 @@ COD,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.008489877064,0,E44,Youth
 COD,CONTRACT,General contract capacity,1,0.059060639471,1,0.067919016513,0.047543311559,F44,Youth Sources,910,https://www.droitcongolais.info/files/211.07.16-Loi-du-15-juillet-2016_Code-la-famille_modifications.pdf
 COD,SERVICE,Employment/service contracts,0.556,0.036912899669,1,0.042449385321,0.016521300767,G44,Youth Sources,911,https://www.legali.cd/legislation/codes/loi-16-010-15-07-2016/article/article-1er-le-present-code-est-applicable-a-tous-les-travailleurs-et-a-tous-les
 COD,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.011319836086,0.008803436524,H44,Youth Sources,912,
-COD,HOURS,Ordinary daily hours,3,0.009843439912,1,0.011319836086,0.02377165578,I44,Youth Sources,913,
+COD,HOURS,Ordinary daily hours,9,0.009843439912,1,0.011319836086,0.071314967339,I44,Youth Sources,913,https://annuairetravail.gouv.cd/detail?slug=arre-te-ministe-riel-n-12-cab-min-tps-045-08-du-08-aou-t-2008-fixant-les-conditions-de-travail-des-enfants | https://www.leganet.cd/Legislation/JO/2008/numeros/2008.16.pdf#page=13
 COD,BUSINESS,Business formation and trade,0,0.051678059537,1,0.059429139449,0,J44,Youth Sources,914,
 COD,EARNINGS,Control of earnings,0.5,0.051678059537,1,0.059429139449,0.020800198807,K44,Youth Sources,915,https://mail.leganet.cd/Legislation/Code%20de%20la%20famille/Loi.15.07.2016.html | https://fr.wikisource.org/wiki/Code_du_Travail_de_la_R%C3%A9publique_d%C3%A9mocratique_du_Congo
 COD,BANK,Bank accounts and payments,2.222,0.029530319735,1,0.033959508257,0.052820619142,L44,Youth Sources,916,https://www.ubardc.com/personal-banking/accounts/compte-epargne-uba/uba-ado/
@@ -880,7 +880,7 @@ COL,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E94,Youth
 COL,CONTRACT,General contract capacity,2,0.059060639471,1,0.059060639471,0.082684895259,F94,Youth Sources,2010,
 COL,SERVICE,Employment/service contracts,1,0.036912899669,1,0.036912899669,0.025839029768,G94,Youth Sources,2011,https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22106
 COL,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.009843439912,0.011486310033,H94,Youth Sources,2012,
-COL,HOURS,Ordinary daily hours,6,0.009843439912,1,0.009843439912,0.04134244763,I94,Youth Sources,2013,
+COL,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I94,Youth Sources,2013,https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=260676#page=7 | https://portalsuin.icbf.gov.co/sites/suin/Documents/Leyes%2C%20decretos%20y%20resoluciones/Ley-1098-de-2006-Gestor-Normativo.pdf#page=28
 COL,BUSINESS,Business formation and trade,2,0.051678059537,1,0.051678059537,0.072349283352,J94,Youth Sources,2014,https://www.ccc.org.co/sedevirtual/tramites-de-registros-publicos/registro-mercantil/tramites/
 COL,EARNINGS,Control of earnings,2,0.051678059537,1,0.051678059537,0.072349283352,K94,Youth Sources,2015,https://relatoria.colombiacompra.gov.co/normativa/codigo-civil-ley-84-de-1873/ | https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22106
 COL,BANK,Bank accounts and payments,2,0.029530319735,1,0.029530319735,0.04134244763,L94,Youth Sources,2016,https://normograma.sena.edu.co/compilacion/docs/concepto_sena_0018401_2020.htm | https://www.superfinanciera.gov.co/publicaciones/18996/normativaconceptos-y-jurisprudencia-conceptoshistorico-doctrina-y-conceptos-anteriores-superintendencias-bancaria-y-de-valores-doctrinas-y-conceptos-financieros-indice-general-cuenta-de-ahorros-18996/
@@ -1374,31 +1374,31 @@ FIN,DIGITAL,Digital autonomy and online expression,9.422,0.2,1,0.2,1.31908,X123,
 FIN,TRUANCY,Enrolled attendance,6.638889,0.026460859978,1,0.026460859978,0.122969498567,AA123,Attendance and Care,111,https://www.finlex.fi/fi/lainsaadanto/2020/1214
 FIN,SUPERVISION,Supervision at home,10,0.017640573319,1,0.017640573319,0.12348401323,AB123,Attendance and Care,110,https://www.finlex.fi/fi/lainsaadanto/1983/361
 FIN,SUPERVISION,Independent daytime movement,10,0.017640573319,1,0.017640573319,0.12348401323,AC123,Attendance and Care,110,https://www.finlex.fi/fi/lainsaadanto/1983/361
-FJI,LIGHT,Light-work minimum age,2.778,0.009843439912,1,0.011031156097,0.021451186146,C80,Youth Sources,1699,
-FJI,APPRENTICE,Apprenticeship entry age,0,0.009843439912,1,0.011031156097,0,D80,Youth Sources,1700,
-FJI,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.008273367073,0,E80,Youth Sources,1701,
-FJI,CONTRACT,General contract capacity,2,0.059060639471,1,0.066186936581,0.092661711213,F80,Youth Sources,1702,https://www.paclii.org/fj/legis/consol_act/soga128.pdf
-FJI,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.041366835363,0.032170987862,G80,Youth Sources,1703,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/76385/FJI76385.pdf | https://webapps.ilo.org/clodashboard/country/1A/FJI
-FJI,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.011031156097,0.012872256049,H80,Youth Sources,1704,
-FJI,HOURS,Ordinary daily hours,6,0.009843439912,1,0.011031156097,0.046330855607,I80,Youth Sources,1705,
-FJI,BUSINESS,Business formation and trade,0.75,0.051678059537,1,0.057913569508,0.030404623992,J80,Youth Sources,1706,https://www.rbf.gov.fj/wp-content/uploads/2020/05/Companies-Act-No-3-of-2015.pdf
-FJI,EARNINGS,Control of earnings,,0.051678059537,0,0,,K80,Youth Sources,1707,https://www.hcwpolicylab.org/wp-content/uploads/2023/12/2007_Fiji_employment-relations-act-eng-version.pdf | https://www.ftuc.org.fj/wp-content/uploads/2023/05/MEPIR_FAQ_2022.pdf
-FJI,BANK,Bank accounts and payments,2.222,0.029530319735,1,0.03309346829,0.051473580579,L80,Youth Sources,1708,https://www.hfc.com.fj/index.php/personal-banking-2/
-FJI,PROPERTY,Transfer/dispose of property,1,0.051678059537,1,0.057913569508,0.040539498656,M80,Youth Sources,1709,https://judiciary.gov.fj/wp-content/uploads/2023/10/29.9.2023_COA_Civ_ABU-036_2022_In-the-matter-of-Sharanjit-Kaur-Sindhu-Estate-of-Rexina-Shireen-Lateef_Morgan-JA.pdf
-FJI,CREDIT,Borrowing and credit,1,0.029530319735,1,0.03309346829,0.023165427803,N80,Youth Sources,1710,https://www.westpac.com.fj/content/dam/public/fiji/documents/Personal_Loan_Unsecured.pdf | https://bred.com.fj/wp-content/uploads/2025/03/Unsecured-Personal-Loan-Flyer.pdf
+FJI,LIGHT,Light-work minimum age,2.778,0.009843439912,1,0.01042727536,0.020276879666,C80,Youth Sources,1699,
+FJI,APPRENTICE,Apprenticeship entry age,0,0.009843439912,1,0.01042727536,0,D80,Youth Sources,1700,
+FJI,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.00782045652,0,E80,Youth Sources,1701,
+FJI,CONTRACT,General contract capacity,2,0.059060639471,1,0.062563652163,0.087589113028,F80,Youth Sources,1702,https://www.paclii.org/fj/legis/consol_act/soga128.pdf
+FJI,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.039102282602,0.030409845179,G80,Youth Sources,1703,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/76385/FJI76385.pdf | https://webapps.ilo.org/clodashboard/country/1A/FJI
+FJI,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.01042727536,0.012167587618,H80,Youth Sources,1704,
+FJI,HOURS,Ordinary daily hours,6,0.009843439912,1,0.01042727536,0.043794556514,I80,Youth Sources,1705,
+FJI,BUSINESS,Business formation and trade,0.75,0.051678059537,1,0.054743195642,0.028740177712,J80,Youth Sources,1706,https://www.rbf.gov.fj/wp-content/uploads/2020/05/Companies-Act-No-3-of-2015.pdf
+FJI,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.054743195642,0.031920757379,K80,Youth Sources,1707,https://www.hcwpolicylab.org/wp-content/uploads/2023/12/2007_Fiji_employment-relations-act-eng-version.pdf#page=70 | https://judiciary.gov.fj/wp-content/uploads/2024/12/28.11.2024_COA_Civ_ABU099_2023_Professional-Security-Services-Ltd-v-The-Labour-Officer_Judgment_Prematilaka-RJA.pdf#page=8
+FJI,BANK,Bank accounts and payments,2.222,0.029530319735,1,0.031281826081,0.048655752287,L80,Youth Sources,1708,https://www.hfc.com.fj/index.php/personal-banking-2/
+FJI,PROPERTY,Transfer/dispose of property,1,0.051678059537,1,0.054743195642,0.03832023695,M80,Youth Sources,1709,https://judiciary.gov.fj/wp-content/uploads/2023/10/29.9.2023_COA_Civ_ABU-036_2022_In-the-matter-of-Sharanjit-Kaur-Sindhu-Estate-of-Rexina-Shireen-Lateef_Morgan-JA.pdf
+FJI,CREDIT,Borrowing and credit,1,0.029530319735,1,0.031281826081,0.021897278257,N80,Youth Sources,1710,https://www.westpac.com.fj/content/dam/public/fiji/documents/Personal_Loan_Unsecured.pdf | https://bred.com.fj/wp-content/uploads/2025/03/Unsecured-Personal-Loan-Flyer.pdf
 FJI,LEASE,Residential leases,,0.029530319735,0,0,,O80,Youth Sources,1711,
-FJI,RESIDENCE,Independent residence,1,0.059060639471,1,0.066186936581,0.046330855607,P80,Youth Sources,1712,https://judiciary.gov.fj/courts/magistrates-court/family/
-FJI,CURFEW,Freedom from curfews (all ages included),8.5,0.049217199559,1,0.055155780484,0.328176893879,Q80,Youth Sources,1713,https://www.fijitimes.com.fj/6pm-curfew-imposed-to-protect-children/ | https://www.fiji.gov.fj/strengthening-inter-agency-collaboration-to-address-child-safety-concerns-during-the-festive-season-2/ | https://www.fbcnews.com.fj/news/cautious-approach-to-village-bylaws-amid-push-for-reform/
-FJI,PASSPORT,Passport and travel consent,0.5,0.036912899669,1,0.041366835363,0.014478392377,R80,Youth Sources,1714,https://www.foreignaffairs.gov.fj/fiji-high-commission-to-australia/passport-booking/
-FJI,GUARDIAN,Contest guardianship,2,0.051678059537,1,0.057913569508,0.081078997311,S80,Youth Sources,1715,https://judiciary.gov.fj/courts/magistrates-court/family/
-FJI,SCHOOL,Self-directed schooling / exit,0,0.036912899669,1,0.041366835363,0,T80,Youth Sources,1716,
-FJI,MEDICAL,Medical consent and refusal,0,0.036912899669,1,0.041366835363,0,U80,Youth Sources,1717,https://fijigp.com/wp-content/uploads/2020/08/Medical-Practitioner-code-of-profeesional-conduct-.pdf
-FJI,CONFIDENTIAL,Medical data confidentiality,1,0.029530319735,1,0.03309346829,0.023165427803,V80,Youth Sources,1718,https://www.health.gov.fj/wp-content/uploads/2014/09/9_HIV-AIDS-Decree1.pdf | https://www.health.gov.fj/wp-content/uploads/2014/09/10_HIV-AIDS-Amendment-Decree-20111.pdf
-FJI,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.057913569508,0,W80,Youth Sources,1719,
-FJI,DIGITAL,Digital autonomy and online expression,10,0.2,1,0.224132136644,1.568924956508,X80,Youth Digital Model,81,https://lexlint.io/law/fj | https://fijisun.com.fj/news/nation/online-safety-act-reforms-still-under-legal-rreview
+FJI,RESIDENCE,Independent residence,1,0.059060639471,1,0.062563652163,0.043794556514,P80,Youth Sources,1712,https://judiciary.gov.fj/courts/magistrates-court/family/
+FJI,CURFEW,Freedom from curfews (all ages included),8.5,0.049217199559,1,0.052136376802,0.310211441973,Q80,Youth Sources,1713,https://www.fijitimes.com.fj/6pm-curfew-imposed-to-protect-children/ | https://www.fiji.gov.fj/strengthening-inter-agency-collaboration-to-address-child-safety-concerns-during-the-festive-season-2/ | https://www.fbcnews.com.fj/news/cautious-approach-to-village-bylaws-amid-push-for-reform/
+FJI,PASSPORT,Passport and travel consent,0.5,0.036912899669,1,0.039102282602,0.013685798911,R80,Youth Sources,1714,https://www.foreignaffairs.gov.fj/fiji-high-commission-to-australia/passport-booking/
+FJI,GUARDIAN,Contest guardianship,2,0.051678059537,1,0.054743195642,0.076640473899,S80,Youth Sources,1715,https://judiciary.gov.fj/courts/magistrates-court/family/
+FJI,SCHOOL,Self-directed schooling / exit,0,0.036912899669,1,0.039102282602,0,T80,Youth Sources,1716,
+FJI,MEDICAL,Medical consent and refusal,0,0.036912899669,1,0.039102282602,0,U80,Youth Sources,1717,https://fijigp.com/wp-content/uploads/2020/08/Medical-Practitioner-code-of-profeesional-conduct-.pdf
+FJI,CONFIDENTIAL,Medical data confidentiality,1,0.029530319735,1,0.031281826081,0.021897278257,V80,Youth Sources,1718,https://www.health.gov.fj/wp-content/uploads/2014/09/9_HIV-AIDS-Decree1.pdf | https://www.health.gov.fj/wp-content/uploads/2014/09/10_HIV-AIDS-Amendment-Decree-20111.pdf
+FJI,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.054743195642,0,W80,Youth Sources,1719,
+FJI,DIGITAL,Digital autonomy and online expression,10,0.2,1,0.211862427238,1.483036990666,X80,Youth Digital Model,81,https://lexlint.io/law/fj | https://fijisun.com.fj/news/nation/online-safety-act-reforms-still-under-legal-rreview
 FJI,TRUANCY,Enrolled attendance,,0.026460859978,0,0,,AA80,Attendance and Care,113,https://en.wikisource.org/wiki/Rotuma_Act#SECTION_16.-ROTUMA_(PRIMARY_SCHOOLS)_REGULATIONS
-FJI,SUPERVISION,Supervision at home,7.638889,0.017640573319,1,0.019769096948,0.105709756049,AB80,Attendance and Care,112,https://judiciary.gov.fj/wp-content/uploads/2021/03/Child-Bench-Book.pdf#page=58
-FJI,SUPERVISION,Independent daytime movement,9.933333,0.017640573319,1,0.019769096948,0.137461116163,AC80,Attendance and Care,112,https://judiciary.gov.fj/wp-content/uploads/2021/03/Child-Bench-Book.pdf#page=58
+FJI,SUPERVISION,Supervision at home,7.638889,0.017640573319,1,0.018686873406,0.099922866193,AB80,Attendance and Care,112,https://judiciary.gov.fj/wp-content/uploads/2021/03/Child-Bench-Book.pdf#page=58
+FJI,SUPERVISION,Independent daytime movement,9.933333,0.017640573319,1,0.018686873406,0.129936055388,AC80,Attendance and Care,112,https://judiciary.gov.fj/wp-content/uploads/2021/03/Child-Bench-Book.pdf#page=58
 FRA,LIGHT,Light-work minimum age,2.222,0.009843439912,1,0.009843439912,0.015310486439,C174,Youth Sources,3767,
 FRA,APPRENTICE,Apprenticeship entry age,1.111,0.009843439912,1,0.009843439912,0.007655243219,D174,Youth Sources,3768,
 FRA,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E174,Youth Sources,3769,
@@ -1505,7 +1505,7 @@ GEO,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007784887831,0,E125,Yout
 GEO,CONTRACT,General contract capacity,1,0.059060639471,1,0.062279102645,0.043595371852,F125,Youth Sources,2692,
 GEO,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.038924439153,0.030271536329,G125,Youth Sources,2693,https://matsne.gov.ge/en/document/view/1155567?publication=29
 GEO,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.010379850441,0.008072409688,H125,Youth Sources,2694,
-GEO,HOURS,Ordinary daily hours,9,0.009843439912,1,0.010379850441,0.065393057777,I125,Youth Sources,2695,
+GEO,HOURS,Ordinary daily hours,6,0.009843439912,1,0.010379850441,0.043595371852,I125,Youth Sources,2695,https://www.matsne.gov.ge/en/document/view/1155567 | https://uaelegislation.gov.ae/en/legislations/1541/download#page=7
 GEO,BUSINESS,Business formation and trade,0.556,0.051678059537,1,0.054494214815,0.021209148406,J125,Youth Sources,2696,
 GEO,EARNINGS,Control of earnings,,0.051678059537,0,0,,K125,Youth Sources,2697,https://matsne.gov.ge/en/document/view/31702 | https://www.matsne.gov.ge/en/document/view/31702?publication=77
 GEO,BANK,Bank accounts and payments,3.333,0.029530319735,1,0.031139551323,0.072651687191,L125,Youth Sources,2698,https://www.libertybank.ge/en/produqtebi/chemtvis/angarishebi-da-baratebi/pirveli-barati
@@ -1630,9 +1630,9 @@ GNQ,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007908013832,0,E27,Youth
 GNQ,CONTRACT,General contract capacity,1.074,0.059060639471,1,0.063264110656,0.047561958391,F27,Youth Sources,536,https://www.wipo.int/wipolex/en/legislation/details/10798
 GNQ,SERVICE,Employment/service contracts,0.5,0.036912899669,1,0.03954006916,0.013839024206,G27,Youth Sources,537,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/113235/EG%20TRA.pdf
 GNQ,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.010544018443,0.008200083143,H27,Youth Sources,538,
-GNQ,HOURS,Ordinary daily hours,1,0.009843439912,1,0.010544018443,0.00738081291,I27,Youth Sources,539,
+GNQ,HOURS,Ordinary daily hours,6,0.009843439912,1,0.010544018443,0.044284877459,I27,Youth Sources,539,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/113235/EG%20TRA.pdf#page=25 | https://boe.gob.gq/files/Ley%20General%20de%20Trabajo1.pdf#page=3
 GNQ,BUSINESS,Business formation and trade,0,0.051678059537,1,0.055356096824,0,J27,Youth Sources,540,
-GNQ,EARNINGS,Control of earnings,0.556,0.051678059537,1,0.055356096824,0.021544592884,K27,Youth Sources,541,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/113235/EG%20TRA.pdf
+GNQ,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.055356096824,0.032278140058,K27,Youth Sources,541,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/113235/EG%20TRA.pdf#page=29 | https://boe.gob.gq/files/Ley%20General%20de%20Trabajo1.pdf#page=3
 GNQ,BANK,Bank accounts and payments,1,0.029530319735,1,0.031632055328,0.022142438729,L27,Youth Sources,542,https://www.beac.int/ | https://www.bannge.com/wp-content/uploads/2023/09/LISTADO_PRECIO2023_FORMAT_MARKETING.pdf | https://www.bvm-ac.org/wp-content/uploads/2025/07/RAPPORT-DE-GESTION-BANGE-2024.pdf | https://www.bannge.com/wp-content/uploads/2019/10/KYC-BANGE-PARTICULARES-ACTUALIZADO.pdf | https://www.bannge.com/wp-content/uploads/2024/06/TARIFAS_PRODUCTOS_Y_SERVICIOS_BANGE_2024.pdf
 GNQ,PROPERTY,Transfer/dispose of property,0.833,0.051678059537,1,0.055356096824,0.032278140058,M27,Youth Sources,543,https://www.wipo.int/wipolex/en/legislation/details/10798
 GNQ,CREDIT,Borrowing and credit,1,0.029530319735,1,0.031632055328,0.022142438729,N27,Youth Sources,544,https://www.wipo.int/wipolex/en/legislation/details/10798
@@ -1655,7 +1655,7 @@ GRC,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E102,Yout
 GRC,CONTRACT,General contract capacity,0,0.059060639471,1,0.059060639471,0,F102,Youth Sources,2186,
 GRC,SERVICE,Employment/service contracts,1,0.036912899669,1,0.036912899669,0.025839029768,G102,Youth Sources,2187,https://help.unhcr.org/greece/living-in-greece/access-to-employment/
 GRC,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.009843439912,0.011486310033,H102,Youth Sources,2188,
-GRC,HOURS,Ordinary daily hours,6,0.009843439912,1,0.009843439912,0.04134244763,I102,Youth Sources,2189,
+GRC,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I102,Youth Sources,2189,https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/prostasia/anilikoi/chronika-oria-ergasias/ | https://ypergasias.gov.gr/ergasiakes-scheseis/atomikes-ergasiakes-sxeseis/eidikes-katigories-ergazomenon/
 GRC,BUSINESS,Business formation and trade,0,0.051678059537,1,0.051678059537,0,J102,Youth Sources,2190,https://eugo.gov.gr/en/page/starting-sole-proprietorship
 GRC,EARNINGS,Control of earnings,2.222,0.051678059537,1,0.051678059537,0.080380053804,K102,Youth Sources,2191,https://www.taxheaven.gr/law/%CE%A0.%CE%94.456/1984/arthro/135
 GRC,BANK,Bank accounts and payments,2.222,0.029530319735,1,0.029530319735,0.045931459316,L102,Youth Sources,2192,https://www.alpha.gr/en/lp/myalpha-online-pocket-money
@@ -2457,7 +2457,7 @@ LSO,SERVICE,Employment/service contracts,1,0.036912899669,1,0.038036118407,0.026
 LSO,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.010142964909,0.011835825752,H53,Youth Sources,1110,
 LSO,HOURS,Ordinary daily hours,9,0.009843439912,1,0.010142964909,0.063900678924,I53,Youth Sources,1111,
 LSO,BUSINESS,Business formation and trade,2,0.051678059537,1,0.05325056577,0.074550792078,J53,Youth Sources,1112,https://businessregistrations.gov.ls/law/companies-act-2011.html | https://businessregistrations.gov.ls/law/business-licensing-registration-act-2019.html
-LSO,EARNINGS,Control of earnings,1.111,0.051678059537,1,0.05325056577,0.041412965,K53,Youth Sources,1113,https://mps.gov.ls/wp-content/uploads/2025/01/Labour-Act-2024.pdf
+LSO,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.05325056577,0.031050404901,K53,Youth Sources,1113,https://mps.gov.ls/wp-content/uploads/2025/01/Labour-Act-2024.pdf | https://labour.gov.sb/wp-content/uploads/dlm_uploads/2016/07/Labour-Act-Cap-73.pdf#page=16
 LSO,BANK,Bank accounts and payments,2,0.029530319735,1,0.030428894726,0.042600452616,L53,Youth Sources,1114,https://www.lpb.co.ls/minor-savings-account/
 LSO,PROPERTY,Transfer/dispose of property,2,0.051678059537,1,0.05325056577,0.074550792078,M53,Youth Sources,1115,
 LSO,CREDIT,Borrowing and credit,1,0.029530319735,1,0.030428894726,0.021300226308,N53,Youth Sources,1116,https://digitallibrary.un.org/record/1488430/files/CRC_C_11_Add.20-EN.pdf
@@ -2499,31 +2499,31 @@ LTU,DIGITAL,Digital autonomy and online expression,9.378,0.2,1,0.2,1.31292,X147,
 LTU,TRUANCY,Enrolled attendance,6.944444,0.026460859978,1,0.026460859978,0.128629172216,AA147,Attendance and Care,201,https://www.infolex.lt/teise/DocumentSinglePart.aspx?AktoId=336765&StrNr=80
 LTU,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.017640573319,0.092613009923,AB147,Attendance and Care,200,https://www.e-tar.lt/portal/it/legalActPrint?actualEditionId=XkYfzXKKDP&documentId=TAR.C8205E261830
 LTU,SUPERVISION,Independent daytime movement,9.277778,0.017640573319,1,0.017640573319,0.11456572613,AC147,Attendance and Care,200,https://www.e-tar.lt/portal/it/legalActPrint?actualEditionId=XkYfzXKKDP&documentId=TAR.C8205E261830
-LUX,LIGHT,Light-work minimum age,1.667,0.009843439912,1,0.010379850441,0.012112247479,C74,Youth Sources,1567,https://webapps.ilo.org/clodashboard/country/1A/LUX | https://guichet.public.lu/en/entreprises/ressources-humaines/contrat-convention/jeunes-actifs/etudiant.html
-LUX,APPRENTICE,Apprenticeship entry age,1.667,0.009843439912,1,0.010379850441,0.012112247479,D74,Youth Sources,1568,
-LUX,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007784887831,0,E74,Youth Sources,1569,
-LUX,CONTRACT,General contract capacity,0,0.059060639471,1,0.062279102645,0,F74,Youth Sources,1570,
-LUX,SERVICE,Employment/service contracts,0.833,0.036912899669,1,0.038924439153,0.02269684047,G74,Youth Sources,1571,https://guichet.public.lu/en/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant-cdd.html
-LUX,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.010379850441,0.012112247479,H74,Youth Sources,1572,
-LUX,HOURS,Ordinary daily hours,9,0.009843439912,1,0.010379850441,0.065393057777,I74,Youth Sources,1573,
-LUX,BUSINESS,Business formation and trade,0,0.051678059537,1,0.054494214815,0,J74,Youth Sources,1574,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/74300/LUX-74300.pdf
-LUX,EARNINGS,Control of earnings,,0.051678059537,0,0,,K74,Youth Sources,1575,https://legilux.public.lu/ | https://legilux.public.lu/eli/etat/leg/loi/1989/03/24/n1/consolide/20260701 | https://legislator.ch/fr/sources/law/lu/code_civil/code-civil-code-civil-texte-consolide-au-2025-12-26 | https://justice.public.lu/fr/organisation-justice/juridictions-judiciaires/tribunaux-arrondissement/juge-affaires-familiales/tutelle-mineurs.html
-LUX,BANK,Bank accounts and payments,1.667,0.029530319735,1,0.031139551323,0.036336742438,L74,Youth Sources,1576,https://legilux.public.lu/eli/etat/leg/loi/1989/03/24/n1/consolide/20260701
-LUX,PROPERTY,Transfer/dispose of property,1,0.051678059537,1,0.054494214815,0.03814595037,M74,Youth Sources,1577,
-LUX,CREDIT,Borrowing and credit,1,0.029530319735,1,0.031139551323,0.021797685926,N74,Youth Sources,1578,https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/gestion/fiducie/fiducie.html
-LUX,LEASE,Residential leases,0,0.029530319735,1,0.031139551323,0,O74,Youth Sources,1579,https://guichet.public.lu/en/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html
-LUX,RESIDENCE,Independent residence,0,0.059060639471,1,0.062279102645,0,P74,Youth Sources,1580,
-LUX,CURFEW,Freedom from curfews (all ages included),9,0.049217199559,1,0.051899252204,0.326965288887,Q74,Youth Sources,1581,https://www.protection-of-minors.eu/en/country/LU
-LUX,PASSPORT,Passport and travel consent,0,0.036912899669,1,0.038924439153,0,R74,Youth Sources,1582,
-LUX,GUARDIAN,Contest guardianship,2,0.051678059537,1,0.054494214815,0.07629190074,S74,Youth Sources,1583,https://platform.who.int/docs/default-source/mca-documents/policy-documents/law/LUX-CC-55-02-LAW-2018-fra-Civil-Code.pdf
-LUX,SCHOOL,Self-directed schooling / exit,4,0.036912899669,1,0.038924439153,0.108988429629,T74,Youth Sources,1584,
-LUX,MEDICAL,Medical consent and refusal,9,0.036912899669,1,0.038924439153,0.245223966665,U74,Youth Sources,1585,
-LUX,CONFIDENTIAL,Medical data confidentiality,8,0.029530319735,1,0.031139551323,0.174381487407,V74,Youth Sources,1586,
-LUX,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.054494214815,0,W74,Youth Sources,1587,
-LUX,DIGITAL,Digital autonomy and online expression,9.289,0.2,1,0.210898842963,1.371327546598,X74,Youth Digital Model,75,https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data/are-there-any-specific-safeguards-data-about-children_en
-LUX,TRUANCY,Enrolled attendance,7,0.026460859978,1,0.027902823766,0.136723836452,AA74,Attendance and Care,203,https://mint.gouvernement.lu/dam-assets/circulaires/2023/pice-jointe-1-loi-du-20-juillet-2023-relative-lobligation-scolaire.pdf
-LUX,SUPERVISION,Supervision at home,7.277778,0.017640573319,1,0.018601882511,0.094766259906,AB74,Attendance and Care,202,https://travaux.public.lu/dam-assets/fr/publications/c/code-de-la-rue/brochure-code-de-la-rue.pdf
-LUX,SUPERVISION,Independent daytime movement,9.444444,0.017640573319,1,0.018601882511,0.122979106366,AC74,Attendance and Care,202,https://travaux.public.lu/dam-assets/fr/publications/c/code-de-la-rue/brochure-code-de-la-rue.pdf
+LUX,LIGHT,Light-work minimum age,1.667,0.009843439912,1,0.009843439912,0.011486310033,C74,Youth Sources,1567,https://webapps.ilo.org/clodashboard/country/1A/LUX | https://guichet.public.lu/en/entreprises/ressources-humaines/contrat-convention/jeunes-actifs/etudiant.html
+LUX,APPRENTICE,Apprenticeship entry age,1.667,0.009843439912,1,0.009843439912,0.011486310033,D74,Youth Sources,1568,
+LUX,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E74,Youth Sources,1569,
+LUX,CONTRACT,General contract capacity,0,0.059060639471,1,0.059060639471,0,F74,Youth Sources,1570,
+LUX,SERVICE,Employment/service contracts,0.833,0.036912899669,1,0.036912899669,0.021523911797,G74,Youth Sources,1571,https://guichet.public.lu/en/citoyens/travail/conditions-travail/contrat-jeunes-actifs/contrat-etudiant-cdd.html
+LUX,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.009843439912,0.011486310033,H74,Youth Sources,1572,
+LUX,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I74,Youth Sources,1573,
+LUX,BUSINESS,Business formation and trade,0,0.051678059537,1,0.051678059537,0,J74,Youth Sources,1574,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/74300/LUX-74300.pdf
+LUX,EARNINGS,Control of earnings,0.5,0.051678059537,1,0.051678059537,0.018087320838,K74,Youth Sources,1575,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/74300/LUX-74300.pdf#page=54 | https://verdikts.eu/lu/lois/civil/387
+LUX,BANK,Bank accounts and payments,1.667,0.029530319735,1,0.029530319735,0.034458930099,L74,Youth Sources,1576,https://legilux.public.lu/eli/etat/leg/loi/1989/03/24/n1/consolide/20260701
+LUX,PROPERTY,Transfer/dispose of property,1,0.051678059537,1,0.051678059537,0.036174641676,M74,Youth Sources,1577,
+LUX,CREDIT,Borrowing and credit,1,0.029530319735,1,0.029530319735,0.020671223815,N74,Youth Sources,1578,https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/gestion/fiducie/fiducie.html
+LUX,LEASE,Residential leases,0,0.029530319735,1,0.029530319735,0,O74,Youth Sources,1579,https://guichet.public.lu/en/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html
+LUX,RESIDENCE,Independent residence,0,0.059060639471,1,0.059060639471,0,P74,Youth Sources,1580,
+LUX,CURFEW,Freedom from curfews (all ages included),9,0.049217199559,1,0.049217199559,0.310068357222,Q74,Youth Sources,1581,https://www.protection-of-minors.eu/en/country/LU
+LUX,PASSPORT,Passport and travel consent,0,0.036912899669,1,0.036912899669,0,R74,Youth Sources,1582,
+LUX,GUARDIAN,Contest guardianship,2,0.051678059537,1,0.051678059537,0.072349283352,S74,Youth Sources,1583,https://platform.who.int/docs/default-source/mca-documents/policy-documents/law/LUX-CC-55-02-LAW-2018-fra-Civil-Code.pdf
+LUX,SCHOOL,Self-directed schooling / exit,4,0.036912899669,1,0.036912899669,0.103356119074,T74,Youth Sources,1584,
+LUX,MEDICAL,Medical consent and refusal,9,0.036912899669,1,0.036912899669,0.232551267916,U74,Youth Sources,1585,
+LUX,CONFIDENTIAL,Medical data confidentiality,8,0.029530319735,1,0.029530319735,0.165369790518,V74,Youth Sources,1586,
+LUX,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.051678059537,0,W74,Youth Sources,1587,
+LUX,DIGITAL,Digital autonomy and online expression,9.289,0.2,1,0.2,1.30046,X74,Youth Digital Model,75,https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data/are-there-any-specific-safeguards-data-about-children_en
+LUX,TRUANCY,Enrolled attendance,7,0.026460859978,1,0.026460859978,0.129658213892,AA74,Attendance and Care,203,https://mint.gouvernement.lu/dam-assets/circulaires/2023/pice-jointe-1-loi-du-20-juillet-2023-relative-lobligation-scolaire.pdf
+LUX,SUPERVISION,Supervision at home,7.277778,0.017640573319,1,0.017640573319,0.089868923484,AB74,Attendance and Care,202,https://travaux.public.lu/dam-assets/fr/publications/c/code-de-la-rue/brochure-code-de-la-rue.pdf
+LUX,SUPERVISION,Independent daytime movement,9.444444,0.017640573319,1,0.017640573319,0.116623784785,AC74,Attendance and Care,202,https://travaux.public.lu/dam-assets/fr/publications/c/code-de-la-rue/brochure-code-de-la-rue.pdf
 LVA,LIGHT,Light-work minimum age,2.778,0.009843439912,1,0.009843439912,0.019141553252,C101,Youth Sources,2161,
 LVA,APPRENTICE,Apprenticeship entry age,1.667,0.009843439912,1,0.009843439912,0.011486310033,D101,Youth Sources,2162,
 LVA,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E101,Youth Sources,2163,
@@ -2755,7 +2755,7 @@ MMR,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.010226273092,0,E16,Youth
 MMR,CONTRACT,General contract capacity,0,0.059060639471,1,0.081810184733,0,F16,Youth Sources,294,
 MMR,SERVICE,Employment/service contracts,2.222,0.036912899669,1,0.051131365458,0.079529725833,G16,Youth Sources,295,https://natlex.ilo.org/dyn/natlex2/files/download/109405/MMR109405.pdf | https://servicetrade.gov.mm/service/measures/Measures%20relating%20to%20the%20Child%E2%80%99s%20Rights%20Law
 MMR,WORKPERMIT,"Work entry, including approval routes",2.222,0.009843439912,1,0.013635030789,0.021207926889,H16,Youth Sources,296,https://www.dol.gov/agencies/ilab/resources/reports/child-labor/burma | https://webapps.ilo.org/clodashboard/country/1A/MMR
-MMR,HOURS,Ordinary daily hours,3,0.009843439912,1,0.013635030789,0.028633564656,I16,Youth Sources,297,https://www.dol.gov/sites/dolgov/files/Hachemian.Sara.C%40dol.gov/ILOGUI~1.PDF
+MMR,HOURS,Ordinary daily hours,9,0.009843439912,1,0.013635030789,0.085900693969,I16,Youth Sources,297,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/88477/MMR88477%20Eng%202016.pdf#page=25 | https://www.ilo.org/media/401641/download#page=48
 MMR,BUSINESS,Business formation and trade,0.5,0.051678059537,1,0.071583911641,0.025054369074,J16,Youth Sources,298,https://servicetrade.gov.mm/horizontal/law-detail/the-myanmar-companies-law | https://www.dica.gov.mm/sites/default/files/document-files/final_mcl_english_version_6_dec_president_signed_version_cl_0.pdf
 MMR,EARNINGS,Control of earnings,,0.051678059537,0,0,,K16,Youth Sources,299,https://world.moleg.go.kr/web/wli/lgslXmlViewerPage.do?DLD_CFM_NO=LQ3UATSF6EGM9NE3VNRD&FL_SEQ=91630 | https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103626/MMR103626%20Eng.pdf
 MMR,BANK,Bank accounts and payments,2.778,0.029530319735,1,0.040905092366,0.079544042616,L16,Youth Sources,300,https://www.kbzbank.com/en/cards/teens-card/
@@ -2905,7 +2905,7 @@ MWI,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E26,Youth
 MWI,CONTRACT,General contract capacity,2,0.059060639471,1,0.059060639471,0.082684895259,F26,Youth Sources,514,https://malawilii.org/akn/mw/act/1967/14/eng%402014-12-31
 MWI,SERVICE,Employment/service contracts,2.222,0.036912899669,1,0.036912899669,0.057414324146,G26,Youth Sources,515,https://labour.gov.mw/images/documents/employment-act.pdf | https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=112666
 MWI,WORKPERMIT,"Work entry, including approval routes",2.222,0.009843439912,1,0.009843439912,0.015310486439,H26,Youth Sources,516,
-MWI,HOURS,Ordinary daily hours,3,0.009843439912,1,0.009843439912,0.020671223815,I26,Youth Sources,517,
+MWI,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I26,Youth Sources,517,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/58791/MWI58791.pdf#page=25 | https://www.ilo.org/sites/default/files/2024-06/Malawi_NCLS_2015_Report_Final.pdf#page=138
 MWI,BUSINESS,Business formation and trade,0.5,0.051678059537,1,0.051678059537,0.018087320838,J26,Youth Sources,518,https://studylib.net/doc/27534523/companies-act-2013-011414
 MWI,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.051678059537,0.030133476516,K26,Youth Sources,519,https://www.labour.gov.mw/index.php/downloads/labour-act?download=5%3Aemployment-act
 MWI,BANK,Bank accounts and payments,0.889,0.029530319735,1,0.029530319735,0.018376717971,L26,Youth Sources,520,https://www.centenarybank.co.mw/terms-and-conditions | https://www.centenarybank.co.mw/banking/accounts/students-account
@@ -3057,7 +3057,7 @@ NLD,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.036912899669,0
 NLD,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H169,Youth Sources,3662,https://webapps.ilo.org/clodashboard/country/1A/NLD | https://www.rijksoverheid.nl/themas/werk/bijbaan-vakantiewerk-en-stage-door-jongeren/werken-als-je-16-of-17-jaar-bent/vraag-en-antwoord/bijbaan-vakantiewerk-en-stage-door-jongeren/wat-voor-werk-15-jaar
 NLD,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I169,Youth Sources,3663,https://www.rijksoverheid.nl/themas/werk/werktijden/vraag-en-antwoord/bijbaan-vakantiewerk-en-stage-door-jongeren/hoeveel-uur-werken-16-17-jaar
 NLD,BUSINESS,Business formation and trade,2,0.051678059537,1,0.051678059537,0.072349283352,J169,Youth Sources,3664,
-NLD,EARNINGS,Control of earnings,0.75,0.051678059537,1,0.051678059537,0.027130981257,K169,Youth Sources,3665,
+NLD,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.051678059537,0.030133476516,K169,Youth Sources,3665,https://zoek.officielebekendmakingen.nl/stb-1996-406.html | https://openwet.nl/nl/BWBR0005290/2026-10-08.html
 NLD,BANK,Bank accounts and payments,2,0.029530319735,1,0.029530319735,0.04134244763,L169,Youth Sources,3666,
 NLD,PROPERTY,Transfer/dispose of property,0.833,0.051678059537,1,0.051678059537,0.030133476516,M169,Youth Sources,3667,https://www.government.nl/themes/family-health-and-care/family-law/parental-responsibility-and-guardianship
 NLD,CREDIT,Borrowing and credit,1,0.029530319735,1,0.029530319735,0.020671223815,N169,Youth Sources,3668,
@@ -3274,31 +3274,31 @@ PHL,DIGITAL,Digital autonomy and online expression,9.813,0.2,1,0.2,1.37382,X116,
 PHL,TRUANCY,Enrolled attendance,7.333333,0.026460859978,1,0.026460859978,0.135832408379,AA116,Attendance and Care,263,https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/22773
 PHL,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.017640573319,0.092613009923,AB116,Attendance and Care,262,https://ldr.senate.gov.ph/sites/default/files/2025-04/19741210-PD-0603-FM.pdf
 PHL,SUPERVISION,Independent daytime movement,9.111111,0.017640573319,1,0.017640573319,0.112507655127,AC116,Attendance and Care,262,https://ldr.senate.gov.ph/sites/default/files/2025-04/19741210-PD-0603-FM.pdf
-PNG,LIGHT,Light-work minimum age,3.889,0.009843439912,1,0.011449441891,0.03116881566,C131,Youth Sources,2821,
-PNG,APPRENTICE,Apprenticeship entry age,2,0.009843439912,1,0.011449441891,0.016029218647,D131,Youth Sources,2822,https://www.paclii.org/pg/legis/consol_act/aatta1986312.pdf
-PNG,HAZARD,Restricted-work minimum,1.111,0.007382579934,1,0.008587081418,0.006678173219,E131,Youth Sources,2823,
-PNG,CONTRACT,General contract capacity,1,0.059060639471,1,0.068696651346,0.048087655942,F131,Youth Sources,2824,
-PNG,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.042935407091,0.033390866095,G131,Youth Sources,2825,
-PNG,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.011449441891,0.008904230959,H131,Youth Sources,2826,
-PNG,HOURS,Ordinary daily hours,9,0.009843439912,1,0.011449441891,0.072131483913,I131,Youth Sources,2827,
-PNG,BUSINESS,Business formation and trade,0.5,0.051678059537,1,0.060109569928,0.021038349475,J131,Youth Sources,2828,https://www.ipa.gov.pg/Documentation/PG/ActsAndRegulations/Companies_Act_1997_%28consolidated_to_2014%29.pdf | https://www.wipo.int/wipolex/en/legislation/details/7461
-PNG,EARNINGS,Control of earnings,,0.051678059537,0,0,,K131,Youth Sources,2829,
-PNG,BANK,Bank accounts and payments,2,0.029530319735,1,0.034348325673,0.048087655942,L131,Youth Sources,2830,https://www.bsp.com.pg/personal-banking/savings-accounts-and-term-deposits/kids-savings-account/ | https://www.bsp.com.pg/personal-banking/banking-with-us/sumatin-account/
+PNG,LIGHT,Light-work minimum age,3.889,0.009843439912,1,0.010800243876,0.029401503905,C131,Youth Sources,2821,
+PNG,APPRENTICE,Apprenticeship entry age,2,0.009843439912,1,0.010800243876,0.015120341427,D131,Youth Sources,2822,https://www.paclii.org/pg/legis/consol_act/aatta1986312.pdf
+PNG,HAZARD,Restricted-work minimum,1.111,0.007382579934,1,0.008100182907,0.006299512247,E131,Youth Sources,2823,
+PNG,CONTRACT,General contract capacity,1,0.059060639471,1,0.064801463259,0.045361024281,F131,Youth Sources,2824,
+PNG,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.040500914537,0.031497561235,G131,Youth Sources,2825,
+PNG,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.010800243876,0.008399349663,H131,Youth Sources,2826,
+PNG,HOURS,Ordinary daily hours,9,0.009843439912,1,0.010800243876,0.068041536422,I131,Youth Sources,2827,
+PNG,BUSINESS,Business formation and trade,0.5,0.051678059537,1,0.056701280351,0.019845448123,J131,Youth Sources,2828,https://www.ipa.gov.pg/Documentation/PG/ActsAndRegulations/Companies_Act_1997_%28consolidated_to_2014%29.pdf | https://www.wipo.int/wipolex/en/legislation/details/7461
+PNG,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.056701280351,0.033062516573,K131,Youth Sources,2829,https://pngdpm-web.s3.amazonaws.com/documents/doc_EmploymentAct1978.pdf#page=29 | https://pngdpm-web.s3.amazonaws.com/documents/doc_EmploymentAct1978.pdf#page=31
+PNG,BANK,Bank accounts and payments,2,0.029530319735,1,0.032400731629,0.045361024281,L131,Youth Sources,2830,https://www.bsp.com.pg/personal-banking/savings-accounts-and-term-deposits/kids-savings-account/ | https://www.bsp.com.pg/personal-banking/banking-with-us/sumatin-account/
 PNG,PROPERTY,Transfer/dispose of property,,0.051678059537,0,0,,M131,Youth Sources,2831,https://justice.gov.pg/public-trustee
-PNG,CREDIT,Borrowing and credit,1,0.029530319735,1,0.034348325673,0.024043827971,N131,Youth Sources,2832,https://nbcpng.com.pg/personal-loan-unsecured/ | https://nbcpng.com.pg/personal-loan-secure/
-PNG,LEASE,Residential leases,1,0.029530319735,1,0.034348325673,0.024043827971,O131,Youth Sources,2833,https://oercollective.caul.edu.au/intro-bus-law-png/chapter/chapter-8-capacity-of-the-parties/
-PNG,RESIDENCE,Independent residence,1,0.059060639471,1,0.068696651346,0.048087655942,P131,Youth Sources,2834,https://www.parliament.gov.pg/uploads/acts/15A-45.pdf
-PNG,CURFEW,Freedom from curfews (all ages included),8,0.049217199559,1,0.057247209455,0.320584372948,Q131,Youth Sources,2835,https://travel.gc.ca/destinations/papua-new-guinea
-PNG,PASSPORT,Passport and travel consent,0.55,0.036912899669,1,0.042935407091,0.01653013173,R131,Youth Sources,2836,
-PNG,GUARDIAN,Contest guardianship,4,0.051678059537,1,0.060109569928,0.168306795798,S131,Youth Sources,2837,https://www.parliament.gov.pg/uploads/acts/15A-45.pdf
-PNG,SCHOOL,Self-directed schooling / exit,10,0.036912899669,1,0.042935407091,0.300547849639,T131,Youth Sources,2838,https://www.dfa.gov.pg/education/
+PNG,CREDIT,Borrowing and credit,1,0.029530319735,1,0.032400731629,0.022680512141,N131,Youth Sources,2832,https://nbcpng.com.pg/personal-loan-unsecured/ | https://nbcpng.com.pg/personal-loan-secure/
+PNG,LEASE,Residential leases,1,0.029530319735,1,0.032400731629,0.022680512141,O131,Youth Sources,2833,https://oercollective.caul.edu.au/intro-bus-law-png/chapter/chapter-8-capacity-of-the-parties/
+PNG,RESIDENCE,Independent residence,1,0.059060639471,1,0.064801463259,0.045361024281,P131,Youth Sources,2834,https://www.parliament.gov.pg/uploads/acts/15A-45.pdf
+PNG,CURFEW,Freedom from curfews (all ages included),8,0.049217199559,1,0.054001219382,0.302406828541,Q131,Youth Sources,2835,https://travel.gc.ca/destinations/papua-new-guinea
+PNG,PASSPORT,Passport and travel consent,0.55,0.036912899669,1,0.040500914537,0.015592852097,R131,Youth Sources,2836,
+PNG,GUARDIAN,Contest guardianship,4,0.051678059537,1,0.056701280351,0.158763584984,S131,Youth Sources,2837,https://www.parliament.gov.pg/uploads/acts/15A-45.pdf
+PNG,SCHOOL,Self-directed schooling / exit,10,0.036912899669,1,0.040500914537,0.283506401757,T131,Youth Sources,2838,https://www.dfa.gov.pg/education/
 PNG,MEDICAL,Medical consent and refusal,,0.036912899669,0,0,,U131,Youth Sources,2839,
-PNG,CONFIDENTIAL,Medical data confidentiality,1.389,0.029530319735,1,0.034348325673,0.033396877052,V131,Youth Sources,2840,https://www.paclii.org/pg/legis/consol_act/hmapa2003313.pdf | https://www.aidsdatahub.org/resource/papua-new-guinea-national-guidelines-hiv-care-and-treatment
-PNG,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.060109569928,0,W131,Youth Sources,2841,
-PNG,DIGITAL,Digital autonomy and online expression,9.438,0.2,1,0.232630909389,1.536899365972,X131,Youth Digital Model,132,https://www.nicta.gov.pg/wp-content/uploads/2026/05/Content-Filtering.pdf | https://www.ict.gov.pg/telcos-and-isps-begin-blocking-harmful-online-content-in-png/
-PNG,TRUANCY,Enrolled attendance,6.5,0.026460859978,1,0.030778069599,0.140040216678,AA131,Attendance and Care,265,https://fr.scribd.com/document/760651977/15A-45
-PNG,SUPERVISION,Supervision at home,6.5,0.017640573319,1,0.020518713066,0.093360144452,AB131,Attendance and Care,264,https://fr.scribd.com/document/760651977/15A-45
-PNG,SUPERVISION,Independent daytime movement,10,0.017640573319,1,0.020518713066,0.143630991464,AC131,Attendance and Care,264,https://fr.scribd.com/document/760651977/15A-45
+PNG,CONFIDENTIAL,Medical data confidentiality,1.389,0.029530319735,1,0.032400731629,0.031503231363,V131,Youth Sources,2840,https://www.paclii.org/pg/legis/consol_act/hmapa2003313.pdf | https://www.aidsdatahub.org/resource/papua-new-guinea-national-guidelines-hiv-care-and-treatment
+PNG,LITIGATE,Civil litigation standing,0,0.051678059537,1,0.056701280351,0,W131,Youth Sources,2841,
+PNG,DIGITAL,Digital autonomy and online expression,9.438,0.2,1,0.219440438978,1.44975520415,X131,Youth Digital Model,132,https://www.nicta.gov.pg/wp-content/uploads/2026/05/Content-Filtering.pdf | https://www.ict.gov.pg/telcos-and-isps-begin-blocking-harmful-online-content-in-png/
+PNG,TRUANCY,Enrolled attendance,6.5,0.026460859978,1,0.029032913646,0.132099757091,AA131,Attendance and Care,265,https://fr.scribd.com/document/760651977/15A-45
+PNG,SUPERVISION,Supervision at home,6.5,0.017640573319,1,0.019355275764,0.088066504728,AB131,Attendance and Care,264,https://fr.scribd.com/document/760651977/15A-45
+PNG,SUPERVISION,Independent daytime movement,10,0.017640573319,1,0.019355275764,0.13548693035,AC131,Attendance and Care,264,https://fr.scribd.com/document/760651977/15A-45
 POL,LIGHT,Light-work minimum age,2.778,0.009843439912,1,0.009843439912,0.019141553252,C82,Youth Sources,1743,
 POL,APPRENTICE,Apprenticeship entry age,1.667,0.009843439912,1,0.009843439912,0.011486310033,D82,Youth Sources,1744,
 POL,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E82,Youth Sources,1745,
@@ -3757,7 +3757,7 @@ SUR,SERVICE,Employment/service contracts,0.556,0.036912899669,1,0.036912899669,0
 SUR,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H6,Youth Sources,76,https://www.dol.gov/sites/dolgov/files/ILAB/child_labor_reports/tda2024/Suriname.pdf#page=3 | https://webapps.ilo.org/clodashboard/country/1A/SUR
 SUR,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I6,Youth Sources,77,
 SUR,BUSINESS,Business formation and trade,2,0.051678059537,1,0.051678059537,0.072349283352,J6,Youth Sources,78,https://www.dna.sr/media/rqvnqwf2/s-b-_2024_no-_164__wet-__boek_1.pdf | https://www.sris.sr/wp-content/uploads/2025/01/S.B-2024-no.-164-Burgerlijk-Wetboek.pdf | https://www.rvo.nl/onderwerpen/landen-en-gebieden/suriname/zo-start-u-een-bedrijf-suriname
-SUR,EARNINGS,Control of earnings,1.111,0.051678059537,1,0.051678059537,0.040190026902,K6,Youth Sources,79,https://www.sris.sr/wp-content/uploads/2025/01/S.B-2024-no.-164-Burgerlijk-Wetboek.pdf | https://gov.sr/wp-content/uploads/2025/06/AWJ-Nieuwsbrief-50ste-editie-mei-2025-Final.pdf | https://www.sris.sr/wp-content/uploads/2025/01/S.B.-2024-no.-164-BOEK-7.pdf | https://gov.sr/inwerkingtreding-nieuw-burgerlijk-wetboek-vindt-voortgang-op-1-mei-2025/ | https://lexlint.io/law/sr
+SUR,EARNINGS,Control of earnings,0.833,0.051678059537,1,0.051678059537,0.030133476516,K6,Youth Sources,79,https://www.sris.sr/wp-content/uploads/2025/03/S.B.-2024-no.-164-BOEK-7.pdf | https://www.sris.sr/wp-content/uploads/2025/03/S.B.-2024-no.-164-BOEK-1.pdf
 SUR,BANK,Bank accounts and payments,2.778,0.029530319735,1,0.029530319735,0.057424659757,L6,Youth Sources,80,https://www.dsb.sr/nl/particulier/producten/betalen/student-account/ | https://www.hakrinbank.com/en/youth/making-payments/domestic/student-account/ | https://vcbbank.sr/studentenrekeningen/
 SUR,PROPERTY,Transfer/dispose of property,1,0.051678059537,1,0.051678059537,0.036174641676,M6,Youth Sources,81,https://www.sris.sr/wp-content/uploads/2025/03/S.B.-2024-no.-164-BOEK-1.pdf | https://gov.sr/minister-van-justitie-en-politie-ontvangt-nieuwe-wetbundel-burgerlijk-wetboek/
 SUR,CREDIT,Borrowing and credit,1,0.029530319735,1,0.029530319735,0.020671223815,N6,Youth Sources,82,https://www.sris.sr/nbw-weetjes/ | https://burgerzaken.gov.sr/huwelijken | https://www.sris.sr/wp-content/uploads/2025/03/S.B.-2024-no.-164-BOEK-1.pdf
@@ -3980,7 +3980,7 @@ THA,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E49,Youth
 THA,CONTRACT,General contract capacity,1,0.059060639471,1,0.059060639471,0.04134244763,F49,Youth Sources,1020,
 THA,SERVICE,Employment/service contracts,1,0.036912899669,1,0.036912899669,0.025839029768,G49,Youth Sources,1021,
 THA,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.009843439912,0.011486310033,H49,Youth Sources,1022,
-THA,HOURS,Ordinary daily hours,3,0.009843439912,1,0.009843439912,0.020671223815,I49,Youth Sources,1023,
+THA,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I49,Youth Sources,1023,https://www.mol.go.th/wp-content/uploads/sites/2/1998/01/Labour_Protection_Act_BE2541.pdf#page=14 | https://www.mol.go.th/wp-content/uploads/sites/2/1998/01/Labour_Protection_Act_BE2541.pdf#page=20
 THA,BUSINESS,Business formation and trade,2,0.051678059537,1,0.051678059537,0.072349283352,J49,Youth Sources,1024,
 THA,EARNINGS,Control of earnings,1,0.051678059537,1,0.051678059537,0.036174641676,K49,Youth Sources,1025,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/49727/THA81031%20Eng%202014.pdf | https://www.sbpac.go.th/home/wp-content/uploads/2024/02/%E0%B8%9B.%E0%B8%9E.%E0%B8%9E.pdf
 THA,BANK,Bank accounts and payments,1.333,0.029530319735,1,0.029530319735,0.027554741345,L49,Youth Sources,1026,
@@ -4005,7 +4005,7 @@ TJK,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E50,Youth
 TJK,CONTRACT,General contract capacity,1,0.059060639471,1,0.059060639471,0.04134244763,F50,Youth Sources,1042,
 TJK,SERVICE,Employment/service contracts,1.667,0.036912899669,1,0.036912899669,0.043073662624,G50,Youth Sources,1043,https://ncl.tj/node/398
 TJK,WORKPERMIT,"Work entry, including approval routes",1.667,0.009843439912,1,0.009843439912,0.011486310033,H50,Youth Sources,1044,
-TJK,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I50,Youth Sources,1045,
+TJK,HOURS,Ordinary daily hours,6,0.009843439912,1,0.009843439912,0.04134244763,I50,Youth Sources,1045,https://mmk.tj/system/files/Legislation/1329-tj.pdf#page=39 | https://mmih.adlia.tj/SEARCH/DocumentView?DocumentId=127424&compareid=127424
 TJK,BUSINESS,Business formation and trade,0.556,0.051678059537,1,0.051678059537,0.020113100772,J50,Youth Sources,1046,
 TJK,EARNINGS,Control of earnings,2.222,0.051678059537,1,0.051678059537,0.080380053804,K50,Youth Sources,1047,https://ncz.tj/content/%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8-%D1%82%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD
 TJK,BANK,Bank accounts and payments,1.667,0.029530319735,1,0.029530319735,0.034458930099,L50,Youth Sources,1048,https://www.wipo.int/wipolex/en/legislation/details/23706 | https://prg.kz/Document/?doc_id=35039815
@@ -4205,7 +4205,7 @@ TZA,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007804186923,0,E17,Youth
 TZA,CONTRACT,General contract capacity,1,0.059060639471,1,0.062433495385,0.04370344677,F17,Youth Sources,316,https://tanzanialaws.com/statutes/principal-legislation/181-law-of-contract-act
 TZA,SERVICE,Employment/service contracts,1,0.036912899669,1,0.039020934616,0.027314654231,G17,Youth Sources,317,https://oagmis.oag.go.tz/portal/legislation/3142
 TZA,WORKPERMIT,"Work entry, including approval routes",2.222,0.009843439912,1,0.010405582564,0.01618484312,H17,Youth Sources,318,
-TZA,HOURS,Ordinary daily hours,1,0.009843439912,1,0.010405582564,0.007283907795,I17,Youth Sources,319,
+TZA,HOURS,Ordinary daily hours,6,0.009843439912,1,0.010405582564,0.04370344677,I17,Youth Sources,319,https://www.kazi.go.tz/uploads/documents/en-1599787054-1489142992-GN%2047%20%20THE%20EMPLOYMENT%20AND%20LABOUR%20RELATIONS%20%28GENERAL%29%20REGULATIONS%2C%202016.pdf#page=4 | https://archive.gazettes.africa/archive/tz-znz/2011/tz-znz-government-gazette-legal-supplement-part-i-dated-2011-07-29-no-6419.pdf#page=81
 TZA,BUSINESS,Business formation and trade,2,0.051678059537,1,0.054629308462,0.076481031847,J17,Youth Sources,320,https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/tz/tz015en.html | https://www.tic.go.tz/pages/company-registration
 TZA,EARNINGS,Control of earnings,,0.051678059537,0,0,,K17,Youth Sources,321,https://tanzanialii.org/ | https://oagmis.oag.go.tz/portal/acts/revised/555/download | https://oagmis.oag.go.tz/portal/acts/262 | https://tanzlii.org/akn/tz/act/2004/6/eng%402025-12-31
 TZA,BANK,Bank accounts and payments,2,0.029530319735,1,0.031216747693,0.04370344677,L17,Youth Sources,322,https://www.absa.co.tz/personal/junior-bonus-savings-account/
@@ -4330,7 +4330,7 @@ UZB,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E150,Yout
 UZB,CONTRACT,General contract capacity,1,0.059060639471,1,0.059060639471,0.04134244763,F150,Youth Sources,3242,
 UZB,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.036912899669,0.028707162073,G150,Youth Sources,3243,https://gov.uz/en/advice/554/document/2227 | https://www.lex.uz/docs/6257291?ONDATE=12.09.2026+00
 UZB,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H150,Youth Sources,3244,
-UZB,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I150,Youth Sources,3245,
+UZB,HOURS,Ordinary daily hours,6,0.009843439912,1,0.009843439912,0.04134244763,I150,Youth Sources,3245,https://lex.uz/en/docs/6257291?ONDATE=15.10.2026+01 | https://lex.uz/ru/docs/6257291?type=pdf#page=154
 UZB,BUSINESS,Business formation and trade,0.556,0.051678059537,1,0.051678059537,0.020113100772,J150,Youth Sources,3246,https://gov.uz/oz/advice/58/document/567
 UZB,EARNINGS,Control of earnings,2.222,0.051678059537,1,0.051678059537,0.080380053804,K150,Youth Sources,3247,https://lex.uz/acts/111181
 UZB,BANK,Bank accounts and payments,1.667,0.029530319735,1,0.029530319735,0.034458930099,L150,Youth Sources,3248,https://www.lex.uz/mact/111181?ONDATE=25.07.2026+00
@@ -4349,31 +4349,31 @@ UZB,DIGITAL,Digital autonomy and online expression,9.2,0.2,1,0.2,1.288,X150,Yout
 UZB,TRUANCY,Enrolled attendance,6.638889,0.026460859978,1,0.026460859978,0.122969498567,AA150,Attendance and Care,349,https://lex.uz/docs/97661?type=pdf
 UZB,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.017640573319,0.092613009923,AB150,Attendance and Care,348,https://lex.uz/uz/docs/-5953883
 UZB,SUPERVISION,Independent daytime movement,9.222222,0.017640573319,1,0.017640573319,0.113879698346,AC150,Attendance and Care,348,https://lex.uz/uz/docs/-5953883
-VCT,LIGHT,Light-work minimum age,2.222,0.009843439912,1,0.012331900505,0.019181038045,C76,Youth Sources,1611,https://webapps.ilo.org/clodashboard/country/1A/VCT | https://www.dol.gov/agencies/ilab/resources/reports/child-labor/st-vincent-and-grenadines
+VCT,LIGHT,Light-work minimum age,2.222,0.009843439912,1,0.011582049898,0.018014720412,C76,Youth Sources,1611,https://webapps.ilo.org/clodashboard/country/1A/VCT | https://www.dol.gov/agencies/ilab/resources/reports/child-labor/st-vincent-and-grenadines
 VCT,APPRENTICE,Apprenticeship entry age,,0.009843439912,0,0,,D76,Youth Sources,1612,https://dol.gov.vc/dol/index.php/legislation
-VCT,HAZARD,Restricted-work minimum,2.222,0.007382579934,1,0.009248925379,0.014385778534,E76,Youth Sources,1613,
-VCT,CONTRACT,General contract capacity,2,0.059060639471,1,0.07399140303,0.103587964242,F76,Youth Sources,1614,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
-VCT,SERVICE,Employment/service contracts,2.222,0.036912899669,1,0.046244626894,0.07192889267,G76,Youth Sources,1615,https://www.dol.gov/agencies/ilab/resources/reports/child-labor/saint-vincent-and-the-grenadines | https://www.ilo.org/
-VCT,WORKPERMIT,"Work entry, including approval routes",2.222,0.009843439912,1,0.012331900505,0.019181038045,H76,Youth Sources,1616,
-VCT,HOURS,Ordinary daily hours,9,0.009843439912,1,0.012331900505,0.077690973181,I76,Youth Sources,1617,
-VCT,BUSINESS,Business formation and trade,0.5,0.051678059537,1,0.064742477651,0.022659867178,J76,Youth Sources,1618,https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc020en.html
-VCT,EARNINGS,Control of earnings,,0.051678059537,0,0,,K76,Youth Sources,1619,
-VCT,BANK,Bank accounts and payments,2.778,0.029530319735,1,0.036995701515,0.071941841166,L76,Youth Sources,1620,https://www.bosvg.com/savings/
-VCT,PROPERTY,Transfer/dispose of property,2,0.051678059537,1,0.064742477651,0.090639468712,M76,Youth Sources,1621,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf | https://www.cavehill.uwi.edu/lawlibrary/UNICEF-Database/law-of-minors-act/
-VCT,CREDIT,Borrowing and credit,0,0.029530319735,1,0.036995701515,0,N76,Youth Sources,1622,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
-VCT,LEASE,Residential leases,2,0.029530319735,1,0.036995701515,0.051793982121,O76,Youth Sources,1623,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
+VCT,HAZARD,Restricted-work minimum,2.222,0.007382579934,1,0.008686537424,0.013511040309,E76,Youth Sources,1613,
+VCT,CONTRACT,General contract capacity,2,0.059060639471,1,0.06949229939,0.097289219146,F76,Youth Sources,1614,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
+VCT,SERVICE,Employment/service contracts,2.222,0.036912899669,1,0.043432687119,0.067555201544,G76,Youth Sources,1615,https://www.dol.gov/agencies/ilab/resources/reports/child-labor/saint-vincent-and-the-grenadines | https://www.ilo.org/
+VCT,WORKPERMIT,"Work entry, including approval routes",2.222,0.009843439912,1,0.011582049898,0.018014720412,H76,Youth Sources,1616,
+VCT,HOURS,Ordinary daily hours,9,0.009843439912,1,0.011582049898,0.072966914359,I76,Youth Sources,1617,
+VCT,BUSINESS,Business formation and trade,0.5,0.051678059537,1,0.060805761966,0.021282016688,J76,Youth Sources,1618,https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc020en.html
+VCT,EARNINGS,Control of earnings,0.417,0.051678059537,1,0.060805761966,0.017749201918,K76,Youth Sources,1619,https://www.classnk.com/hp/pdf/activities/statutory/mlc/flag/svg/mlc_svg_circular-mlc-02-v8_20201208.pdf#page=58 | https://www.classnk.com/hp/pdf/activities/statutory/mlc/flag/svg/mlc_svg_circular-mlc-02-v8_20201208.pdf#page=48
+VCT,BANK,Bank accounts and payments,2.778,0.029530319735,1,0.034746149695,0.067567362697,L76,Youth Sources,1620,https://www.bosvg.com/savings/
+VCT,PROPERTY,Transfer/dispose of property,2,0.051678059537,1,0.060805761966,0.085128066752,M76,Youth Sources,1621,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf | https://www.cavehill.uwi.edu/lawlibrary/UNICEF-Database/law-of-minors-act/
+VCT,CREDIT,Borrowing and credit,0,0.029530319735,1,0.034746149695,0,N76,Youth Sources,1622,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
+VCT,LEASE,Residential leases,2,0.029530319735,1,0.034746149695,0.048644609573,O76,Youth Sources,1623,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
 VCT,RESIDENCE,Independent residence,,0.059060639471,0,0,,P76,Youth Sources,1624,
-VCT,CURFEW,Freedom from curfews (all ages included),9,0.049217199559,1,0.061659502525,0.388454865907,Q76,Youth Sources,1625,https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/Safety-and-security
-VCT,PASSPORT,Passport and travel consent,1.1,0.036912899669,1,0.046244626894,0.035608362708,R76,Youth Sources,1626,
+VCT,CURFEW,Freedom from curfews (all ages included),9,0.049217199559,1,0.057910249491,0.364834571796,Q76,Youth Sources,1625,https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/Safety-and-security
+VCT,PASSPORT,Passport and travel consent,1.1,0.036912899669,1,0.043432687119,0.033443169081,R76,Youth Sources,1626,
 VCT,GUARDIAN,Contest guardianship,,0.051678059537,0,0,,S76,Youth Sources,1627,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
-VCT,SCHOOL,Self-directed schooling / exit,0,0.036912899669,1,0.046244626894,0,T76,Youth Sources,1628,
-VCT,MEDICAL,Medical consent and refusal,1.111,0.036912899669,1,0.046244626894,0.035964446335,U76,Youth Sources,1629,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Age-of-Majority-Act-Cap-226.pdf
+VCT,SCHOOL,Self-directed schooling / exit,0,0.036912899669,1,0.043432687119,0,T76,Youth Sources,1628,
+VCT,MEDICAL,Medical consent and refusal,1.111,0.036912899669,1,0.043432687119,0.033777600772,U76,Youth Sources,1629,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Age-of-Majority-Act-Cap-226.pdf
 VCT,CONFIDENTIAL,Medical data confidentiality,,0.029530319735,0,0,,V76,Youth Sources,1630,https://www.health.gov.vc/health/index.php/administration/patients-guide | https://www.searchlight.vc/news/2019/10/15/svg-adopts-charter-of-patients-rights-and-responsibilities/
-VCT,LITIGATE,Civil litigation standing,2,0.051678059537,1,0.064742477651,0.090639468712,W76,Youth Sources,1631,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
-VCT,DIGITAL,Digital autonomy and online expression,10,0.2,1,0.25056079207,1.753925544493,X76,Youth Digital Model,77,https://www.uwi.edu/data-protection/resources-external-svg | https://reclaimthenet.org/global-age-verification-map
-VCT,TRUANCY,Enrolled attendance,3.333333,0.026460859978,1,0.033150270175,0.077350622673,AA76,Attendance and Care,351,https://education.gov.vc/education/images/PDF/education_act_2006.pdf
-VCT,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.022100180116,0.116025945611,AB76,Attendance and Care,350,https://st-vincent.vlex.com/vid/jn-v-jp-et-1067763931
-VCT,SUPERVISION,Independent daytime movement,10,0.017640573319,1,0.022100180116,0.154701260815,AC76,Attendance and Care,350,https://st-vincent.vlex.com/vid/jn-v-jp-et-1067763931 | https://fliphtml5.com/fgquf/owdo/
+VCT,LITIGATE,Civil litigation standing,2,0.051678059537,1,0.060805761966,0.085128066752,W76,Youth Sources,1631,https://www.cavehill.uwi.edu/lawlibrary/wp-content/uploads/sites/58/UNICEF-Database/St-Vincent/Law-of-Minors-Act-Cap-232.pdf
+VCT,DIGITAL,Digital autonomy and online expression,10,0.2,1,0.23532525219,1.647276765329,X76,Youth Digital Model,77,https://www.uwi.edu/data-protection/resources-external-svg | https://reclaimthenet.org/global-age-verification-map
+VCT,TRUANCY,Enrolled attendance,3.333333,0.026460859978,1,0.031134542737,0.072647259122,AA76,Attendance and Care,351,https://education.gov.vc/education/images/PDF/education_act_2006.pdf
+VCT,SUPERVISION,Supervision at home,7.5,0.017640573319,1,0.020756361825,0.108970899581,AB76,Attendance and Care,350,https://st-vincent.vlex.com/vid/jn-v-jp-et-1067763931
+VCT,SUPERVISION,Independent daytime movement,10,0.017640573319,1,0.020756361825,0.145294532774,AC76,Attendance and Care,350,https://st-vincent.vlex.com/vid/jn-v-jp-et-1067763931 | https://fliphtml5.com/fgquf/owdo/
 VEN,LIGHT,Light-work minimum age,2.222,0.009843439912,1,0.009843439912,0.015310486439,C181,Youth Sources,3921,
 VEN,APPRENTICE,Apprenticeship entry age,2.222,0.009843439912,1,0.009843439912,0.015310486439,D181,Youth Sources,3922,
 VEN,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E181,Youth Sources,3923,https://www.dol.gov/agencies/ilab/resources/reports/child-labor/venezuela
