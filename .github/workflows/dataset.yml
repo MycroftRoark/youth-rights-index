@@ -47,4 +47,18 @@ jobs:
           const citation = fs.readFileSync('CITATION.cff','utf8')
           assert(citation.includes(data.identifier.slice('https://doi.org/'.length)), 'Citation DOI differs')
           assert(citation.includes(data.version), 'Citation version differs')
+          const {createHash} = require('node:crypto')
+          const compare = fs.readFileSync('compare.html', 'utf8')
+          const manifest = fs.readFileSync('SHA256SUMS.txt', 'utf8').split(/\r?\n/)
+          const release = compare.match(/const\s+release\s*=\s*\{([^}]+)\}/)
+          assert(release, 'Expected the comparison page to pin its source tables')
+          for (const name of ['Core', 'Legal', 'Rights']) {
+            const file = 'GLI_Youth_' + name + '_2026.csv'
+            const hash = createHash('sha256').update(fs.readFileSync(file)).digest('hex')
+            const rows = manifest.filter(line => line.endsWith('  ' + file))
+            assert.deepEqual(rows, [hash + '  ' + file], 'Check the release manifest for ' + file)
+            const pins = [...release[1].matchAll(/\b(\w+)\s*:\s*['"]([0-9a-f]{64})['"]/g)]
+              .filter(match => match[1] === name).map(match => match[2])
+            assert.deepEqual(pins, [hash], 'Check the comparison page checksum for ' + file)
+          }
           NODE
