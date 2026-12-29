@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legal sources by country and activity | Youth Rights Index 2026.2</title>
+<meta name="description" content="Trace 4,600 Youth Rights Index observations to the workbook, original links and supporting records. Filter by country, activity or citation gaps.">
+<link rel="canonical" href="https://mycroftroark.github.io/youth-rights-index/sources.html">
+<link rel="icon" href="mark.svg">
+<style>
+@font-face{font-family:DM;src:url(sans.woff2);font-display:swap}
+@font-face{font-family:Source;src:url(serif.woff2);font-display:swap}
+:root{--ink:#11264b;--blue:#183fc6;--muted:#425574;--rule:#cdd7e7}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 24px 4em;max-width:1150px;font:16px/1.54 DM,sans-serif;color:var(--ink)}
+a{color:var(--blue);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:#09695f}
+nav,nav a,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,.bar{justify-content:space-between}
+nav{padding:20px 0;border-bottom:1px solid var(--rule)}
+nav a{text-decoration:none;font-weight:700}
+main{margin-top:34px}
+h1,h2{font:500 clamp(38px,6vw,64px)/1.04 Source,Georgia,serif;letter-spacing:-.035em;margin:8px 0 14px}
+h2{font-size:32px}
+.eyebrow{color:var(--blue);font-size:13px;font-weight:700;letter-spacing:.1em}
+p{max-width:81ch;margin:.65em 0}
+.intro{font-size:19px;max-width:72ch}
+summary{font-weight:700;color:var(--blue);cursor:pointer}
+details{margin:1.2em 0}
+details p{color:var(--muted)}
+.filters{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:16px;padding:18px 20px;background:#f1f5ff;border-radius:10px}
+label{font-weight:700;font-size:14px;min-width:0}
+select,button{font:inherit;font-weight:500;border:1px solid #96a9ca;color:var(--ink);background:white;padding:9px;border-radius:6px;min-height:42px;cursor:pointer}
+select{display:block;width:100%;margin-top:4px;font-size:16px}
+button{font-size:15px}
+#save{color:white;background:var(--blue);border-color:var(--blue);font-weight:700;padding:9px 14px}
+button:disabled{opacity:.5;cursor:default}
+.bar{padding:16px 0 10px;font-size:15px}
+#count{margin-right:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:left;table-layout:fixed}
+th,td{vertical-align:top;padding:14px 12px 14px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+th{font-weight:700}
+thead th{color:var(--muted);font-size:13px;padding-bottom:8px}
+th:nth-child(1){width:26%}th:nth-child(2){width:16%}th:nth-child(3){width:22%}
+small{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:2px}
+td a{display:block}
+.score{font-variant-numeric:tabular-nums}
+.warn{color:#8a460b}
+.extra{margin-top:6px}
+footer{margin-top:36px;color:var(--muted);font-size:15px}
+[hidden]{display:none!important}
+@media(max-width:750px){
+ body{padding:0 16px 3em}
+ main{margin-top:22px}
+ nav{font-size:14px}
+ .intro{font-size:17px}
+ .filters{grid-template-columns:1fr;padding:12px;gap:10px}
+ table,tbody{display:block}
+ thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:14px 0;border-top:1px solid var(--rule)}
+ th,td{border:0;padding:0}
+ tbody th:first-child,td:last-child{grid-column:1/-1;width:auto}
+ td:nth-child(2):before{content:"Score · "}
+ #count{width:100%}
+}
+</style></head>
+<body>
+<nav><a href="./"><img src="mark.svg" alt="" width="32">Youth Rights Index</a><a href="./#data">Data &amp; citation</a></nav>
+<main>
+<div class="eyebrow">YOUTH RIGHTS INDEX &nbsp; / &nbsp; 2026.2</div>
+<h1>Trace a legal score</h1>
+<p class="intro">Find the workbook cell behind each score, open the finding and check the cited sources. Try <a href="?country=ALB&amp;activity=CONTRACT">contract capacity in Albania</a> or <a href="?activity=EARNINGS">control of earnings across countries</a>.</p>
+<p>Of 4,380 scored observations, <a href="?status=direct">2,704 have a link in the legal export</a>. Another <a href="?status=related">470 have only a related workbook link</a>. For <a href="?status=none">1,206 we found neither</a>. The remaining <a href="?status=unscored">220 observations have no score</a>. Zero is a score.</p>
+<details>
+<summary>How to check the evidence and read coverage</summary>
+<p>Start in <a href="GLI_Youth_Rights_Index_2026.xlsx">the published workbook</a>. Open <b>Youth Scores</b> at the listed score cell, then visit the indicated sheet and note cell. Use the saved row order. Some entries contain only an age or a short classification.</p>
+<p><b>Direct</b> means the legal CSV lists a URL. A link can lead to a secondary source or describe only part of the rule. For home and daytime activities, inspect the separate notes even when the source row is shared.</p>
+<p><b>Related</b> links come from cells in column L of <b>Youth Sources</b> marked “Supporting legal source” for the same ISO3 and facet code or full activity name. Among the 470 scored cases with related links alone, <a href="?status=same">187 repeat the principal finding word for word</a>. Others may describe different dates, exceptions or earlier decisions. A matching record does not verify the score or the current law. Links are reproduced as supplied and may have changed.</p>
+<p>The <a href="evidence.zip">evidence download</a> uses facet codes to find 346 of the 470 cases. Searching full activity names here adds 124 more. Use the download to read the original findings. Use this page to search the wider set of links.</p>
+<p><b>No link found</b> means neither lookup returned a URL. A written citation may still appear in the notes. This lookup excludes inferred aliases and other categories of supplemental records.</p>
+<p><b>Why the totals differ.</b> Home supervision and daytime movement share one facet. Each jurisdiction has 25 rows and 24 facets. The <a href="GLI_Youth_Rights_2026.csv">revised rankings</a> cover 4,201 of 4,416 facet slots, with 94.70% mean weighted legal coverage. The <a href="study-inputs/data/GLI_Youth_Rights_2026.csv">original study inputs</a> cover 4,196 slots and 94.55%. Coverage measures observed weight, independently of link availability.</p>
+</details>
+<p><a href="source-index-2026.2.csv" download>Source index CSV</a> · <a href="GLI_Youth_Legal_2026.csv" download>Legal CSV with direct URLs</a> · <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a></p>
+<noscript>Use the CSV files above or enable JavaScript to filter the records.</noscript>
+<section id="reader" hidden aria-label="Find source records">
+<div class="filters">
+<label>Jurisdiction<select id="country"><option value="">All jurisdictions</option></select></label>
+<label>Legal activity<select id="activity"><option value="">All activities</option></select></label>
+<label>Evidence<select id="status">
+<option value="">All records</option>
+<option value="direct">Scored · direct link</option>
+<option value="related">Scored · related link only</option>
+<option value="same">Related only · same finding</option>
+<option value="none">Scored · no link found</option>
+<option value="unscored">Unscored · any link status</option>
+</select></label>
+</div>
+<div class="bar"><strong id="count" role="status"></strong><a href="sources.html">Reset</a><button type="button" id="save">Download results ↓</button></div>
+<table aria-label="Legal observations and source links">
+<thead><tr><th>Jurisdiction and activity</th><th>Score out of 10</th><th>Workbook note</th><th>Sources</th></tr></thead>
+<tbody id="results"></tbody></table>
+<div class="bar"><button type="button" id="prev">← Previous</button><span id="range"></span><button type="button" id="next">Next →</button></div>
+</section>
+<p id="loading" role="status"></p>
+</main>
+<footer><h2>Use the data</h2>
+<p>“Download results” combines the index with the legal CSV, including both kinds of links. It includes every matching row across pages. The address bar keeps your selection for sharing.</p>
+<p><a href="DATA_DICTIONARY.md">Field definitions</a> · <a href="build_sources.py" download>Rebuild the index</a> · <a href="SHA256SUMS.txt">File checksums</a> · <a href="RIGHTS.md">Rights and attribution</a></p>
+</footer>
+<script src="sources.js"></script>
+</body></html>

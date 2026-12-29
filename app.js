@@ -108,6 +108,7 @@ function profile(r) {
   const scope = partial(r,c) ? '<p><span class="partial-note">'+pct(r[c])+' of geographic weight covered</span></p>' : ''
   $('profile').innerHTML = '<h2 id="countryName">'+r.country+'</h2><p>Overall rank '+r.youth_rank+' · '+pct(r.weighted_legal_coverage)+' legal coverage</p>'+
     '<div class="selected"><b>'+label(k)+'</b><p>'+result+'</p>'+scope+source+'<a href="'+indicator(k)+'#'+id+'">Indicator table ↗</a></div>'+
+    '<p><a href="sources.html?country='+id+'">Trace legal scores and source links</a></p>'+
     '<p><a href="'+gli+'countries/'+id.toLowerCase()+'/#youth">Compare with world medians ↗</a></p>'+
     keys.filter(m => m !== k).map(m => {
       const field=coverage(m)
