@@ -20,7 +20,7 @@ The [revised tables](https://github.com/MycroftRoark/youth-rights-index/blob/b13
 
 [Download the evidence](https://mycroftroark.github.io/youth-rights-index/evidence.zip) to trace each score to its workbook row, check related records and compare the two snapshots. A related link can refer to an exception or a previous decision. Run `python check_evidence.py` in a checkout to recompute both coverage figures. [Compare 167 working ages with the US Department of Labor reports](https://mycroftroark.github.io/youth-rights-index/work-ages.html).
 
-The [source browser](https://mycroftroark.github.io/youth-rights-index/sources.html) also checks full activity names. This locates 124 additional records with related links beyond the 346 found using facet codes alone. Join [the source index](source-index-2026.2.csv) to the legal table by score cell within the revised edition.
+The [source browser](https://mycroftroark.github.io/youth-rights-index/sources.html) and evidence download use the same records. Join [the source index](source-index-2026.2.csv) to the legal table by score cell within the revised edition.
 
 Start with GLI_Youth_Rights_2026.csv. Join the core, legal and homeschooling tables by ISO3. Preserve blanks as unknown. A zero records a scored restriction. Use weighted legal coverage alongside rank, especially for close comparisons. Coverage measures the share of legal weight observed. It does not measure confidence.
 

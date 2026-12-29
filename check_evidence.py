@@ -124,15 +124,17 @@ def collect():
 
     book = workbook()
     src = book["Youth Sources"]
-    records, links = [], defaultdict(list)
+    records, supporting = [], defaultdict(list)
     for i in sorted(int(k[1:]) for k in src if k.startswith("A") and int(k[1:]) >= 5):
         record = dict(source_row=i)
         record.update({src[c+"4"].lower().replace(" ", "_"): src.get(c+str(i), "") for c in "ABCDEFGHIJKLMN"})
         require(record["iso3"] in current, i)
         records.append(record)
-        if any(re.search(r"https?://", src.get(c+str(i), ""), re.I) for c in "FGHIJKLM"):
-            links[record["iso3"], record["facet_code"]].append(i)
+        if record["record_type"] == "Supporting legal source" and record["primary_source"]:
+            supporting[record["iso3"]].append(record)
 
+    browser = {r["score_cell"]: r for r in read(ROOT / "source-index-2026.2.csv")}
+    require(len(browser) == len(legal), "Source browser keys")
     checks = read(ROOT / CROSS)
     reference = {(r["iso3"], r["facet_code"]): r for r in checks}
     require(len(reference) == len(checks), "Repeated reference")
@@ -157,9 +159,30 @@ def collect():
             day = activity == "Independent daytime movement"
             scope, authority, exceptions, one, two = cells("HIJKO" if day else "GIJKN")
             note = age = rule = ""
-        other = [str(i) for i in links[iso, facet] if sheet != "Youth Sources" or str(i) != n]
-        direct = bool(r["source_urls"])
-        state = "principal URL" if direct else ("related record only" if other else "no URL located")
+        # Recompute the browser join. Matching the full label recovers rows whose
+        # facet field spells out the activity instead of using the short code.
+        cells_used, urls, identical, other = [], [], [], []
+        if sheet == "Youth Sources":
+            for item in supporting[iso]:
+                names = (item["facet_code"].casefold(), item["facet_or_right"].casefold())
+                if facet != item["facet_code"] and activity.casefold() not in names:
+                    continue
+                j = str(item["source_row"])
+                other.append(j)
+                for link in re.split(r"\s+[;|]\s+", item["primary_source"]):
+                    cells_used.append("L"+j)
+                    urls.append(link)
+                if note and note == item["finding_and_scope"]:
+                    identical.append("L"+j)
+        status = "direct" if r["source_urls"] else "related" if urls else "none"
+        linked_fields = dict(link_status=status, supporting_cells=" | ".join(cells_used),
+                             supporting_urls=" | ".join(urls), same_finding_cells=" | ".join(identical))
+        expected = browser.pop(r["score_cell"])
+        for field in ("iso3", "facet_code", "score", "source_sheet", "source_row"):
+            require(expected[field] == r[field], (key(r), field))
+        for field, text in linked_fields.items():
+            require(expected[field] == text, (key(r), field))
+        state = {"direct": "principal URL", "related": "related record only", "none": "no URL located"}[status]
         ref = reference.pop((iso, facet), None)
         if ref:
             require(facet in ("LIGHT", "HAZARD") and age == ref["index_age"] and ref["country"] == current[iso]["country"]
@@ -174,19 +197,22 @@ def collect():
                            source_row=n, url_status=state, source_urls=r["source_urls"],
                            finding=note, authority_or_status=authority, scope=scope, age=age,
                            conditions=exceptions, scoring_approach=rule, citation_1=one, citation_2=two,
-                           related_rows=" | ".join(other), ilab_2025_age=ref["ilab_age"] if ref else "",
+                           related_rows=" | ".join(other), **linked_fields,
+                           ilab_2025_age=ref["ilab_age"] if ref else "",
                            age_comparison=ref["comparison"] if ref else "", ilab_report=ref["report_url"] if ref else ""))
     require(not reference, "Unmatched references")
     scored = [r for r in output if r["score"]]
     n = len(scored)
     linked = sum(bool(r["source_urls"]) for r in scored)
     related = sum(r["url_status"] == "related record only" for r in scored)
+    same = sum(r["link_status"] == "related" and bool(r["same_finding_cells"]) for r in scored)
+    require(not browser and same == 187, "Check matching findings")
     print("Rows, scored, principal, related only, remaining:", len(output), n, linked, related, n-linked-related)
     print("Records, age checks, same, different, checks without principal URL:", len(records), len(checks),
           sum(x["comparison"] == "same" for x in checks), sum(x["comparison"] != "same" for x in checks),
           sum(bool(x["ilab_report"]) and not x["source_urls"] for x in scored))
     summary = (f'Of {n:,} scored activity rows, {linked:,} have a URL in the legal table. '
-               f'Another {related:,} have a link elsewhere in the workbook for the same jurisdiction and facet.')
+               f'Another {related:,} have only a related link in the workbook.')
     info = f"""Youth Rights Index 2026.2   |   https://mycroftroark.github.io/youth-rights-index/#evidence
 
 Start with evidence.csv. Filter by ISO3, then activity. Score cells refer to Youth Scores.
@@ -196,7 +222,11 @@ The saved source text can contain earlier estimates. Use the score column for th
 
 {summary}
 Related rows refer to the source_row column of records.csv, which reproduces Youth Sources.
-They can describe a different activity, earlier decision or regional exception. A link does
+The source browser and this file match the jurisdiction plus either the facet code or the
+full activity name in supporting records. The supporting_cells and supporting_urls lists are
+parallel. A repeated address means one cell contains several URLs. The same_finding_cells
+field lists exact repeats of the principal finding, including {same} scored rows with related
+links alone. Related records can describe earlier decisions or exceptions. A link does
 not establish that an authority supports the grade. A blank URL can still have a named law.
 The URL status excludes the separate US Department of Labor comparison in work-ages.csv.
 That comparison covers numeric thresholds only. Its sources, selection and limitations are at
@@ -237,7 +267,12 @@ def main():
         require(slots in text and mean in text, "Check reported coverage in "+name)
         if name == "index.html":
             require(summary in text, "Check source counts")
-    required = {PACKAGE.name, CROSS, "work-ages.html", "check_evidence.py", "index.html", "README.md", "METHODOLOGY.md"}
+    page = (ROOT / "sources.html").read_text(encoding="utf8")
+    archive = list(csv.DictReader(io.StringIO(files["evidence.csv"].decode("utf-8-sig"))))
+    for status in ("direct", "related", "none"):
+        total = sum(row["link_status"] == status and bool(row["score"]) for row in archive)
+        require(f'?status={status}">{total:,} ' in page, "Check source browser counter for "+status)
+    required = {"source-index-2026.2.csv", "sources.html", PACKAGE.name, CROSS, "work-ages.html", "check_evidence.py", "index.html", "README.md", "METHODOLOGY.md"}
     for line in (ROOT / "SHA256SUMS.txt").read_text(encoding="utf8").splitlines():
         digest, path = line.split("  ", 1)
         if path in required:

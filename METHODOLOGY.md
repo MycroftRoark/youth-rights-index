@@ -67,7 +67,7 @@ For legal observation j, let q_j be its usable evidence share (1 for fully score
 
 The [original 2026.2 tables](https://doi.org/10.5281/zenodo.25167772) covered 4,196 of 4,416 slots and 94.55% of legal weight on average. Five additional earnings findings cover Burkina Faso, Fiji, Luxembourg, Papua New Guinea and Saint Vincent and the Grenadines. The [source download](https://mycroftroark.github.io/youth-rights-index/evidence.zip) includes both scores for each activity and a coverage comparison by jurisdiction.
 
-The [source browser](https://mycroftroark.github.io/youth-rights-index/sources.html) matches the country and either the facet code or the full activity name in the supporting rows. Among scored observations without a direct link it finds the 346 covered by the code lookup in evidence.zip and 124 additional matches. These links are leads for checking a grade. Neither URL count enters the calculation. [Isolate the effects of the five new earnings grades](https://mycroftroark.github.io/youth-rights-index/earnings.html).
+The [source browser](https://mycroftroark.github.io/youth-rights-index/sources.html) and evidence download match the jurisdiction and either the facet code or full activity name in supporting records. Of 470 scored rows with related links alone, 346 match by code and 124 more by name. Links help readers check a grade. Their number has no effect on the score. [Isolate the effects of the five new earnings grades](https://mycroftroark.github.io/youth-rights-index/earnings.html).
 
 Legal classifications without a numerical grade are not automatically treated as scored.
 
