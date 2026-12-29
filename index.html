@@ -65,10 +65,64 @@
 <style>
 @font-face{font-family:DM;src:url(sans.woff2);font-display:swap}@font-face{font-family:Source;src:url(serif.woff2);font-display:swap}@font-face{font-family:Source;src:url(italic.woff2);font-display:swap;font-style:italic}
 *{box-sizing:border-box}body{max-width:1340px;margin:auto;padding:0 5%;font:16px/1.5 DM,Arial;color:#122347;font-variant-numeric:tabular-nums}nav,header,.tools,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav,footer{padding:20px 0;border-bottom:1px solid #ccd6df}nav b{display:flex;align-items:center;gap:10px;margin-right:auto}a,em,small{color:#1645be}a{text-decoration:none}a:hover{text-decoration:underline}header{padding:56px 0}article{flex:2;min-width:300px}figure{flex:3;margin:0;min-width:310px}svg{width:100%}svg [data-id]{cursor:pointer;stroke:white;stroke-width:.45}svg [data-id]:hover{fill:#ed972c}h1,h2{font:550 clamp(54px,6vw,94px)/.98 Source,Georgia;letter-spacing:-.045em;margin:18px 0}h2{font-size:38px}small{font-weight:700;letter-spacing:.13em}p{max-width:770px;color:#46566c}header p{max-width:410px;font-size:19px}figcaption{font-size:14px;text-align:center}i{display:inline-block;width:30%;height:11px;background:linear-gradient(90deg,#d6eff1,#47acbe,#143486);margin:0 10px}section,footer{border-top:1px solid #cdd8e2;padding:25px 0}.tools h2{margin-right:auto}input,select,.btn,button{font:inherit;padding:11px 15px;color:inherit;background:white;border:1px solid #bdcada;border-radius:6px;max-width:100%}.btn{background:#1645be;color:white;display:inline-block;border:0}button{cursor:pointer}.scroll{max-height:640px;overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}td,th{padding:12px;border-bottom:1px solid #e4e9ed}th{position:sticky;top:0;background:#eff4fa;font-size:14px}td:nth-child(2),th:nth-child(2){text-align:left}tr:hover{background:#f3f8fc}td b{display:inline-block;width:8vw;background:#edf2f6;margin-right:15px;text-align:left}u{display:block;background:#1a57ba;height:8px}dialog{width:min(620px,94vw);border:none;padding:28px;color:inherit}dialog::backdrop{background:#10234488}dialog button{float:right}dialog div{padding:8px;border-bottom:1px solid #ddd}dialog strong{float:right}@media(max-width:720px){nav,.tools{gap:12px;font-size:14px}nav b,.tools h2{width:100%}header{padding:24px 0}figure,article{min-width:100%}td b{display:none}td,th{padding:9px 6px;font-size:14px}}
+
+#rankings .tools{gap:12px}
+#actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:4px 0 12px;font-size:14px}
+#actions[hidden]{display:none}
+#actions button{color:#1645be;border:0;padding:5px 0;font-weight:600}
+#actions button:hover{text-decoration:underline}
+#actions button:disabled{color:#657083;cursor:default}
+#summary{color:#425572;margin-right:auto}
+#note{margin:0 0 14px;font-size:15px}
+#list .missing{color:#59697e;background:#f5f7fa}
+#list .partial,.partial-note{background:#fff0ce;color:#744309;font-weight:600}
+#list .partial{padding:3px 8px;border-radius:3px}
+#list tr.empty td{padding:24px 8px;text-align:center;white-space:normal}
+#list a:hover,#actions a:hover{color:#0e2e82}
+#profile h2{overflow-wrap:anywhere;margin-right:70px}
+#profile .selected{background:#eff4fa;border-left:3px solid #1645be;padding:12px 16px;margin-bottom:14px}
+#profile .selected p{margin:3px 0 6px}
+#profile .selected b{font-size:18px}
+#profile .measure{display:flex;gap:18px;justify-content:space-between}
+#profile strong{white-space:nowrap}
+#shareLink{width:100%}
+:focus-visible{outline:3px solid #1645be;outline-offset:2px}
+@media(max-width:900px){
+  #rankings td b{display:none}
+  #rankings td,#rankings th{padding-inline:8px}
+  #rankings .tools{font-size:14px}
+}
+@media(max-width:720px){
+  #rankings .tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  #rankings h2,#metric{grid-column:1/-1}
+  #rankings h2{margin:0 0 8px}
+  #rankings input,#rankings select{width:100%;min-width:0;padding:10px 6px;font-size:16px}
+  #actions{margin-top:12px;gap:4px 14px}
+  #summary{width:100%}
+  #list td:nth-child(2),#rankings th{white-space:normal}
+  #rankings td,#rankings th{padding:10px 4px;font-size:13px}
+  #rankings th{line-height:1.25}
+  #rankings td:nth-child(2){overflow-wrap:anywhere;min-width:76px}
+  #rankings .partial{padding:3px 4px}
+  #detail{padding:16px}
+  #profile h2{font-size:30px}
+  #profile .measure{font-size:14px}
+}
+@media(max-width:359px){
+  #rankings td,#rankings th{font-size:12px;padding:9px 2px}
+  #rankings td:nth-child(2){min-width:63px}
+  #rankings .partial{padding:2px}
+  #rankings input,#rankings select{font-size:14px}
+}
 </style>
 <nav><b><img src=mark.svg width=34 alt="">Youth Rights Index</b><a href="#rankings">Rankings</a><a href="compare.html">Compare</a><a href="#method">Methodology</a><a href="#data">Data & citation</a><a href="https://mycroftroark.github.io/global-liberty-index/">Global Liberty Index ↗</a></nav>
 <header><article><small>2026.2 &nbsp; / &nbsp; 184 JURISDICTIONS</small><h1>Youth<br>Rights <em>Index</em></h1><p>When can young people earn money, sign a lease or choose how they learn? Compare legal autonomy across 24 areas of life.</p><a class=btn href="#rankings">Explore rankings ↓</a> &nbsp; <a download href="YRI_2026.2.zip">Download data</a><div style="margin-top:1.3rem;font-size:.94rem"><a href="topics.html">Youth rights by topic</a> &nbsp; · &nbsp; <a href="maps.html">Download maps</a> &nbsp; · &nbsp; <a href="compare.html">Compare countries</a> &nbsp; · &nbsp; <a href="https://mycroftroark.github.io/global-liberty-index/countries/">Country profiles</a> &nbsp; · &nbsp; <a href="https://mycroftroark.github.io/global-liberty-index/indicators/#youth">Youth indicators</a><br><a href="population.html">Where the children live</a> &nbsp; · &nbsp; <a href="economic-freedom.html">Economic freedom and youth rights</a> &nbsp; · &nbsp; <a href="rank-sensitivity.html">Test the rankings</a> <span style="white-space:nowrap">· &nbsp; <a href="who-stays-ahead.html">Who stays ahead?</a></span></div></article><figure><svg id=atlas viewBox="-4 -4 1008 449" aria-label="Youth rights scores, also available in the table"></svg><figcaption>Lower<i></i>Higher &nbsp; · &nbsp; Grey means no score<div id=caption>Overall score · Six groups by rank</div></figcaption></figure></header>
-<section id=rankings><div class=tools><h2>Rankings</h2><input type=search placeholder="Find a jurisdiction" aria-label="Find a jurisdiction" id=query><select id=metric aria-label="Rank by"></select></div><p id=summary></p><div class=scroll><table><thead><tr><th>Rank<th>Jurisdiction<th>Score / 10<th>Facets / 24<th>Legal coverage</tr></thead><tbody id=list>
+<section id=rankings><div class=tools><h2>Rankings</h2><select id=metric aria-label="Rank by" hidden></select>
+<input type=search placeholder="Name or code" aria-label="Find a jurisdiction" id=query maxlength=80 hidden>
+<select id=status aria-label="Filter by score availability" hidden><option value=all>All results</option><option value=scored>Scored</option><option value=missing>No score</option><option value=partial>Partial coverage</option></select></div>
+<div id=actions hidden><output id=summary aria-live=polite></output><button id=reset>Clear filters</button><a id=tableLink>Indicator table ↗</a><button id=copy>Copy link</button><button id=download>Save CSV ↓</button>
+<input id=shareLink readonly hidden aria-label="Link to this ranking"></div>
+<p id=note hidden></p><div class=scroll><table><thead><tr><th>Rank<th>Jurisdiction<th>Score / 10<th id=extra>Facets / 24<th>Legal coverage</tr></thead><tbody id=list>
 <tr><td>1</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/nzl/#youth">New Zealand</a></td><td>5.059</td><td>24</td><td>100.0%</td></tr>
 <tr><td>2</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/fsm/#youth">Micronesia</a></td><td>4.815</td><td>18</td><td>72.9%</td></tr>
 <tr><td>3</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/ton/#youth">Tonga</a></td><td>4.792</td><td>20</td><td>84.5%</td></tr>
@@ -253,8 +307,8 @@
 <tr><td>182</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/tkm/#youth">Turkmenistan</a></td><td>2.367</td><td>22</td><td>96.1%</td></tr>
 <tr><td>183</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/tcd/#youth">Chad</a></td><td>2.329</td><td>18</td><td>58.1%</td></tr>
 <tr><td>184</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/prk/#youth">North Korea</a></td><td>1.743</td><td>18</td><td>81.5%</td></tr>
-</tbody></table></div><p>Select a name for the full breakdown. A dash means no score. Coverage shows the share of legal weight with evidence, even when you sort by a single measure.</p></section>
+</tbody></table></div><p>Select a name for the full breakdown. Zero is a score. A dash means no score. Legal coverage is the share of total legal weight with a grade. Ranks use the stored values before display rounding. Filtering keeps those ranks.</p></section>
 <section id=method><small>HOW IT WORKS</small><h2>What counts as independence?</h2><p>Consider two people who can both work. One controls their own earnings. The other needs someone else’s approval to spend them. The index scores access to work and control of earnings separately.</p><p><b>70% legal autonomy.</b> The model uses 24 facets. Missing observations drop out and the remaining weights scale up. With fewer than three positively weighted scored facets or no coverage, the core supplies the entire score.</p><p><b>30% core.</b> Eight inputs cover employment, schooling, civil capacity and voting. Higher scores mean greater freedom. Mean legal coverage is 94.70%. A narrow legal route can count for a full facet. Compare coverage and sources before drawing conclusions from small score gaps.</p><p>The same scores contribute 10% of the <a href="https://mycroftroark.github.io/global-liberty-index/youth.html">Global Liberty Index</a> at full coverage.</p><a href="METHODOLOGY.md">Full scoring rules ↓</a> · <a href="DATA_DICTIONARY.md">Data dictionary ↓</a></section>
 <section id=data><small>EDITION 2026.2</small><h2>Data & citation</h2><a class=btn href="YRI_2026.2.zip">Complete dataset ↓</a> &nbsp; <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a> · <a download href="GLI_Youth_Rights_2026.csv">Rankings CSV</a> · <a href="CITATION.cff">Citation</a><p><a href="GLI_Youth_Legal_2026.csv">Legal evidence</a> · <a href="GLI_Youth_Core_2026.csv">Core inputs</a> · <a href="GLI_Homeschooling_2026.csv">Home education</a></p><p>Global Liberty Index (2026). <em>Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions</em> (Version 2026.2) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25167772">10.5281/zenodo.25167772</a></p><p>These files reproduce the youth data in the <a href="https://doi.org/10.5281/zenodo.25167710">combined GLI archive</a>. Original material is licensed under CC BY 4.0. <a href="RIGHTS.md">Sources and attribution</a></p></section>
 <footer>Youth Rights Index · 2026.2 <a href="https://github.com/MycroftRoark/youth-rights-index">GitHub</a><a href="NOTICE.txt">Map and fonts</a><a href="https://mycroftroark.github.io/research.xml">RSS</a><a href="#">Back to top ↑</a></footer>
-<dialog id=detail><form method=dialog><button>Close ×</button></form><article id=profile></article></dialog><script src=data.js></script><script src=app.js></script></html>
+<dialog id=detail aria-labelledby=countryName><form method=dialog><button>Close ×</button></form><article id=profile></article></dialog><script src=data.js></script><script src="app.js?v=coverage1"></script></html>
