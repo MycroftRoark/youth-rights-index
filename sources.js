@@ -61,8 +61,14 @@ function render(a) {
   add(note, 'span', a.source_sheet + ' ' + (a.note_cell || 'row ' + a.source_row))
   if (!a.note_cell) add(note, 'small', 'No finding in the note cell')
   add(note, 'a', 'Open record ↗').href = a.record_url
+  const update = document.getElementById('note-' + a.score_cell)
+  if (update) {
+    const link = add(note, 'a', 'Additional legal check')
+    link.href = '#' + update.id
+    link.onclick = () => { $('supplement').open = true }
+  }
   const links = tr.insertCell()
-  if (!a.source_urls) add(links, 'span', a.supporting_urls ? 'No direct URL' : 'No link found', 'warn')
+  if (!a.source_urls) add(links, 'span', a.supporting_urls ? 'No direct URL' : update ? 'No workbook link' : 'No link found', 'warn')
   split(a.source_urls).forEach((url,j) => source(links, url, 'Direct ' + (j+1) + ' · '))
   const related = split(a.supporting_urls)
   if (related.length) {
@@ -140,6 +146,14 @@ async function start() {
       if (status === 'same') return a.link_status === 'related' && !!a.same_finding_cells
       return a.link_status === status
     })
+    const detail = Array.from(document.querySelectorAll('.review')).find(el =>
+      el.dataset.country === country && el.dataset.facet === activity)
+    const targeted = detail && matched.some(a => 'note-' + a.score_cell === detail.id)
+    for (const el of document.querySelectorAll('.review')) el.hidden = !!targeted && el !== detail
+    $('supplement').open = !!targeted
+    $('supplement').querySelector('summary').textContent = targeted
+      ? 'Additional legal check · ' + detail.querySelector('h3').textContent
+      : 'Six additional legal checks, including Hungary’s age-16 exception'
     offset = 0
     display()
   }
@@ -156,7 +170,15 @@ async function start() {
   $('prev').onclick = () => page(-1)
   $('next').onclick = () => page(1)
   $('save').onclick = () => download(matched)
+  const anchor = location.hash
   select()
+  if (/^#note-[A-Z]+[0-9]+$/.test(anchor)) {
+    const note = document.getElementById(anchor.slice(1))
+    if (note && !note.hidden) {
+      $('supplement').open = true
+      note.scrollIntoView()
+    }
+  }
   $('reader').hidden = false
   $('loading').textContent = ''
 }

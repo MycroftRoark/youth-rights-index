@@ -88,3 +88,7 @@ This companion table follows all 4,600 legal observations in the revised ranking
 - `same_finding_cells` lists supporting URL cells whose row reproduces the entire classification finding in F exactly. The 4,380 scored records include 2,704 with direct URLs and 470 with related links alone, of which 187 have a verbatim finding. The remaining 1,206 have no URL under either rule. Notes can still identify a statute. Neither a link nor a repeated finding establishes independent confirmation.
 
 Run `python build_sources.py` with Python 3 and `openpyxl` to verify the three inputs against the pinned hashes, check every score and principal locator, recompute coverage and rebuild the source index. Preserve original line endings.
+
+### Additional legal checks
+
+[additional-sources.csv](additional-sources.csv) contains six supplementary checks on records without a link in the workbook lookup. Join by score cell in the revised 2026.2 workbook. The finding and scope fields give the supplementary analysis. Each numbered authority is paired with its corresponding link. The published grade remains the original value. The source reader displays these notes separately from the workbook matches and exports them separately.

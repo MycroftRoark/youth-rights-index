@@ -26,6 +26,7 @@ p{max-width:81ch;margin:.65em 0}
 .intro{font-size:19px;max-width:72ch}
 summary{font-weight:700;color:var(--blue);cursor:pointer}
 details{margin:1.2em 0}
+.review{border-left:3px solid var(--blue);padding:0 0 0 1.1em;margin:1.8em 0;scroll-margin:1.5em}.review h3{margin:0}.review p{color:var(--ink)}
 details p{color:var(--muted)}
 .filters{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:16px;padding:18px 20px;background:#f1f5ff;border-radius:10px}
 label{font-weight:700;font-size:14px;min-width:0}
@@ -70,6 +71,33 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <h1>Trace a legal score</h1>
 <p class="intro">Find the workbook cell behind each score, open the finding and check the cited sources. Try <a href="?country=ALB&amp;activity=CONTRACT">contract capacity in Albania</a> or <a href="?activity=EARNINGS">control of earnings across countries</a>.</p>
 <p>Of 4,380 scored observations, <a href="?status=direct">2,704 have a link in the legal export</a>. Another <a href="?status=related">470 have only a related workbook link</a>. For <a href="?status=none">1,206 we found neither</a>. The remaining <a href="?status=unscored">220 observations have no score</a>. Zero is a score.</p>
+<details id="supplement"><summary>Six additional legal checks, including Hungary’s age-16 exception</summary>
+<p>These checks add sources for six of the 1,206 scored observations without a link in either workbook lookup. They do not change the published grades or the counts above. <a href="additional-sources.csv" download>Download all six findings and sources ↓</a></p>
+<article id="note-P165" class="review" data-country="HUN" data-facet="RESIDENCE"><h3>Hungary · Independent residence</h3>
+<p><a href="?country=HUN&amp;activity=RESIDENCE">Youth Scores P165 · Youth Sources F3582</a></p>
+<p>The workbook describes joint decisions by parents. Section 4:175 concerns parents living apart. Section 4:152(4) also gives a young person aged 16 or over a way to leave the parental home or another assigned residence without parental consent. The guardianship authority must approve the move and the move must not conflict with the young person’s interests.</p><p>The young person can apply directly. The authority examines housing, maintenance and legal representation. A refusal after an unauthorized departure or a later withdrawal of approval can require a return. Approval to leave does not generally end parental authority. The published zero warrants review for this exception.</p>
+<p><a rel="noreferrer" href="https://net.jogtar.hu/jogszabaly?docid=a1300005.tv#pr2992id">Civil Code §4:152(4)</a> · <a rel="noreferrer" href="https://net.jogtar.hu/jogszabaly?docid=99700149.kor#pr229id">Decree 149/1997 §22(1)–(5)</a> · <a rel="noreferrer" href="https://net.jogtar.hu/jogszabaly?docid=a1300005.tv#pr3077id">Civil Code §4:175</a></p></article>
+<article id="note-P102" class="review" data-country="GRC" data-facet="RESIDENCE"><h3>Greece · Independent residence</h3>
+<p><a href="?country=GRC&amp;activity=RESIDENCE">Youth Scores P102 · Youth Sources F2196</a></p>
+<p>The workbook describes arrangements after divorce. The more general rule in article 1518 includes deciding a child’s place of residence within personal care.</p><p>Article 1519 requires prior written parental agreement or a prior court order when relocation materially affects contact with the parent living apart. That condition concerns a specific kind of move.</p>
+<p><a rel="noreferrer" href="https://ministryofjustice.gr/wp-content/uploads/2022/11/Nomos_4800_2021.pdf#page=4">Law 4800/2021, Civil Code arts. 1518–1519</a></p></article>
+<article id="note-P135" class="review" data-country="ISL" data-facet="RESIDENCE"><h3>Iceland · Independent residence</h3>
+<p><a href="?country=ISL&amp;activity=RESIDENCE">Youth Scores P135 · Youth Sources F2922</a></p>
+<p>The note describes registered domicile. The Children Act addresses the separate question of where a child lives. Article 28 gives the parent with custody the right and duty to decide residence.</p><p>Parents must consult the child in light of age and maturity and give the child’s views increasing weight. The cited statutory text is the April 2025 compilation.</p>
+<p><a rel="noreferrer" href="https://www.althingi.is/lagasafn/pdf/156a/2003076.pdf#page=4">Children Act 76/2003, art. 28</a> · <a rel="noreferrer" href="https://island.is/en/childrens-domicile-and-its-effects">Official guide to registered domicile</a></p></article>
+<article id="note-P81" class="review" data-country="ITA" data-facet="RESIDENCE"><h3>Italy · Independent residence</h3>
+<p><a href="?country=ITA&amp;activity=RESIDENCE">Youth Scores P81 · Youth Sources F1734</a></p>
+<p>The workbook cites parental agreement about habitual residence. Article 318 directly addresses leaving the home. Until majority or emancipation, a child cannot leave the parental home or an assigned dwelling without permission.</p><p>Parents may seek the child’s return and involve the guardianship judge when necessary. The emancipation limit matters when comparing this rule with a general age threshold.</p>
+<p><a rel="noreferrer" href="https://def.giustiziatributaria.gov.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+318&amp;codiceOrdinamento=0000000000003180000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&amp;id=%7B9E93F1BE-06AE-4F24-8E9D-B838F7E0C2E6%7D">Civil Code art. 318</a></p></article>
+<article id="note-F174" class="review" data-country="FRA" data-facet="CONTRACT"><h3>France · General contract capacity</h3>
+<p><a href="?country=FRA&amp;activity=CONTRACT">Youth Scores F174 · Youth Sources F3770</a></p>
+<p>The note gives an age of 18. Article 1146 limits the ability of unemancipated minors to contract. Article 1148 also permits a person who lacks general capacity to carry out ordinary transactions alone where law or custom allows them on normal terms.</p><p>The everyday exception does not confer general contractual capacity. Both provisions matter when deciding what a zero describes.</p>
+<p><a rel="noreferrer" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041065/2026-10-20">Civil Code art. 1146</a> · <a rel="noreferrer" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041055/2026-10-21">Civil Code art. 1148</a></p></article>
+<article id="note-J48" class="review" data-country="NER" data-facet="BUSINESS"><h3>Niger · Business formation and trade</h3>
+<p><a href="?country=NER&amp;activity=BUSINESS">Youth Scores J48 · Youth Sources F1002</a></p>
+<p>The note identifies the emancipation exception in OHADA law. Article 7 bars an unemancipated minor from merchant status and acts of commerce.</p><p>This provision concerns trading capacity. It does not by itself settle every question of company ownership or management.</p>
+<p><a rel="noreferrer" href="https://rccm.ohada.org/staticPage/index?alias=csc">OHADA commercial capacity rules</a> · <a rel="noreferrer" href="https://rccm.ohada.org/staticPage/index?alias=ne">Niger membership record</a> · <a rel="noreferrer" href="https://www.ohada.org/wp-content/uploads/2016/05/4.pdf#page=6">Uniform Act on General Commercial Law, art. 7</a></p></article>
+</details>
 <details>
 <summary>How to check the evidence and read coverage</summary>
 <p>Start in <a href="GLI_Youth_Rights_Index_2026.xlsx">the published workbook</a>. Open <b>Youth Scores</b> at the listed score cell, then visit the indicated sheet and note cell. Use the saved row order. Some entries contain only an age or a short classification.</p>
@@ -103,8 +131,8 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <p id="loading" role="status"></p>
 </main>
 <footer><h2>Use the data</h2>
-<p>“Download results” combines the index with the legal CSV, including both kinds of links. It includes every matching row across pages. The address bar keeps your selection for sharing.</p>
+<p>“Download results” combines the index with the legal CSV, including both kinds of links. It includes every matching row across pages. The six additional checks are available separately in <a href="additional-sources.csv">additional-sources.csv</a>. The address bar keeps your selection for sharing.</p>
 <p><a href="DATA_DICTIONARY.md">Field definitions</a> · <a href="build_sources.py" download>Rebuild the index</a> · <a href="SHA256SUMS.txt">File checksums</a> · <a href="RIGHTS.md">Rights and attribution</a></p>
 </footer>
-<script src="sources.js"></script>
+<script src="sources.js?v=notes1"></script>
 </body></html>
