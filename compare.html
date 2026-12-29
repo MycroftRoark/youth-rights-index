@@ -47,9 +47,9 @@ footer{border-top:1px solid #ced8e3;border-bottom:0;margin:18px 0 30px;gap:12px}
 'use strict';
 const $=id=>document.getElementById(id),pick=['a','b','c'].map($);
 const release={
- Rights:'f5f96f1b37ee7b6cbe5b0bef1eec8ab59a8e5b3dfd4ae9d6cd7ac857a96520d3',
+ Rights:'9044607bf09366b31be0cc2139d2e292ce4790287ccaa35b3cbf84785ba31889',
  Core:'d631e48e2b7ed2c1c2fb475d863a46a530f959ef812db08e58a5943cc6f14080',
- Legal:'5a6e927dc02ceb6a8cfd9a671158d85bddff236b0514a0c43062576bc5d1b248'
+ Legal:'da0df3ac7945e5564288ff4cbbcb9532a9642dac1a5e3c5e893570048a0c52dc'
 };
 function check(ok){if(!ok)throw Error('Unexpected release data')}
 function parse(s){
@@ -67,7 +67,7 @@ function parse(s){
  return data.map(row=>{check(row.length===fields.length);return Object.fromEntries(fields.map((k,j)=>[k,row[j]]))})
 }
 async function table(name){
- const r=await fetch('GLI_Youth_'+name+'_2026.csv');check(r.ok);
+ const r=await fetch('GLI_Youth_'+name+'_2026.csv',{cache:'no-cache'});check(r.ok);
  const bytes=await r.arrayBuffer(),digest=await crypto.subtle.digest('SHA-256',bytes);
  check(Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('')===release[name]);
  return parse(new TextDecoder().decode(bytes))

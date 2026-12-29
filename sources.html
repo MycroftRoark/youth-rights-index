@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Legal sources by country and activity | Youth Rights Index 2026.2</title>
-<meta name="description" content="Trace 4,600 Youth Rights Index observations to the workbook, original links and supporting records. Filter by country, activity or citation gaps.">
+<meta name="description" content="Trace 4,600 Youth Rights Index observations. Compare statutes, historical surveys and working ages by country or activity.">
 <link rel="canonical" href="https://mycroftroark.github.io/youth-rights-index/sources.html">
 <link rel="icon" href="mark.svg">
 <style>
@@ -46,7 +46,14 @@ small{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top
 td a{display:block}
 .score{font-variant-numeric:tabular-nums}
 .warn{color:#8a460b}
-.extra{margin-top:6px}
+.extra{margin:.55em 0 0}
+.check{margin-top:.55em;padding:3px 0 3px 12px;border-left:3px solid #b3c7f8}
+.flagged{border-color:#be660c}
+.check p{font-size:14px;color:var(--ink);margin:4px 0}
+.check a{font-size:14px}
+#hint{font-size:15px;color:var(--muted)}
+#hint:empty{display:none}
+.aside{color:var(--muted);font-size:15px;max-width:94ch}
 footer{margin-top:36px;color:var(--muted);font-size:15px}
 [hidden]{display:none!important}
 @media(max-width:750px){
@@ -69,13 +76,21 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <main>
 <div class="eyebrow">YOUTH RIGHTS INDEX &nbsp; / &nbsp; 2026.2</div>
 <h1>Trace a legal score</h1>
-<p class="intro">Find the workbook cell behind each score, open the finding and check the cited sources. Try <a href="?country=ALB&amp;activity=CONTRACT">contract capacity in Albania</a> or <a href="?activity=EARNINGS">control of earnings across countries</a>.</p>
-<p>Of 4,380 scored observations, <a href="?status=direct">2,704 have a link in the legal export</a>. Another <a href="?status=related">470 have only a related workbook link</a>. For <a href="?status=none">1,206 we found neither</a>. The remaining <a href="?status=unscored">220 observations have no score</a>. Zero is a score.</p>
+<p class="intro">Find the workbook cell behind each grade and compare it with the law. Start with the <a href="?country=ALB&amp;activity=HOURS">six-hour limit in Albania</a> or <a href="?activity=EARNINGS">control of earnings across countries</a>.</p>
+<p>Of 4,380 scored observations, <a href="?status=direct">2,708 have a link in the legal export</a>. Another <a href="?status=related">470 have only a related workbook link</a>. The remaining <a href="?status=none">1,202 scored rows</a> have neither. Each now has a separate reference, from a statutory provision to a historical comparison. A reference can call a grade into question.</p>
+<p>See the <a href="?status=revised">4 records revised on 29 December</a> or <a href="revision.csv" download>download the decisions</a>. Three grades changed. Uzbekistan’s work-entry grade gained a statutory citation and stayed the same.</p>
+<p>Check <a href="?status=review">6 findings under review</a>, <a href="?status=different">51 differences in working ages</a> or <a href="?status=schoolday">151 school-day comparisons</a>.</p>
+<details id="decisions"><summary>Why three grades changed</summary>
+<p><b>Albania · <a href="?country=ALB&amp;activity=HOURS">I73, 9 → 6</a>.</b> The old “8+ hours” entry missed the youth rule. <a rel="noreferrer" href="https://inspektoriatipunes.gov.al/wp-content/uploads/2024/08/Kodi-i-punes-perditesuar-2024.pdf#page=29">Labour Code Article 78(3)</a> sets six hours for employees under 18. Georgia and the UAE also score 6 for a six-hour day.</p>
+<p><b>Hungary · <a href="?country=HUN&amp;activity=RESIDENCE">P165, 0 → 0.750</a>.</b> A young person can <a rel="noreferrer" href="https://njt.jog.gov.hu/jogszabaly/1997-149-20-22">apply directly under §22</a> to leave home at 16. The authority can refuse. Nicaragua and Equatorial Guinea also score 0.750 for conditional routes at 16, below the unrestricted benchmark of 1.111.</p>
+<p><b>Uzbekistan · <a href="?country=UZB&amp;activity=LIGHT">C150, 2.222 → 1.667</a>.</b> <a rel="noreferrer" href="https://www.lex.uz/mact/6257291">Labour Code Article 118</a> allows suitable light work for students at 15 with written consent. Earlier exceptions are limited to specific activities. The general threshold is 16, so <a href="?country=UZB&amp;activity=WORKPERMIT">H150 stays at 1.111</a>. The two activities use separate grades.</p>
+<p>These changes move 14 youth ranks and two global ranks relative to the previous web tables. Coverage stays the same.</p>
+</details>
 <details id="supplement"><summary>Six additional legal checks, including Hungary’s age-16 exception</summary>
-<p>These checks add sources for six of the 1,206 scored observations without a link in either workbook lookup. They do not change the published grades or the counts above. <a href="additional-sources.csv" download>Download all six findings and sources ↓</a></p>
+<p>The first of these checks led to a revised grade for Hungary. The other five provide additional context. <a href="additional-sources.csv" download>Download all six findings and sources ↓</a></p>
 <article id="note-P165" class="review" data-country="HUN" data-facet="RESIDENCE"><h3>Hungary · Independent residence</h3>
 <p><a href="?country=HUN&amp;activity=RESIDENCE">Youth Scores P165 · Youth Sources F3582</a></p>
-<p>The workbook describes joint decisions by parents. Section 4:175 concerns parents living apart. Section 4:152(4) also gives a young person aged 16 or over a way to leave the parental home or another assigned residence without parental consent. The guardianship authority must approve the move and the move must not conflict with the young person’s interests.</p><p>The young person can apply directly. The authority examines housing, maintenance and legal representation. A refusal after an unauthorized departure or a later withdrawal of approval can require a return. Approval to leave does not generally end parental authority. The published zero warrants review for this exception.</p>
+<p>The earlier workbook described joint decisions by parents. Section 4:175 concerns parents living apart. Section 4:152(4) also gives a young person aged 16 or over a way to leave the parental home or another assigned residence without parental consent. The guardianship authority must approve the move and the move must not conflict with the young person’s interests.</p><p>The young person can apply directly. The authority examines housing, maintenance and legal representation. A refusal after an unauthorized departure or a later withdrawal of approval can require a return. Approval to leave does not generally end parental authority. The 29 December revision gives this route 0.750, as for the age-16 exceptions in Nicaragua and Equatorial Guinea.</p>
 <p><a rel="noreferrer" href="https://net.jogtar.hu/jogszabaly?docid=a1300005.tv#pr2992id">Civil Code §4:152(4)</a> · <a rel="noreferrer" href="https://net.jogtar.hu/jogszabaly?docid=99700149.kor#pr229id">Decree 149/1997 §22(1)–(5)</a> · <a rel="noreferrer" href="https://net.jogtar.hu/jogszabaly?docid=a1300005.tv#pr3077id">Civil Code §4:175</a></p></article>
 <article id="note-P102" class="review" data-country="GRC" data-facet="RESIDENCE"><h3>Greece · Independent residence</h3>
 <p><a href="?country=GRC&amp;activity=RESIDENCE">Youth Scores P102 · Youth Sources F2196</a></p>
@@ -104,10 +119,13 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <p><b>Direct</b> means the legal CSV lists a URL. A link can lead to a secondary source or describe only part of the rule. For home and daytime activities, inspect the separate notes even when the source row is shared.</p>
 <p><b>Related</b> links come from cells in column L of <b>Youth Sources</b> marked “Supporting legal source” for the same ISO3 and facet code or full activity name. Among the 470 scored cases with related links alone, <a href="?status=same">187 repeat the principal finding word for word</a>. Others may describe different dates, exceptions or earlier decisions. A matching record does not verify the score or the current law. Links are reproduced as supplied and may have changed.</p>
 <p>The <a href="evidence.zip">evidence download</a> includes the same links and workbook locations, plus the recorded findings and exceptions. For light and hazardous work, <a href="work-ages.html">compare ages with the US Department of Labor reports</a>.</p>
-<p><b>No link found</b> means neither lookup returned a URL. A written citation may still appear in the notes. This lookup excludes inferred aliases and other categories of supplemental records.</p>
+<p><b>No workbook link</b> means neither lookup returned a URL. A written citation may still appear in the notes. This lookup excludes inferred aliases and other categories of supplemental records.</p>
+<p>Zero is a score. The <a href="?status=unscored">220 unscored observations</a> are blank. A blank stays blank even when a survey reports an age.</p>
+<p>For <a href="?status=checked">1,258 observations</a>, a separate comparison shows a law, official guidance, survey or related record. An age can agree even when the sources cover different jobs. A survey can describe a law that has since changed. Read the scope beside each link. <a href="SOURCE_CHECKS.md">Collection and comparison rules</a></p>
 <p><b>Why the totals differ.</b> Home supervision and daytime movement share one facet. Each jurisdiction has 25 rows and 24 facets. The <a href="GLI_Youth_Rights_2026.csv">revised rankings</a> cover 4,201 of 4,416 facet slots, with 94.70% mean weighted legal coverage. The <a href="study-inputs/data/GLI_Youth_Rights_2026.csv">original study inputs</a> cover 4,196 slots and 94.55%. Coverage measures observed weight, independently of link availability.</p>
 </details>
-<p><a href="source-index-2026.2.csv" download>Source index CSV</a> · <a href="GLI_Youth_Legal_2026.csv" download>Legal CSV with direct URLs</a> · <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a></p>
+<p class="aside"><a href="evidence.zip" download>Evidence and checks ↓</a> · <a href="source-checks.csv" download>Comparisons CSV</a> · <a href="source-index-2026.2.csv" download>Workbook links CSV</a> · <a href="GLI_Youth_Legal_2026.csv" download>Legal CSV</a> · <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a></p>
+<p id="fallback" class="warn" hidden role="alert">The supplementary file could not be verified. Only the original workbook results are available. Reload to retry or download the evidence above.</p>
 <noscript>Use the CSV files above or enable JavaScript to filter the records.</noscript>
 <section id="reader" hidden aria-label="Find source records">
 <div class="filters">
@@ -115,13 +133,23 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <label>Legal activity<select id="activity"><option value="">All activities</option></select></label>
 <label>Evidence<select id="status">
 <option value="">All records</option>
+<optgroup label="Supplementary references">
+<option value="revised">29 Dec revision</option>
+<option value="review">Findings under review</option>
+<option value="different">Different working ages</option>
+<option value="schoolday">School-day comparisons</option>
+<option value="checked">All with comparisons</option>
+</optgroup>
+<optgroup label="Workbook lookup">
 <option value="direct">Scored · direct link</option>
 <option value="related">Scored · related link only</option>
 <option value="same">Related only · same finding</option>
-<option value="none">Scored · no link found</option>
+<option value="none">Scored · no workbook link</option>
 <option value="unscored">Unscored · any link status</option>
+</optgroup>
 </select></label>
 </div>
+<p id="hint"></p>
 <div class="bar"><strong id="count" role="status"></strong><a href="sources.html">Reset</a><button type="button" id="save">Download results ↓</button></div>
 <table aria-label="Legal observations and source links">
 <thead><tr><th>Jurisdiction and activity</th><th>Score out of 10</th><th>Workbook note</th><th>Sources</th></tr></thead>
@@ -131,8 +159,9 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <p id="loading" role="status"></p>
 </main>
 <footer><h2>Use the data</h2>
-<p>“Download results” combines the index with the legal CSV, including both kinds of links. It includes every matching row across pages. The six additional checks are available separately in <a href="additional-sources.csv">additional-sources.csv</a>. The address bar keeps your selection for sharing.</p>
+<p>“Download results” includes every match across pages. It keeps one row per activity with the workbook links and separate comparison fields. For one row per reference, use <a href="source-checks.csv">source-checks.csv</a>. The address bar keeps your selection for sharing.</p>
+<p>Working ages include figures from the <a href="https://webapps.ilo.org/clodashboard/" rel="noreferrer">ILO Child Labour Observatory</a> and <a href="work-ages.html">US Labor Department reports</a>. The index made the comparisons. <a href="SOURCE_CHECKS.md">Source credits and limitations</a></p>
 <p><a href="DATA_DICTIONARY.md">Field definitions</a> · <a href="build_sources.py" download>Rebuild the index</a> · <a href="SHA256SUMS.txt">File checksums</a> · <a href="RIGHTS.md">Rights and attribution</a></p>
 </footer>
-<script src="sources.js?v=notes1"></script>
+<script src="sources.js?v=checks2"></script>
 </body></html>

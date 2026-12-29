@@ -2,6 +2,16 @@
 const $ = id => document.getElementById(id)
 const check = ok => { if (!ok) throw Error('Unexpected source data') }
 const split = s => s ? s.split(' | ') : []
+const extra = new Map()
+const newFilters = ['checked','different','review','revised','schoolday']
+const different = x => x.result.startsWith('different')
+const schoolDay = x => x.source === 'world' && x.facet_code === 'HOURS'
+const signals = {
+  'same age':'Same age', 'same proxy':'Same as band floor',
+  'different age':'Ages differ', 'different proxy':'Differs from band floor',
+  'context':'Context', 'same category':'Same category', 'statute':'Legal text',
+  'related':'Earlier record', 'review':'Review needed', 'revised':'29 Dec revision', 'unscored':'Unscored here'
+}
 
 // Use the same CSV rules as the country comparison page.
 function parse(s) {
@@ -25,7 +35,7 @@ function parse(s) {
 }
 
 async function table(path, expected) {
-  const response = await fetch(path)
+  const response = await fetch(path, {cache:'no-cache'})
   check(response.ok)
   const bytes = await response.arrayBuffer()
   const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))
@@ -48,6 +58,38 @@ function source(parent, url, label) {
   link.rel = 'noreferrer'
   link.title = url
 }
+function showCheck(parent, x) {
+  const flag = x.result === 'review' || different(x)
+  const group = add(parent, 'div', '', 'check' + (flag ? ' flagged' : ''))
+  add(group, 'strong', x.label)
+  let caption = signals[x.result]
+  if (x.recorded) caption += (x.source === 'world' ? ' · ' : ' · Index ') + x.recorded
+  if (x.reported) caption += ' · Source ' + x.reported
+  add(group, 'small', caption, flag ? 'warn' : '')
+  add(group, 'p', x.scope)
+  if (x.result === 'revised') return  // Both URLs are already shown as direct links.
+  source(group, x.url, '')
+  if (x.second_url) source(group, x.second_url, x.source === 'ilo' ? 'Table · ' : x.source === 'ilab' ? 'PDF · ' : 'Also · ')
+}
+const order = x => x.result === 'revised' ? -1 : x.result === 'review' ? 0 : different(x) ? 1 : x.result === 'statute' ? 2 : 3
+function prepareChecks(rows, byCell) {
+  const pending = new Map()
+  check(rows.length === 1579)
+  for (const x of rows) {
+    const record = byCell.get(x.score_cell)
+    check(record && ['iso3','facet_code','source_row'].every(k => record[k] === x[k]))
+    check(Object.hasOwn(signals,x.result) && x.scope && x.label && x.url)
+    for (const href of [x.url,x.second_url].filter(Boolean)) {
+      const loc = new URL(href)
+      check(loc.protocol === 'https:' && !loc.username && !loc.password)
+    }
+    if (!pending.has(x.score_cell)) pending.set(x.score_cell, [])
+    pending.get(x.score_cell).push(x)
+  }
+  check(pending.size === 1258 && [...byCell.values()].every(a =>
+    !a.score || a.link_status !== 'none' || pending.has(a.score_cell)))
+  for (const [key,items] of pending) extra.set(key,items.sort((a,b) => order(a)-order(b)))
+}
 function render(a) {
   const tr = $('results').insertRow()
   const title = add(tr, 'th', a.country)
@@ -68,7 +110,8 @@ function render(a) {
     link.onclick = () => { $('supplement').open = true }
   }
   const links = tr.insertCell()
-  if (!a.source_urls) add(links, 'span', a.supporting_urls ? 'No direct URL' : update ? 'No workbook link' : 'No link found', 'warn')
+  const items = extra.get(a.score_cell) || []
+  if (!a.source_urls) add(links, 'small', a.supporting_urls ? 'No direct URL' : 'No link in workbook lookup')
   split(a.source_urls).forEach((url,j) => source(links, url, 'Direct ' + (j+1) + ' · '))
   const related = split(a.supporting_urls)
   if (related.length) {
@@ -79,8 +122,22 @@ function render(a) {
     related.forEach((url,j) => source(group, url, cells[j] + ' · '))
     if (same.length) add(group, 'small', 'Same finding at ' + same.join(', '))
   }
+  if (items.length) {
+    showCheck(links,items[0])
+    if (items.length > 1) {
+      const rest = add(links, 'details', '', 'extra')
+      add(rest, 'summary', 'More references (' + (items.length-1) + ')')
+      items.slice(1).forEach(x => showCheck(rest,x))
+    }
+  }
 }
-function download(records) {
+function download(selected) {
+  const fields = ['source','label','result','recorded','reported','scope','url','second_url']
+  const records = !extra.size ? selected : selected.map(a => {
+    const items = extra.get(a.score_cell) || []
+    const values = fields.map(k => ['check_' + k,items.map(x => x[k]).join(' | ')])
+    return {...a,check_count:String(items.length), ...Object.fromEntries(values)}
+  })
   const keys = Object.keys(records[0])
   const quote = x => '"' + x.replaceAll('"','""') + '"'
   const lines = [keys.join(','), ...records.map(a => keys.map(k => quote(a[k])).join(','))]
@@ -95,10 +152,11 @@ function download(records) {
 const filters = ['country','activity','status'].map($)
 async function start() {
   $('loading').textContent = 'Opening source records…'
-  const [crosswalk, legal, ranks] = await Promise.all([
-    table('source-index-2026.2.csv','40ed11e14cb0da1d1080174e417f9c71cabc580b47fa906ebd4066a725582c84'),
-    table('GLI_Youth_Legal_2026.csv','5a6e927dc02ceb6a8cfd9a671158d85bddff236b0514a0c43062576bc5d1b248'),
-    table('GLI_Youth_Rights_2026.csv','f5f96f1b37ee7b6cbe5b0bef1eec8ab59a8e5b3dfd4ae9d6cd7ac857a96520d3')
+  const [crosswalk, legal, ranks, checks] = await Promise.all([
+    table('source-index-2026.2.csv','c96fc04af5bcc1062b44b81d5ecb170b360ac19de638a41100a8c2c688b602a3'),
+    table('GLI_Youth_Legal_2026.csv','da0df3ac7945e5564288ff4cbbcb9532a9642dac1a5e3c5e893570048a0c52dc'),
+    table('GLI_Youth_Rights_2026.csv','9044607bf09366b31be0cc2139d2e292ce4790287ccaa35b3cbf84785ba31889'),
+    table('source-checks.csv','0977c9963ae71f1290ebf9fcc717497872e7821c46d0fa736e2c7789254c7203').catch(() => [])
   ])
   const byCell = new Map(crosswalk.map(a => [a.score_cell,a]))
   const byISO = new Map(ranks.map(a => [a.iso3,a]))
@@ -115,6 +173,12 @@ async function start() {
     return {country:r.country, ...a, ...b, record_url}
   })
   const activities = new Map(records.map(a => [a.facet_code,a.activity]))
+  try { prepareChecks(checks,byCell) }
+  catch {
+    extra.clear()
+    $('fallback').hidden = false
+    for (const item of $('status').options) if (newFilters.includes(item.value)) item.disabled = true
+  }
   activities.set('SUPERVISION','Home supervision and daytime movement')
   for (const [id, name] of activities) $('activity').add(new Option(name,id))
   for (const r of ranks.sort((a,b) => a.country.localeCompare(b.country,'en'))) {
@@ -128,7 +192,8 @@ async function start() {
     $('results').replaceChildren()
     matched.slice(offset,end).forEach(render)
     $('count').textContent = matched.length.toLocaleString('en') + (matched.length === 1 ? ' record' : ' records')
-    $('range').textContent = end ? (offset+1) + '–' + end : 'No matches'
+    $('range').textContent = end ? (offset+1) + '–' + end :
+      !extra.size && newFilters.includes($('status').value) ? 'References unavailable' : 'No matches'
     $('prev').disabled = !offset
     $('next').disabled = end >= matched.length
     $('save').disabled = !matched.length
@@ -142,10 +207,24 @@ async function start() {
       if (country && a.iso3 !== country || activity && a.facet_code !== activity) return false
       if (!status) return true
       if (status === 'unscored') return a.score === ''
+      const checks = extra.get(a.score_cell) || []
+      if (status === 'checked') return checks.length > 0
+      if (status === 'different') return checks.some(different)
+      if (status === 'revised') return checks.some(x => x.result === 'revised')
+      if (status === 'review') return checks.some(x => x.result === 'review')
+      if (status === 'schoolday') return checks.some(schoolDay)
       if (!a.score) return false
       if (status === 'same') return a.link_status === 'related' && !!a.same_finding_cells
       return a.link_status === status
     })
+    $('hint').textContent = ({
+      different:'Check the age fields, scope and dates. A band floor is the lower end of a category such as 16 or older.',
+      revised:'The two direct links on each row give the legal text and a second source. Open the record to see the underlying finding.',
+      review:'The cited text may change how this score should be read. The score shown is the published value.',
+      schoolday:'The historical map covers a school day at age 16. The index measures an ordinary working day for older teens.',
+      none:'These scored rows have no link under either workbook test. The supplemental sources are shown separately.',
+      checked:'Several references may concern one score cell. Three unscored observations in the full dataset have comparisons.'
+    })[status] || ''
     const detail = Array.from(document.querySelectorAll('.review')).find(el =>
       el.dataset.country === country && el.dataset.facet === activity)
     const targeted = detail && matched.some(a => 'note-' + a.score_cell === detail.id)

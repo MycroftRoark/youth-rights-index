@@ -55,7 +55,7 @@ ALB,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E73,Youth
 ALB,CONTRACT,General contract capacity,1,0.059060639471,1,0.059060639471,0.04134244763,F73,Youth Sources,1548,
 ALB,SERVICE,Employment/service contracts,1,0.036912899669,1,0.036912899669,0.025839029768,G73,Youth Sources,1549,https://www.wipo.int/wipolex/en/legislation/details/20982
 ALB,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H73,Youth Sources,1550,
-ALB,HOURS,Ordinary daily hours,9,0.009843439912,1,0.009843439912,0.062013671444,I73,Youth Sources,1551,
+ALB,HOURS,Ordinary daily hours,6,0.009843439912,1,0.009843439912,0.04134244763,I73,Youth Sources,1551,https://inspektoriatipunes.gov.al/wp-content/uploads/2024/08/Kodi-i-punes-perditesuar-2024.pdf#page=29 | https://inspektoriatipunes.gov.al/wp-content/uploads/2025/04/WORKING-CONDITIONS-11.3.2025.pdf#page=1
 ALB,BUSINESS,Business formation and trade,0.75,0.051678059537,1,0.051678059537,0.027130981257,J73,Youth Sources,1552,https://www.wipo.int/wipolex/en/legislation/details/20976 | https://cms.law/en/int/expert-guides/cms-expert-guide-for-directors-of-companies/albania
 ALB,EARNINGS,Control of earnings,2.222,0.051678059537,1,0.051678059537,0.080380053804,K73,Youth Sources,1553,https://cclaw.al/wp-content/uploads/law/The-Albanian-Civil-Code.pdf | https://www.wipo.int/wipolex/en/legislation/details/10451
 ALB,BANK,Bank accounts and payments,1.667,0.029530319735,1,0.029530319735,0.034458930099,L73,Youth Sources,1554,https://gjykata.gov.al/media/1959/kodi-civil-2016.pdf | https://juristi.im/ligje/kodi-civil/ | https://www.wipo.int/wipolex/en/legislation/details/10451
@@ -1812,7 +1812,7 @@ HUN,BANK,Bank accounts and payments,1.667,0.029530319735,1,0.029530319735,0.0344
 HUN,PROPERTY,Transfer/dispose of property,2,0.051678059537,1,0.051678059537,0.072349283352,M165,Youth Sources,3579,https://mkogy.jogtar.hu/jogszabaly?docid=a1300005.TV&pagenum=6
 HUN,CREDIT,Borrowing and credit,1,0.029530319735,1,0.029530319735,0.020671223815,N165,Youth Sources,3580,
 HUN,LEASE,Residential leases,1,0.029530319735,1,0.029530319735,0.020671223815,O165,Youth Sources,3581,
-HUN,RESIDENCE,Independent residence,0,0.059060639471,1,0.059060639471,0,P165,Youth Sources,3582,
+HUN,RESIDENCE,Independent residence,0.75,0.059060639471,1,0.059060639471,0.031006835722,P165,Youth Sources,3582,https://net.jogtar.hu/jogszabaly?docid=a1300005.tv#pr2992id | https://net.jogtar.hu/jogszabaly?docid=99700149.kor#pr229id
 HUN,CURFEW,Freedom from curfews (all ages included),9,0.049217199559,1,0.049217199559,0.310068357222,Q165,Youth Sources,3583,https://www.protection-of-minors.eu/en/country/HU
 HUN,PASSPORT,Passport and travel consent,0,0.036912899669,1,0.036912899669,0,R165,Youth Sources,3584,
 HUN,GUARDIAN,Contest guardianship,1.5,0.051678059537,1,0.051678059537,0.054261962514,S165,Youth Sources,3585,https://mkogy.jogtar.hu/jogszabaly?docid=A1300005.TV&pagenum=7
@@ -4324,12 +4324,12 @@ USA,DIGITAL,Digital autonomy and online expression,8.743,0.2,1,0.255233715094,1.
 USA,TRUANCY,Enrolled attendance,5.578804,0.026460859978,0.788536163684,0.026627697624,0.103985494211,AA148,Attendance and Care,347,https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-301.pdf
 USA,SUPERVISION,Supervision at home,8.567968,0.017640573319,0.263505513638,0.005932127117,0.03557839272,AB148,Attendance and Care,346,https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-801 | https://ilga.gov/legislation/ilcs/fulltext?DocName=070504050K2-3 | https://www.nysenate.gov/legislation/laws/FCT/1012 | https://www.flsenate.gov/laws/statutes/2025/39.01 | https://www.flsenate.gov/Laws/Statutes/2026/827.03 | https://www.mass.gov/info-details/massachusetts-law-about-child-abuse-and-neglect | https://www.law.cornell.edu/regulations/massachusetts/department-110-CMR/title-110-CMR-2.00
 USA,SUPERVISION,Independent daytime movement,9.69275,0.017640573319,0.667262235813,0.015021637873,0.101920686347,AC148,Attendance and Care,346,https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-801
-UZB,LIGHT,Light-work minimum age,2.222,0.009843439912,1,0.009843439912,0.015310486439,C150,Youth Sources,3239,
+UZB,LIGHT,Light-work minimum age,1.667,0.009843439912,1,0.009843439912,0.011486310033,C150,Youth Sources,3239,https://www.lex.uz/mact/6257291 | https://gov.uz/en/bv/news/view/243393
 UZB,APPRENTICE,Apprenticeship entry age,1.333,0.009843439912,1,0.009843439912,0.009184913782,D150,Youth Sources,3240,https://advice.adliya.uz/ru/document/2661 | https://gov.uz/oz/bv/news/view/225622
 UZB,HAZARD,Restricted-work minimum,0,0.007382579934,1,0.007382579934,0,E150,Youth Sources,3241,
 UZB,CONTRACT,General contract capacity,1,0.059060639471,1,0.059060639471,0.04134244763,F150,Youth Sources,3242,
 UZB,SERVICE,Employment/service contracts,1.111,0.036912899669,1,0.036912899669,0.028707162073,G150,Youth Sources,3243,https://gov.uz/en/advice/554/document/2227 | https://www.lex.uz/docs/6257291?ONDATE=12.09.2026+00
-UZB,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H150,Youth Sources,3244,
+UZB,WORKPERMIT,"Work entry, including approval routes",1.111,0.009843439912,1,0.009843439912,0.007655243219,H150,Youth Sources,3244,https://www.lex.uz/mact/6257291 | https://gov.uz/en/bv/news/view/243393
 UZB,HOURS,Ordinary daily hours,6,0.009843439912,1,0.009843439912,0.04134244763,I150,Youth Sources,3245,https://lex.uz/en/docs/6257291?ONDATE=15.10.2026+01 | https://lex.uz/ru/docs/6257291?type=pdf#page=154
 UZB,BUSINESS,Business formation and trade,0.556,0.051678059537,1,0.051678059537,0.020113100772,J150,Youth Sources,3246,https://gov.uz/oz/advice/58/document/567
 UZB,EARNINGS,Control of earnings,2.222,0.051678059537,1,0.051678059537,0.080380053804,K150,Youth Sources,3247,https://lex.uz/acts/111181

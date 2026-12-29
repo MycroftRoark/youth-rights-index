@@ -13,9 +13,9 @@ from openpyxl.utils.cell import coordinate_to_tuple
 
 ROOT = Path(__file__).resolve().parent
 PINNED = {
-    'GLI_Youth_Legal_2026.csv': '5a6e927dc02ceb6a8cfd9a671158d85bddff236b0514a0c43062576bc5d1b248',
-    'GLI_Youth_Rights_2026.csv': 'f5f96f1b37ee7b6cbe5b0bef1eec8ab59a8e5b3dfd4ae9d6cd7ac857a96520d3',
-    'GLI_Youth_Rights_Index_2026.xlsx': '6cea2a5db62b96a63374346f75485e86a17f8fea9011a2d4312308c7d214e247',
+    'GLI_Youth_Legal_2026.csv': 'da0df3ac7945e5564288ff4cbbcb9532a9642dac1a5e3c5e893570048a0c52dc',
+    'GLI_Youth_Rights_2026.csv': '9044607bf09366b31be0cc2139d2e292ce4790287ccaa35b3cbf84785ba31889',
+    'GLI_Youth_Rights_Index_2026.xlsx': '2adc612fd1fbe5e9bf11ecf9a2924a5f9e15f1a78a2cce6d23cb2c2afc03a737',
 }
 FIELDS = ('iso3', 'facet_code', 'score_cell', 'score', 'source_sheet', 'source_row',
           'note_cell', 'link_status', 'supporting_cells', 'supporting_urls', 'same_finding_cells')
@@ -106,7 +106,7 @@ def main():
     check(all(len(facets[r['iso3']]) == int(r['legal_facets_scored']) for r in ranks), 'Facet counts')
     check(sum(map(len, facets.values())) == 4201, 'Scored facets')
     check(round(100 * mean(float(r['weighted_legal_coverage']) for r in ranks), 2) == 94.70, 'Coverage')
-    check([counts[True, k] for k in ('direct', 'related', 'none')] == [2704, 470, 1206], counts)
+    check([counts[True, k] for k in ('direct', 'related', 'none')] == [2708, 470, 1202], counts)
     check(counts['same'] == 187, counts)
     path = ROOT / 'source-index-2026.2.csv'
     data = out.getvalue().encode('utf-8')

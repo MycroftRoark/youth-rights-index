@@ -69,6 +69,10 @@ The [original 2026.2 tables](https://doi.org/10.5281/zenodo.25167772) covered 4,
 
 The [source browser](https://mycroftroark.github.io/youth-rights-index/sources.html) and evidence download match the jurisdiction and either the facet code or full activity name in supporting records. Of 470 scored rows with related links alone, 346 match by code and 124 more by name. Links help readers check a grade. Their number has no effect on the score. [Isolate the effects of the five new earnings grades](https://mycroftroark.github.io/youth-rights-index/earnings.html).
 
+On 29 December 2026 UTC the [web revision](revision.csv) applied the existing rules to Albania’s six-hour maximum, Hungary’s conditional residence route at 16 and Uzbekistan’s light-work threshold of 15. Uzbekistan’s work-entry grade remains 1.111 because the same statute sets a general threshold of 16. Three grades changed. The five earlier earnings additions remain in place.
+
+The [supplementary references](SOURCE_CHECKS.md) are separate from the workbook link lookup. They cover all 1,202 scored entries with neither type of link. A match to an older survey category does not establish the current legal position. For example, the WORLD map of work on a school day at 16 addresses a narrower question than the ordinary daily maximum for older youth. Compare the actual provision and its exceptions before using any historical match or reported difference to revise a grade.
+
 Legal classifications without a numerical grade are not automatically treated as scored.
 
 

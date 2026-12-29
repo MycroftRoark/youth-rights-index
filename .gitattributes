@@ -1,0 +1,5 @@
+# CSV download checksums use the exact bytes in the archive on every OS.
+# The four GLI exports have CRLF. The source lookup and comparisons have LF.
+*.csv -text
+*.xlsx binary
+*.zip binary

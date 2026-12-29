@@ -14,6 +14,10 @@
 
 - [ILO Child Labour Observatory](https://webapps.ilo.org/clodashboard/), [US Department of Labor ILAB](https://www.dol.gov/agencies/ilab/resources/reports/child-labor), national legal sources and commentaries · Youth and Expression records
 
+- [ILO age fields](ilo-ages.csv) · Data © International Labour Organization, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [data terms](https://www.ilo.org/rights-and-permissions). The index selected four fields, arranged them by ISO3 and compared the reported ages with its own findings. The ILO has not reviewed or endorsed the comparisons.
+
+- [Supplementary references](SOURCE_CHECKS.md) · Links to the WORLD Policy Analysis Center, the EU Agency for Fundamental Rights, Age Matters, the Child Rights International Network, OHADA and country authorities. Their materials remain subject to their respective terms.
+
 Global Liberty Index selected the observations and assigned the legal grades. The Human Rights Violations Reporting Dataset is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Country-specific legal references, dates and supporting material appear in the workbooks and evidence tables. See also the [methodology](METHODOLOGY.md).
 
 The [Global Liberty Index license](LICENSE) covers original material only. Third-party material retains its own terms. Source organizations do not endorse the index by virtue of their inclusion.

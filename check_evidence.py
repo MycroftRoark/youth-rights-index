@@ -5,6 +5,7 @@ import hashlib
 import io
 import re
 import zipfile
+import source_checks
 from collections import defaultdict
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -228,9 +229,17 @@ parallel. A repeated address means one cell contains several URLs. The same_find
 field lists exact repeats of the principal finding, including {same} scored rows with related
 links alone. Related records can describe earlier decisions or exceptions. A link does
 not establish that an authority supports the grade. A blank URL can still have a named law.
+The web revision of 29 December 2026 is documented in revision.csv.
 The URL status excludes the separate US Department of Labor comparison in work-ages.csv.
 That comparison covers numeric thresholds only. Its sources, selection and limitations are at
 https://mycroftroark.github.io/youth-rights-index/work-ages.html
+
+Join source-checks.csv to evidence.csv by score_cell for supplementary references.
+There can be several per activity. All 1,202 scored entries without either workbook
+link have a separate source, scope note or comparison. Historical matches and age
+differences do not establish how a jurisdiction should score today.
+See SOURCE_CHECKS.md for definitions and source credits. To reproduce the comparisons
+from these files, extract the entire archive and run python source_checks.py.
 
 coverage.csv compares the original Zenodo tables (10.5281/zenodo.25167772) and the revised
 web tables. Count distinct scored facet codes in each jurisdiction. Home and daytime
@@ -245,6 +254,8 @@ Original material © Global Liberty Index, CC BY 4.0. Third-party sources retain
 """
     files = {"README.txt": info.encode(), "evidence.csv": table(output), "records.csv": table(records),
              "coverage.csv": table(changes), CROSS: (ROOT / CROSS).read_bytes().replace(b"\r\n", b"\n")}
+    files.update(source_checks.validate(source_checks.load(files["evidence.csv"]),
+                                        source_checks.load(files["records.csv"])))
     return files, label(after), summary
 
 
@@ -273,6 +284,23 @@ def main():
         total = sum(row["link_status"] == status and bool(row["score"]) for row in archive)
         require(f'?status={status}">{total:,} ' in page, "Check source browser counter for "+status)
     required = {"source-index-2026.2.csv", "sources.html", PACKAGE.name, CROSS, "work-ages.html", "check_evidence.py", "index.html", "README.md", "METHODOLOGY.md"}
+    required.update(source_checks.ARCHIVE)
+    required.update({"sources.js","DATA_DICTIONARY.md","RIGHTS.md"})
+    script = (ROOT / "sources.js").read_text(encoding="utf8")
+    data = source_checks.load(files["source-checks.csv"])
+    pin = hashlib.sha256(files["source-checks.csv"]).hexdigest()
+    require(f"table('source-checks.csv','{pin}')" in script, "Browser comparison checksum")
+    amounts = {
+        "revised": lambda x: x["result"] == "revised",
+        "checked": lambda x: True,
+        "different": lambda x: x["result"].startswith("different "),
+        "review": lambda x: x["result"] == "review",
+        "schoolday": lambda x: x["source"] == "world" and x["facet_code"] == "HOURS",
+    }
+    for status, selected in amounts.items():
+        total = len({x["score_cell"] for x in data if selected(x)})
+        require(f'?status={status}">{total:,} ' in page and f'value="{status}"' in page,
+                "Check comparison filter for "+status)
     for line in (ROOT / "SHA256SUMS.txt").read_text(encoding="utf8").splitlines():
         digest, path = line.split("  ", 1)
         if path in required:
