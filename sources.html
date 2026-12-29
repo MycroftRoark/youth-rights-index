@@ -49,6 +49,8 @@ td a{display:block}
 .extra{margin:.55em 0 0}
 .check{margin-top:.55em;padding:3px 0 3px 12px;border-left:3px solid #b3c7f8}
 .flagged{border-color:#be660c}
+.provision{border-color:#177261}
+.provision summary{font-size:14px;color:#154c76}
 .check p{font-size:14px;color:var(--ink);margin:4px 0}
 .check a{font-size:14px}
 #hint{font-size:15px;color:var(--muted)}
@@ -77,14 +79,21 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <div class="eyebrow">YOUTH RIGHTS INDEX &nbsp; / &nbsp; 2026.2</div>
 <h1>Trace a legal score</h1>
 <p class="intro">Find the workbook cell behind each grade and compare it with the law. Start with the <a href="?country=ALB&amp;activity=HOURS">six-hour limit in Albania</a> or <a href="?activity=EARNINGS">control of earnings across countries</a>.</p>
-<p>Of 4,380 scored observations, <a href="?status=direct">2,708 have a link in the legal export</a>. Another <a href="?status=related">470 have only a related workbook link</a>. The remaining <a href="?status=none">1,202 scored rows</a> have neither. Each now has a separate reference, from a statutory provision to a historical comparison. A reference can call a grade into question.</p>
-<p>See the <a href="?status=revised">4 records revised on 29 December</a> or <a href="revision.csv" download>download the decisions</a>. Three grades changed. Uzbekistan’s work-entry grade gained a statutory citation and stayed the same.</p>
-<p>Check <a href="?status=review">6 findings under review</a>, <a href="?status=different">51 differences in working ages</a> or <a href="?status=schoolday">151 school-day comparisons</a>.</p>
-<details id="decisions"><summary>Why three grades changed</summary>
+<p>Of 4,380 scored observations, <a href="?status=direct">2,763 have a link in the legal export</a>. Another <a href="?status=related">456 have only a related workbook link</a>. The remaining <a href="?status=none">1,161 scored rows</a> have neither. Each now has a separate reference, from a statutory provision to a historical comparison. A reference can call a grade into question.</p>
+<p>On 29 December 2026 we checked <a href="?status=provisions">66 more records</a> in ten jurisdictions. <a href="?status=adjusted">19 grades changed</a>. Each record shows the provision, its limits and the reason for the score. <a href="provisions.csv" download>Download the review ↓</a></p>
+<details id="second-review"><summary>How the second review changed the scores</summary>
+<p><b>Five work ages.</b> Albania’s <a href="?country=ALB&amp;activity=APPRENTICE">paid dual apprenticeship</a> starts at 16. The 2016 light-work category “15 or older” had been scored as 15. The legal floor is 16 in Brazil, China and Spain. <a href="?country=CZE&amp;activity=LIGHT">Czechia</a> permits light work at 14 during the main school holidays with written consent.</p>
+<p><b>Thirteen comparisons.</b> Conditional capacity can allow a young person to sign a contract, take a tenancy, choose where to live or appear in court. Each activity has its own test. For example, <a href="?country=ESP&amp;activity=CONTRACT">Spain’s emancipation provision</a> permits ordinary contracts while <a href="?country=ESP&amp;activity=CREDIT">borrowing</a> still needs assistance. Partnership benefits in Brunei and Myanmar give limited economic participation.</p>
+<p><b>One scope adjustment.</b> <a href="?country=BRN&amp;activity=CONFIDENTIAL">Brunei’s age-16 threshold</a> concerns disclosure of information about particular infections. It earns 0.833, as in the Republic of the Congo for HIV results. General control over access to medical records would count for more.</p>
+<p>Relative to the first review, seven scores and 39 ranks change on Youth Rights. Seven scores and one rank change on Global Liberty. Coverage stays the same.</p>
+</details>
+<p>See the <a href="?status=revised">4 records in the first review</a> or <a href="revision.csv" download>download those decisions</a>.</p>
+<p>Check <a href="?status=review">5 findings under review</a>, <a href="?status=different">51 differences in working ages</a> or <a href="?status=schoolday">151 school-day comparisons</a>.</p>
+<details id="decisions"><summary>First review · Why three grades changed</summary>
 <p><b>Albania · <a href="?country=ALB&amp;activity=HOURS">I73, 9 → 6</a>.</b> The old “8+ hours” entry missed the youth rule. <a rel="noreferrer" href="https://inspektoriatipunes.gov.al/wp-content/uploads/2024/08/Kodi-i-punes-perditesuar-2024.pdf#page=29">Labour Code Article 78(3)</a> sets six hours for employees under 18. Georgia and the UAE also score 6 for a six-hour day.</p>
 <p><b>Hungary · <a href="?country=HUN&amp;activity=RESIDENCE">P165, 0 → 0.750</a>.</b> A young person can <a rel="noreferrer" href="https://njt.jog.gov.hu/jogszabaly/1997-149-20-22">apply directly under §22</a> to leave home at 16. The authority can refuse. Nicaragua and Equatorial Guinea also score 0.750 for conditional routes at 16, below the unrestricted benchmark of 1.111.</p>
 <p><b>Uzbekistan · <a href="?country=UZB&amp;activity=LIGHT">C150, 2.222 → 1.667</a>.</b> <a rel="noreferrer" href="https://www.lex.uz/mact/6257291">Labour Code Article 118</a> allows suitable light work for students at 15 with written consent. Earlier exceptions are limited to specific activities. The general threshold is 16, so <a href="?country=UZB&amp;activity=WORKPERMIT">H150 stays at 1.111</a>. The two activities use separate grades.</p>
-<p>These changes move 14 youth ranks and two global ranks relative to the previous web tables. Coverage stays the same.</p>
+<p>That review moved 14 youth ranks and two global ranks relative to the preceding web tables. Coverage stays the same.</p>
 </details>
 <details id="supplement"><summary>Six additional legal checks, including Hungary’s age-16 exception</summary>
 <p>The first of these checks led to a revised grade for Hungary. The other five provide additional context. <a href="additional-sources.csv" download>Download all six findings and sources ↓</a></p>
@@ -117,7 +126,7 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <summary>How to check the evidence and read coverage</summary>
 <p>Start in <a href="GLI_Youth_Rights_Index_2026.xlsx">the published workbook</a>. Open <b>Youth Scores</b> at the listed score cell, then visit the indicated sheet and note cell. Use the saved row order. Some entries contain only an age or a short classification.</p>
 <p><b>Direct</b> means the legal CSV lists a URL. A link can lead to a secondary source or describe only part of the rule. For home and daytime activities, inspect the separate notes even when the source row is shared.</p>
-<p><b>Related</b> links come from cells in column L of <b>Youth Sources</b> marked “Supporting legal source” for the same ISO3 and facet code or full activity name. Among the 470 scored cases with related links alone, <a href="?status=same">187 repeat the principal finding word for word</a>. Others may describe different dates, exceptions or earlier decisions. A matching record does not verify the score or the current law. Links are reproduced as supplied and may have changed.</p>
+<p><b>Related</b> links come from cells in column L of <b>Youth Sources</b> marked “Supporting legal source” for the same ISO3 and facet code or full activity name. Among the 456 scored cases with related links alone, <a href="?status=same">182 repeat the principal finding word for word</a>. Others may describe different dates, exceptions or earlier decisions. A matching record does not verify the score or the current law. Links are reproduced as supplied and may have changed.</p>
 <p>The <a href="evidence.zip">evidence download</a> includes the same links and workbook locations, plus the recorded findings and exceptions. For light and hazardous work, <a href="work-ages.html">compare ages with the US Department of Labor reports</a>.</p>
 <p><b>No workbook link</b> means neither lookup returned a URL. A written citation may still appear in the notes. This lookup excludes inferred aliases and other categories of supplemental records.</p>
 <p>Zero is a score. The <a href="?status=unscored">220 unscored observations</a> are blank. A blank stays blank even when a survey reports an age.</p>
@@ -125,7 +134,8 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <p><b>Why the totals differ.</b> Home supervision and daytime movement share one facet. Each jurisdiction has 25 rows and 24 facets. The <a href="GLI_Youth_Rights_2026.csv">revised rankings</a> cover 4,201 of 4,416 facet slots, with 94.70% mean weighted legal coverage. The <a href="study-inputs/data/GLI_Youth_Rights_2026.csv">original study inputs</a> cover 4,196 slots and 94.55%. Coverage measures observed weight, independently of link availability.</p>
 </details>
 <p class="aside"><a href="evidence.zip" download>Evidence and checks ↓</a> · <a href="source-checks.csv" download>Comparisons CSV</a> · <a href="source-index-2026.2.csv" download>Workbook links CSV</a> · <a href="GLI_Youth_Legal_2026.csv" download>Legal CSV</a> · <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a></p>
-<p id="fallback" class="warn" hidden role="alert">The supplementary file could not be verified. Only the original workbook results are available. Reload to retry or download the evidence above.</p>
+<p id="provision-warning" class="warn" hidden role="alert">Could not verify the second review. Reload or download the <a href="provisions.csv">66 records</a>.</p>
+<p id="fallback" class="warn" hidden role="alert">The supplementary file could not be verified. The workbook rows are still available. Reload to retry or download the evidence above.</p>
 <noscript>Use the CSV files above or enable JavaScript to filter the records.</noscript>
 <section id="reader" hidden aria-label="Find source records">
 <div class="filters">
@@ -134,7 +144,9 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <label>Evidence<select id="status">
 <option value="">All records</option>
 <optgroup label="Supplementary references">
-<option value="revised">29 Dec revision</option>
+<option value="provisions">29 Dec · second review</option>
+<option value="adjusted">Second review · grades changed</option>
+<option value="revised">29 Dec · first review</option>
 <option value="review">Findings under review</option>
 <option value="different">Different working ages</option>
 <option value="schoolday">School-day comparisons</option>
@@ -163,5 +175,5 @@ footer{margin-top:36px;color:var(--muted);font-size:15px}
 <p>Working ages include figures from the <a href="https://webapps.ilo.org/clodashboard/" rel="noreferrer">ILO Child Labour Observatory</a> and <a href="work-ages.html">US Labor Department reports</a>. The index made the comparisons. <a href="SOURCE_CHECKS.md">Source credits and limitations</a></p>
 <p><a href="DATA_DICTIONARY.md">Field definitions</a> · <a href="build_sources.py" download>Rebuild the index</a> · <a href="SHA256SUMS.txt">File checksums</a> · <a href="RIGHTS.md">Rights and attribution</a></p>
 </footer>
-<script src="sources.js?v=checks2"></script>
+<script src="sources.js?v=0b44e25724c3"></script>
 </body></html>

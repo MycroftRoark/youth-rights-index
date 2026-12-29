@@ -207,7 +207,7 @@ def collect():
     linked = sum(bool(r["source_urls"]) for r in scored)
     related = sum(r["url_status"] == "related record only" for r in scored)
     same = sum(r["link_status"] == "related" and bool(r["same_finding_cells"]) for r in scored)
-    require(not browser and same == 187, "Check matching findings")
+    require(not browser and same == 182, "Check matching findings")
     print("Rows, scored, principal, related only, remaining:", len(output), n, linked, related, n-linked-related)
     print("Records, age checks, same, different, checks without principal URL:", len(records), len(checks),
           sum(x["comparison"] == "same" for x in checks), sum(x["comparison"] != "same" for x in checks),
@@ -229,13 +229,15 @@ parallel. A repeated address means one cell contains several URLs. The same_find
 field lists exact repeats of the principal finding, including {same} scored rows with related
 links alone. Related records can describe earlier decisions or exceptions. A link does
 not establish that an authority supports the grade. A blank URL can still have a named law.
-The web revision of 29 December 2026 is documented in revision.csv.
+The first web review of 29 December 2026 is documented in revision.csv.
+The subsequent 66 records of the same day appear in provisions.csv. Join by score_cell.
+The previous scores in each file refer to the immediately preceding web tables.
 The URL status excludes the separate US Department of Labor comparison in work-ages.csv.
 That comparison covers numeric thresholds only. Its sources, selection and limitations are at
 https://mycroftroark.github.io/youth-rights-index/work-ages.html
 
 Join source-checks.csv to evidence.csv by score_cell for supplementary references.
-There can be several per activity. All 1,202 scored entries without either workbook
+There can be several per activity. All 1,161 scored entries without either workbook
 link have a separate source, scope note or comparison. Historical matches and age
 differences do not establish how a jurisdiction should score today.
 See SOURCE_CHECKS.md for definitions and source credits. To reproduce the comparisons
@@ -290,6 +292,13 @@ def main():
     data = source_checks.load(files["source-checks.csv"])
     pin = hashlib.sha256(files["source-checks.csv"]).hexdigest()
     require(f"table('source-checks.csv','{pin}')" in script, "Browser comparison checksum")
+    decisions = source_checks.load(files['provisions.csv'])
+    pin = hashlib.sha256(files['provisions.csv']).hexdigest()
+    require(f"table('provisions.csv','{pin}')" in script, "Provision table checksum")
+    for status, count in [('provisions',len(decisions)),
+                          ('adjusted',sum(x['previous_score']!=x['revised_score'] for x in decisions))]:
+        require(f'?status={status}">{count:,} ' in page and f'value="{status}"' in page,
+                "Check provision filter for "+status)
     amounts = {
         "revised": lambda x: x["result"] == "revised",
         "checked": lambda x: True,

@@ -24,7 +24,7 @@ AGE = "https://www.agemattersnow.org/"
 OHADA = "https://www.ohada.org/"
 DETAILS = "https://mycroftroark.github.io/youth-rights-index/sources.html"
 ARCHIVE = ('ilo-ages.csv', 'source-checks.csv', 'legal-notes.csv', 'additional-sources.csv',
-           'SOURCE_CHECKS.md', 'source_checks.py', 'revision.csv')
+           'SOURCE_CHECKS.md', 'source_checks.py', 'revision.csv', 'provisions.csv')
 
 
 def check(ok, why):
@@ -73,6 +73,25 @@ def iri(url):
 def assemble(evidence, records):
     by_cell = unique(evidence, "score_cell")
     by_row = unique(records, "source_row")
+    provisions = unique(read('provisions.csv'), 'score_cell')
+    check(len(provisions)==66 and Counter(p['decision'] for p in provisions.values()) ==
+          {'Age':5,'Comparator':13,'Scope':1,'Citation':39,'Reference repair':8}, 'Review inventory')
+    for cell, p in provisions.items():
+        x = by_cell[cell]
+        check(all(p[k] == x[k] for k in ('iso3','country','facet_code','source_row'))
+              and x['score'] == p['revised_score'] and x['link_status'] == 'direct', ('Review join', cell))
+        check(x['source_urls'] == ' | '.join(filter(None,[p['url'],p['second_url']]))
+              and iri(p['url']) and all(iri(p[k]) for k in ('second_url','additional_check') if p[k]),
+              ('Review links',cell))
+        if cell != 'X173':
+            check(all(p[i] == x[j] for i,j in [('finding','finding'), ('scope','scope'), ('age','age'),
+                  ('authority','authority_or_status'), ('qualifications','conditions'), ('application','scoring_approach')]),
+                  ('Review text', cell))
+        changed = p['previous_score'] != p['revised_score']
+        check(changed == (p['decision'] in ('Age','Scope','Comparator')) == bool(p['reason'])
+              and (not changed or p['previous_basis']), ('Decision rationale',cell))
+        if p['decision']=='Age':
+            check(float(p['revised_score'])==round(10*(18-int(p['age']))/18,3),('Age formula',cell))
     ilo = unique(read('ilo-ages.csv'), 'iso3')
     ilab = unique(read('work-ages.csv'), 'workbook_row')
     notes = read('legal-notes.csv')
@@ -149,7 +168,13 @@ def assemble(evidence, records):
         for row in notes_by_cell[score_cell]:
             add(row['source'],row['label'],row['result'],'',row['scope'],row['url'],row['second_url'])
 
-        if not x['score'] or x['link_status'] != 'none':
+        # Earlier survey labels still identify dated comparisons after a legal
+        # citation replaces the label in the workbook. Grade comparisons above
+        # always use the updated age, never the earlier category.
+        prior = provisions.get(score_cell)
+        if prior and prior['previous_link']=='none':
+            finding = prior['previous_label']
+        elif not x['score'] or x['link_status'] != 'none':
             continue
         if (iso, facet) in LEGACY:
             n, alias = LEGACY[iso, facet]
@@ -160,10 +185,12 @@ def assemble(evidence, records):
                 'Earlier field “'+alias+'”. '+('The finding text matches exactly.' if finding == r['finding_and_scope']
                 else 'Read the earlier entry alongside the current classification. Scope or wording differs.'),
                 r['primary_source'])
-        spec = world(x)
+        spec = world(dict(x, finding=finding))
         if spec:
             label, detail, slug = spec
-            add('world', label, 'same category','', detail, WORLD+slug)
+            if prior:
+                detail = 'Earlier workbook category. ' + detail.replace('The category agrees','The earlier category agreed')
+            add('world', label, 'context' if prior else 'same category','', detail, WORLD+slug)
         if 'UNICEF' in finding and facet in AGE_FIELDS:
             field, label, scope = AGE_FIELDS[facet]
             n = re.search(r'\b(1[0-9])\b', finding)
@@ -330,7 +357,7 @@ def validate(evidence, records, build=False):
     print('Additional references:',len(linked),'of',len(missing),
           'remaining:',len(missing-linked),'work and schooling:',len(linked&work),'of',len(work),
           'different age fields:',len(different))
-    check(len(missing)==1202 and len(work)==912 and linked == missing, 'Review source coverage')
+    check(len(missing)==1161 and len(work)==885 and linked == missing, 'Review source coverage')
     check(counts == Counter(ilo=575, ilab=167, world=499, report=64, law=81, crin=34,
                             fra=80, ohada=17, legacy=16, note=8, **{'age-matters':38}), counts)
     proxy = {x['score_cell'] for x in rows if x['result']=='different proxy'}
@@ -338,9 +365,9 @@ def validate(evidence, records, build=False):
     review = {x['score_cell'] for x in rows if x['result']=='review'}
     schools = {x['score_cell'] for x in rows if x['source']=='world' and x['facet_code']=='HOURS'}
     check((len(rows),len(bycell),len(different),len(raw),len(proxy),len(review),len(schools))
-          == (1579,1258,51,46,5,6,151), 'Reconcile browser filters and counts')
+          == (1579,1258,51,47,4,5,151), 'Reconcile browser filters and counts')
     check(Counter(x['result'] for x in rows if x['source']=='ilo') ==
-          Counter({'same age':502,'different age':17,'same proxy':41,'different proxy':4,
+          Counter({'same age':506,'different age':18,'same proxy':36,'different proxy':4,
                    'context':8,'unscored':3}), 'ILO comparisons')
     check(sum(bool(x['score']) for x in evidence if x['score_cell'] in bycell)==1255, 'Scored comparisons')
     encoded = encode(rows)

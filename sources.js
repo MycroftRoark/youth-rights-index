@@ -10,7 +10,7 @@ const signals = {
   'same age':'Same age', 'same proxy':'Same as band floor',
   'different age':'Ages differ', 'different proxy':'Differs from band floor',
   'context':'Context', 'same category':'Same category', 'statute':'Legal text',
-  'related':'Earlier record', 'review':'Review needed', 'revised':'29 Dec revision', 'unscored':'Unscored here'
+  'related':'Earlier record', 'review':'Review needed', 'revised':'29 Dec · first review', 'unscored':'Unscored here'
 }
 
 // Use the same CSV rules as the country comparison page.
@@ -90,6 +90,38 @@ function prepareChecks(rows, byCell) {
     !a.score || a.link_status !== 'none' || pending.has(a.score_cell)))
   for (const [key,items] of pending) extra.set(key,items.sort((a,b) => order(a)-order(b)))
 }
+const decisions = new Map()
+const decisionFields = ['decision','previous_score','previous_basis','authority','support','scope','finding','age',
+                        'qualifications','application','reason','additional_check']
+const provisionFilters = ['provisions','adjusted']
+const changed = item => item.previous_score !== item.revised_score
+function prepareDecisions(rows, records) {
+  const index = new Map(records.map(a => [a.score_cell,a]))
+  check(rows.length === 66 && rows.filter(changed).length === 19)
+  for (const row of rows) {
+    const a = index.get(row.score_cell)
+    check(a && !decisions.has(row.score_cell) && ['iso3','facet_code','source_row'].every(k=>a[k] === row[k]))
+    check(row.revised_score === a.score && a.source_urls === [row.url,row.second_url].filter(Boolean).join(' | '))
+    check(row.authority && row.finding && row.application && changed(row) === !!row.reason)
+    if (row.additional_check) {
+      const loc = new URL(row.additional_check)
+      check(loc.protocol === 'https:' && !loc.username && !loc.password)
+    }
+    decisions.set(row.score_cell,row)
+  }
+}
+function showDecision(parent, row) {
+  const group = add(parent, 'div', '', 'check provision')
+  add(group, 'strong', row.authority)
+  add(group, 'small', row.support + ' · ' + row.scope)
+  add(group, 'p', row.finding)
+  const details = add(group, 'details', '', 'extra')
+  add(details, 'summary', changed(row) ? 'Why the grade changed' : 'Scope and scoring')
+  for (const text of [row.previous_basis,row.qualifications,row.reason,row.application]) {
+    if (text) add(details, 'p', text)
+  }
+  if (row.additional_check) source(details,row.additional_check,'Also · ')
+}
 function render(a) {
   const tr = $('results').insertRow()
   const title = add(tr, 'th', a.country)
@@ -99,6 +131,8 @@ function render(a) {
   add(score, 'strong', a.score || 'Unscored', 'score')
   add(score, 'small', 'Youth Scores ' + a.score_cell)
   if (+a.coverage > 0 && +a.coverage < 1) add(score, 'small', (100*a.coverage).toFixed(1) + '% covered', 'warn')
+  const decision = decisions.get(a.score_cell)
+  if (decision && changed(decision)) add(score, 'small', 'Was ' + decision.previous_score + ' · ' + decision.decision)
   const note = tr.insertCell()
   add(note, 'span', a.source_sheet + ' ' + (a.note_cell || 'row ' + a.source_row))
   if (!a.note_cell) add(note, 'small', 'No finding in the note cell')
@@ -113,6 +147,7 @@ function render(a) {
   const items = extra.get(a.score_cell) || []
   if (!a.source_urls) add(links, 'small', a.supporting_urls ? 'No direct URL' : 'No link in workbook lookup')
   split(a.source_urls).forEach((url,j) => source(links, url, 'Direct ' + (j+1) + ' · '))
+  if (decision) showDecision(links, decision)
   const related = split(a.supporting_urls)
   if (related.length) {
     const cells = split(a.supporting_cells), same = split(a.same_finding_cells)
@@ -133,11 +168,16 @@ function render(a) {
 }
 function download(selected) {
   const fields = ['source','label','result','recorded','reported','scope','url','second_url']
-  const records = !extra.size ? selected : selected.map(a => {
+  const records = !extra.size ? selected.map(a => ({...a})) : selected.map(a => {
     const items = extra.get(a.score_cell) || []
     const values = fields.map(k => ['check_' + k,items.map(x => x[k]).join(' | ')])
     return {...a,check_count:String(items.length), ...Object.fromEntries(values)}
   })
+  const withReview = decisions.size && records.some(a => decisions.has(a.score_cell))
+  if (withReview) for (const a of records) {
+    const item = decisions.get(a.score_cell)
+    for (const key of decisionFields) a['review_' + key] = item ? item[key] : ''
+  }
   const keys = Object.keys(records[0])
   const quote = x => '"' + x.replaceAll('"','""') + '"'
   const lines = [keys.join(','), ...records.map(a => keys.map(k => quote(a[k])).join(','))]
@@ -152,11 +192,12 @@ function download(selected) {
 const filters = ['country','activity','status'].map($)
 async function start() {
   $('loading').textContent = 'Opening source records…'
-  const [crosswalk, legal, ranks, checks] = await Promise.all([
-    table('source-index-2026.2.csv','c96fc04af5bcc1062b44b81d5ecb170b360ac19de638a41100a8c2c688b602a3'),
-    table('GLI_Youth_Legal_2026.csv','da0df3ac7945e5564288ff4cbbcb9532a9642dac1a5e3c5e893570048a0c52dc'),
-    table('GLI_Youth_Rights_2026.csv','9044607bf09366b31be0cc2139d2e292ce4790287ccaa35b3cbf84785ba31889'),
-    table('source-checks.csv','0977c9963ae71f1290ebf9fcc717497872e7821c46d0fa736e2c7789254c7203').catch(() => [])
+  const [crosswalk, legal, ranks, checks, reviews] = await Promise.all([
+    table('source-index-2026.2.csv','7f2770a66b8647b90a9628dad4ffd93b2657de9b6037251610c1fd12b4f82955'),
+    table('GLI_Youth_Legal_2026.csv','3e59b564f997accf47c861be59d700075d4c0763574fff06fecc74f30593c594'),
+    table('GLI_Youth_Rights_2026.csv','f4721df0add84688275d32ad37c7f58f438592d6d770c0652863e54c5ec5ad70'),
+    table('source-checks.csv','9eb99a052598f07fc58fb5c394e6fd1573aa0016e3d408fa66f078502c8a1e31').catch(() => []),
+    table('provisions.csv','5440cb47eb8f1dd4ca65456f101ee71b3a1eb395592938bdbad8f24d4a114672').catch(() => [])
   ])
   const byCell = new Map(crosswalk.map(a => [a.score_cell,a]))
   const byISO = new Map(ranks.map(a => [a.iso3,a]))
@@ -173,6 +214,12 @@ async function start() {
     return {country:r.country, ...a, ...b, record_url}
   })
   const activities = new Map(records.map(a => [a.facet_code,a.activity]))
+  try { prepareDecisions(reviews,records) }
+  catch {
+    decisions.clear()
+    $('provision-warning').hidden = false
+    for (const item of $('status').options) if (provisionFilters.includes(item.value)) item.disabled = true
+  }
   try { prepareChecks(checks,byCell) }
   catch {
     extra.clear()
@@ -193,7 +240,8 @@ async function start() {
     matched.slice(offset,end).forEach(render)
     $('count').textContent = matched.length.toLocaleString('en') + (matched.length === 1 ? ' record' : ' records')
     $('range').textContent = end ? (offset+1) + '–' + end :
-      !extra.size && newFilters.includes($('status').value) ? 'References unavailable' : 'No matches'
+      (!extra.size && newFilters.includes($('status').value)) ||
+      (!decisions.size && provisionFilters.includes($('status').value)) ? 'References unavailable' : 'No matches'
     $('prev').disabled = !offset
     $('next').disabled = end >= matched.length
     $('save').disabled = !matched.length
@@ -208,6 +256,8 @@ async function start() {
       if (!status) return true
       if (status === 'unscored') return a.score === ''
       const checks = extra.get(a.score_cell) || []
+      if (status === 'provisions') return decisions.has(a.score_cell)
+      if (status === 'adjusted') return decisions.has(a.score_cell) && changed(decisions.get(a.score_cell))
       if (status === 'checked') return checks.length > 0
       if (status === 'different') return checks.some(different)
       if (status === 'revised') return checks.some(x => x.result === 'revised')
@@ -219,6 +269,8 @@ async function start() {
     })
     $('hint').textContent = ({
       different:'Check the age fields, scope and dates. A band floor is the lower end of a category such as 16 or older.',
+      provisions:'The second review covers 66 records in ten jurisdictions. Expand a record for the limits of the provision and the reason for the grade.',
+      adjusted:'Five changes concern legal ages. The other fourteen concern the scope of a right or the treatment of equivalent conditions.',
       revised:'The two direct links on each row give the legal text and a second source. Open the record to see the underlying finding.',
       review:'The cited text may change how this score should be read. The score shown is the published value.',
       schoolday:'The historical map covers a school day at age 16. The index measures an ordinary working day for older teens.',
