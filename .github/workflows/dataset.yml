@@ -62,3 +62,5 @@ jobs:
             assert.deepEqual(pins, [hash], 'Check the comparison page checksum for ' + file)
           }
           NODE
+      - name: Recompute both coverage snapshots and compare the published evidence
+        run: python3 check_evidence.py

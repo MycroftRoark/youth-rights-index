@@ -8,6 +8,7 @@
   "identifier": "https://doi.org/10.5281/zenodo.25167772",
   "version": "2026.2",
   "datePublished": "2026-12-13",
+  "dateModified": "2026-12-29",
   "creator": {
     "@type": "Organization",
     "name": "Global Liberty Index"
@@ -23,6 +24,18 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "isPartOf": "https://doi.org/10.5281/zenodo.25167710",
   "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Legal findings, sources and coverage by activity",
+      "contentUrl": "https://mycroftroark.github.io/youth-rights-index/evidence.zip",
+      "encodingFormat": "application/zip"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Minimum working ages compared with US Department of Labor reports",
+      "contentUrl": "https://mycroftroark.github.io/youth-rights-index/work-ages.csv",
+      "encodingFormat": "text/csv"
+    },
     {
       "@type": "DataDownload",
       "name": "Complete dataset",
@@ -308,7 +321,13 @@
 <tr><td>183</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/tcd/#youth">Chad</a></td><td>2.329</td><td>18</td><td>58.1%</td></tr>
 <tr><td>184</td><td><a href="https://mycroftroark.github.io/global-liberty-index/countries/prk/#youth">North Korea</a></td><td>1.743</td><td>18</td><td>81.5%</td></tr>
 </tbody></table></div><p>Select a name for the full breakdown. Zero is a score. A dash means no score. Legal coverage is the share of total legal weight with a grade. Ranks use the stored values before display rounding. Filtering keeps those ranks.</p></section>
-<section id=method><small>HOW IT WORKS</small><h2>What counts as independence?</h2><p>Consider two people who can both work. One controls their own earnings. The other needs someone else’s approval to spend them. The index scores access to work and control of earnings separately.</p><p><b>70% legal autonomy.</b> The model uses 24 facets. Missing observations drop out and the remaining weights scale up. With fewer than three positively weighted scored facets or no coverage, the core supplies the entire score.</p><p><b>30% core.</b> Eight inputs cover employment, schooling, civil capacity and voting. Higher scores mean greater freedom. Mean legal coverage is 94.70%. A narrow legal route can count for a full facet. Compare coverage and sources before drawing conclusions from small score gaps.</p><p>The same scores contribute 10% of the <a href="https://mycroftroark.github.io/global-liberty-index/youth.html">Global Liberty Index</a> at full coverage.</p><a href="METHODOLOGY.md">Full scoring rules ↓</a> · <a href="DATA_DICTIONARY.md">Data dictionary ↓</a></section>
-<section id=data><small>EDITION 2026.2</small><h2>Data & citation</h2><a class=btn href="YRI_2026.2.zip">Complete dataset ↓</a> &nbsp; <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a> · <a download href="GLI_Youth_Rights_2026.csv">Rankings CSV</a> · <a href="CITATION.cff">Citation</a><p><a href="GLI_Youth_Legal_2026.csv">Legal evidence</a> · <a href="GLI_Youth_Core_2026.csv">Core inputs</a> · <a href="GLI_Homeschooling_2026.csv">Home education</a></p><p>Global Liberty Index (2026). <em>Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions</em> (Version 2026.2) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25167772">10.5281/zenodo.25167772</a></p><p>These files reproduce the youth data in the <a href="https://doi.org/10.5281/zenodo.25167710">combined GLI archive</a>. Original material is licensed under CC BY 4.0. <a href="RIGHTS.md">Sources and attribution</a></p></section>
+<section id=method><small>HOW IT WORKS</small><h2>What counts as independence?</h2><p>Consider two people who can both work. One controls their own earnings. The other needs someone else’s approval to spend them. The index scores access to work and control of earnings separately.</p><p><b>70% legal autonomy.</b> The model uses 24 facets. Missing observations drop out and the remaining weights scale up. With fewer than three positively weighted scored facets or no coverage, the core supplies the entire score.</p><p><b>30% core.</b> Eight inputs cover employment, schooling, civil capacity and voting. Higher scores mean greater freedom. The index scores 4,201 of 4,416 jurisdiction and facet combinations. Mean weighted legal coverage is 94.70%. A narrow legal route can count for a full facet. Compare coverage and sources before drawing conclusions from small score gaps.</p><p>The same scores contribute 10% of the <a href="https://mycroftroark.github.io/global-liberty-index/youth.html">Global Liberty Index</a> at full coverage.</p><a href="#evidence">Check the sources ↓</a> · <a href="METHODOLOGY.md">Full scoring rules ↓</a> · <a href="DATA_DICTIONARY.md">Data dictionary ↓</a></section>
+<section id="evidence"><small>LEGAL EVIDENCE</small><h2>Where does a score come from?</h2>
+<p><a href="evidence.zip" class="btn">Download source records ↓</a> &nbsp; <a href="work-ages.html">Compare minimum working ages</a></p>
+<p>Open <b>evidence.csv</b> and filter by country and activity. Each row gives the score, workbook location and recorded finding or input. The related row numbers point into <b>records.csv</b>.</p>
+<p>Of 4,380 scored activity rows, 2,704 have a URL in the legal table. Another 346 have a link elsewhere in the workbook for the same jurisdiction and facet. Related records may describe an exception or an earlier decision. We found no link for the remaining 1,330 in those records. Some notes still name a law or give an age.</p>
+<p>Why do 4,380 scored rows count as 4,201 observations? The index scores staying home alone and moving around independently in the daytime separately, then counts them together under supervision.</p>
+<a href="https://github.com/MycroftRoark/youth-rights-index/blob/main/check_evidence.py">Check the calculations ↗</a> · <a href="GLI_Youth_Legal_2026.csv">Legal table ↓</a> · <a href="work-ages.csv">Working ages CSV ↓</a></section>
+<section id=data><small>EDITION 2026.2</small><h2>Data & citation</h2><a class=btn href="YRI_2026.2.zip">Complete dataset ↓</a> &nbsp; <a href="GLI_Youth_Rights_Index_2026.xlsx">Workbook</a> · <a download href="GLI_Youth_Rights_2026.csv">Rankings CSV</a> · <a href="CITATION.cff">Citation</a><p><a href="#evidence">Sources by activity</a> · <a href="GLI_Youth_Core_2026.csv">Core inputs</a> · <a href="GLI_Homeschooling_2026.csv">Home education</a></p><p>The <a href="https://github.com/MycroftRoark/youth-rights-index/blob/b133d690d91677455489837ee7e96ba287bd6adc/YRI_2026.2.zip">revised web data</a> include five additional findings on control of earnings. The original Zenodo release covered 4,196 of 4,416 facets, with 94.55% mean weighted coverage. <a href="population.html">Compare the two snapshots</a>.</p><p>Global Liberty Index (2026). <em>Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions</em> (Version 2026.2) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25167772">10.5281/zenodo.25167772</a></p><p>The current tables match the <a href="https://mycroftroark.github.io/global-liberty-index/youth.html">live Global Liberty Index</a>. Original material is licensed under CC BY 4.0. <a href="RIGHTS.md">Sources and attribution</a></p></section>
 <footer>Youth Rights Index · 2026.2 <a href="https://github.com/MycroftRoark/youth-rights-index">GitHub</a><a href="NOTICE.txt">Map and fonts</a><a href="https://mycroftroark.github.io/research.xml">RSS</a><a href="#">Back to top ↑</a></footer>
 <dialog id=detail aria-labelledby=countryName><form method=dialog><button>Close ×</button></form><article id=profile></article></dialog><script src=data.js></script><script src="app.js?v=coverage1"></script></html>

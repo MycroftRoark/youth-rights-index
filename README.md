@@ -10,6 +10,14 @@ When can young people work, keep their pay, choose how they learn or sign a leas
 
 [Who stays ahead?](https://mycroftroark.github.io/youth-rights-index/who-stays-ahead.html) Try several weight changes at once. In the youth index, the UK and South Africa switch places when the comparison uses only shared inputs, across all 6,561 settings in the ±20% grid. [See the 521 pairs with opposite leaders](https://mycroftroark.github.io/youth-rights-index/opposite-leaders-20.csv) or [download the study, eight tables and code](https://mycroftroark.github.io/youth-rights-index/who-stays-ahead.zip).
 
+[Where do children live in the rankings?](https://mycroftroark.github.io/youth-rights-index/population.html) Count children in each quarter of the ranking using UN population projections.
+
+## Sources and coverage
+
+The [revised tables](https://github.com/MycroftRoark/youth-rights-index/blob/b133d690d91677455489837ee7e96ba287bd6adc/YRI_2026.2.zip) cover **4,201 of 4,416** legal facets with **94.70%** mean weighted coverage. The [original Zenodo release](https://doi.org/10.5281/zenodo.25167772) covered 4,196 of 4,416 and 94.55%. Five additional observations cover control of earnings.
+
+[Download the evidence](https://mycroftroark.github.io/youth-rights-index/evidence.zip) to trace each score to its workbook row, check related records and compare the two snapshots. A related link can refer to an exception or a previous decision. Run `python check_evidence.py` in a checkout to recompute both coverage figures. [Compare 167 working ages with the US Department of Labor reports](https://mycroftroark.github.io/youth-rights-index/work-ages.html).
+
 Start with GLI_Youth_Rights_2026.csv. Join the core, legal and homeschooling tables by ISO3. Preserve blanks as unknown. A zero records a scored restriction. Use weighted legal coverage alongside rank, especially for close comparisons. Coverage measures the share of legal weight observed. It does not measure confidence.
 
 The files retain their original GLI names for reproducibility. The rankings and underlying data match the [Global Liberty Index tables](https://mycroftroark.github.io/global-liberty-index/youth.html). Youth rights contribute 10% of the GLI at full coverage.
