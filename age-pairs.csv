@@ -1,0 +1,4 @@
+activity_a,activity_b,jurisdictions,different_b,gap_b_at_least_one,same_a_gap_b_at_least_one,pairs,equal_both,different_both,same_a,same_a_different_b,pct_different_b_given_same_a,same_b,same_b_different_a,pct_different_a_given_same_b
+SERVICE,EARNINGS,78,2611,1135,235,3003,98,2061,648,550,84.8765,392,294,75.0
+RESIDENCE,LEASE,78,1097,617,189,3003,640,769,968,328,33.8843,1906,1266,66.4218
+MEDICAL,CONFIDENTIAL,78,2597,2046,112,3003,51,2442,206,155,75.2427,406,355,87.4384
