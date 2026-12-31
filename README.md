@@ -4,7 +4,7 @@ When can young people work, keep their pay, choose how they learn or sign a leas
 
 [Explore the rankings](https://mycroftroark.github.io/youth-rights-index/) · [Trace a legal score](https://mycroftroark.github.io/youth-rights-index/sources.html) · [Scoring rules](METHODOLOGY.md) · [Data dictionary](DATA_DICTIONARY.md)
 
-[What the age of majority misses](https://mycroftroark.github.io/youth-rights-index/age-of-majority.html) In 550 of 648 pairs with the same age of majority and employment contract grade, control of earnings scored differently. [Compare the records](https://mycroftroark.github.io/youth-rights-index/age-of-majority.html#age-compare), [read the paper](https://mycroftroark.github.io/youth-rights-index/age-of-majority.pdf) or [reproduce the results](https://mycroftroark.github.io/youth-rights-index/age-of-majority.zip).
+[What the age of majority misses](https://mycroftroark.github.io/youth-rights-index/age-of-majority.html) In 550 of 648 pairs with the same age of majority and employment contract grade, control of earnings scored differently. [Compare the records](https://mycroftroark.github.io/youth-rights-index/age-of-majority.html#age-compare), [read the paper](https://mycroftroark.github.io/youth-rights-index/age-of-majority.pdf), [cite it](https://doi.org/10.5281/zenodo.25825653) or [reproduce the results](https://mycroftroark.github.io/youth-rights-index/age-of-majority.zip).
 
 [Does economic freedom go hand in hand with youth rights?](https://mycroftroark.github.io/youth-rights-index/economic-freedom.html) Compare the two rankings in 184 jurisdictions or [download the paired scores and coverage](https://mycroftroark.github.io/youth-rights-index/freedom-and-youth.csv). [Run the analysis in Colab](https://colab.research.google.com/github/MycroftRoark/youth-rights-index/blob/main/freedom-and-youth.ipynb).
 
@@ -34,8 +34,8 @@ Start with GLI_Youth_Rights_2026.csv. Join the core, legal and homeschooling tab
 
 The files retain their original GLI names for reproducibility. The rankings and underlying data match the [Global Liberty Index tables](https://mycroftroark.github.io/global-liberty-index/youth.html). Youth rights contribute 10% of the GLI at full coverage.
 
-For a revised score, cite the 29 December 2026 UTC web revision, second review, and the relevant score cell. [Dated dataset and workbook](https://raw.githubusercontent.com/MycroftRoark/youth-rights-index/30371f1f33f8ba97d003aba9dbbe58dcb70370e6/YRI_2026.2.zip) · [BibTeX](YRI_2026.2_2026-12-29.bib).
+For a specific score, cite the relevant table and cell. [Dated dataset and workbook](https://raw.githubusercontent.com/MycroftRoark/youth-rights-index/30371f1f33f8ba97d003aba9dbbe58dcb70370e6/YRI_2026.2.zip) · [BibTeX](YRI_2026.2_2026-12-29.bib).
 
-Global Liberty Index (2026). Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions (Version 2026.2) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25167772
+Global Liberty Index (2026). Youth Rights Index 2026 — Legal Autonomy in 184 Jurisdictions (Version 2026.2-20261229) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25825816
 
 See RIGHTS.md for the parent release's source acknowledgements. CC BY 4.0 applies to original material. Verify integrity with sha256sum -c SHA256SUMS.txt.
